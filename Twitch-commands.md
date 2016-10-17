@@ -1,5 +1,3 @@
-# Twitch commands
-
 You can type commands into chat on Twitch (assuming BotLandBot is in the channel!). For an example of how parameters work, take a look at this:
 
 ```
