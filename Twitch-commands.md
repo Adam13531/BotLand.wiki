@@ -16,7 +16,12 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!lunchbrb` | | Uses 25 points to add your Twitch Username to Adam's BRB (Be Right Back) screen. |
 | `!time` | `<username>` | Gives the time the user has been watching the stream. |
 | `!followage` | | Gives the time for which the user has been following the stream. |
-| `!flashbang` | `[color]` | Uses 5 to 25 points (random) to flash adam13531's lights. |
+
+## Subscribers restricted commands
+| Command | Parameters | Description |
+| ------- | ---------- | ----------- |
+| `!flashbang` | `[color]` | Uses 5 to 25 points (random) to flash adam13531's lights. Available colors are `red, orange, yellow, green, blue, cyan, pink`. |
+| `!flashbangcolors` | | List all available colors to use with the `!flashbang` command. |
 
 ## Social
 
