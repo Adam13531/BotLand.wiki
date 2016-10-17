@@ -20,7 +20,7 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 ## Subscribers restricted commands
 | Command | Parameters | Description |
 | ------- | ---------- | ----------- |
-| `!flashbang` | `[color]` | Uses 5 to 25 points (random) to flash adam13531's lights. Available colors are `red, orange, yellow, green, blue, cyan, pink`. |
+| `!flashbang` | `<color>` | Uses 5 to 25 points (random) to flash adam13531's lights. Available colors are `red, orange, yellow, green, blue, cyan, pink`. |
 | `!flashbangcolors` | | List all available colors to use with the `!flashbang` command. |
 
 ## Social
@@ -102,7 +102,7 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | ------- | ---------- | ----------- |
 | `!boatland` | | Links to Boat Land.|
 | `!thisisfine` | | Links to a cartoon Adam is a bit too fond of.|
-| `!quote` | `[number]` | Random quote without argument. Otherwise, provides that particular quote.|
+| `!quote` | `<number>` | Random quote without argument. Otherwise, provides that particular quote.|
 | `!quoteadd` | `<quote>` | Adds a new quote.|
 | `!piano` | | Adam uses a [Yamaha P-155 Contemporary Digital](http://usa.yamaha.com/products/musical-instruments/keyboards/digitalpianos/p_series/p-155/). |
 | `!undertow` | | I composed a piece for piano and a few people expressed interest in [the sheet music](http://up.oenx.net/undertow.pdf). (if you want to hear my terrible performance, check out [this video](https://www.youtube.com/watch?v=GiQpYf0DRv8)) |
