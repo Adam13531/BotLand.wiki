@@ -1,1 +1,1 @@
-Welcome to the Bot-Land-Wiki wiki!
+Welcome to the Bot-Land-Wiki wiki!!!
