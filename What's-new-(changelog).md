@@ -1,5 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.37 (first uploaded November 2nd, 2016)
+In general: very minor fixes.
+ - Updated [interact.js](http://interactjs.io/). This should prevent breaks due to drag-and-drop, but there will probably still be some bugs around it because I'm using an unstable version. Please report any drag-and-drop bugs.
+ - Fix bug: canceling out of a replay should no longer break the game.
+ - Underscores are now allowed in usernames.
+ - The maximum amount of time that code can run for has been decreased from 75 ms to 10 ms. When you hit this timeout, your bot will wait for ~10 turns (up from ~4 turns) before trying to run code again. This should punish infinite loops and bad code much more than it did.
+
 # 0.0.36 (first uploaded November 1st, 2016)
 In general: fixed a bunch of bugs.
 
