@@ -11,7 +11,6 @@ In general: bug fixes and feedback items.
  - Increase max password length from 64 chars to 128.
  - Show selected blueprint name in in-game UI.
  - Make BlueprintSelector scrollable.
- - Allow users to set colors via REST API by POSTing to http://acct.bot.land:8080/colors/:userId/:primaryColor/:secondaryColor - this is just a debug feature, that's why you have to POST to it yourself (and that means figuring out your user ID). Also, the colors are just integers, so 0x00ffaa would be inputted as 65450. Finally, this is free for now, but it will eventually cost Botcoin.
  - Disable Create button for blueprints when at max.
  - Remove 'L' hotkey to fetch users with defenses.
 
