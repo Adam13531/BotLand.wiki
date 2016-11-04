@@ -2,6 +2,22 @@
 * All stats are subject to change
 * Artillery has a maximum range of 12, however, it is limited by the bot's view distance (5 tiles, or 7 tiles with sensors activated).
 
+## Armor
+> Makes your bot able to absorb damage
+
+| Tier Level | Damage Reduction |
+| --- | --- |
+| 1 | `5%` |
+| 2 | `10%` |
+| 3 | `15%` |
+
+## Artillery
+> damageFires a long-range projectile at the target. Artillery has a minimum range of 5 and doesn't land immediately. It also inflicts a small amount of splash damage
+
+| Tier Level | Min Range | Max Range | Impact Damage | Splash Damage |
+| 1 | 5 | 12 | 300 | 10 |
+| 1 | 5 | 12 | 300 | 10 |
+
 | Hardware | Last updated: Nov 4 2016 ||||
 |---|---|---|---|---|
 | **Name** | **Description** | **Tier 1** | **Tier 2** | **Tier 3** |
