@@ -2,6 +2,29 @@
 * All stats are subject to change
 * Artillery has a maximum range of 12, however, it is limited by the bot's view distance (5 tiles, or 7 tiles with sensors activated).
 
+Table of Contents
+=================
+
+* [Armor](#armor)
+* [Artillery](#artillery)
+* [Cloaking](#cloaking)
+* [EMP](#emp)
+* [Inferno Lasers](#inferno-lasers)
+* [Inferno Zapper](#inferno-zapper)
+* [Landmines](#landmines)
+* [Lasers](#lasers)
+* [Melee](#melee)
+* [Missiles](#missiles)
+* [Reflect](#reflect)
+* [Regen](#regen)
+* [Repair](#repair)
+* [Shield](#shield)
+* [Stunning lasers](#stunning-lasers)
+* [Teleport](#teleport)
+* [Thrusters](#thrusters)
+* [Vampiric Lasers](#vampiric-lasers)
+* [Zapper](#zapper)
+
 ## Armor
 > Makes your bot able to absorb damage
 
@@ -83,7 +106,7 @@
 | 2 | 450 | 4 |
 | 3 | 550 | 4 |
 
-## Missles
+## Missiles
 > Fires missiles at bots within a certain range
 
 | Tier | Range | Damage |
