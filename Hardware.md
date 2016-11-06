@@ -35,7 +35,7 @@ Table of Contents
 | 3 | 15% |
 
 ## Artillery
-> damageFires a long-range projectile at the target. Artillery has a minimum range of 5 and doesn't land immediately. It also inflicts a small amount of splash damage
+> Fires a long-range projectile at the target. Artillery has a minimum range of 5 and doesn't land immediately. It also inflicts a small amount of splash damage
 
 | Tier | Min Range | Max Range | Impact Damage | Splash Damage |
 | --- |  --- |  --- |  --- |  --- |
@@ -53,7 +53,7 @@ Table of Contents
 | 3 | 6 | 2 |
 
 ## EMP
-> Able to EMP a hardware of your choice, stunning the target in the process
+> Temporarily disables the specified hardware for all enemies within range. If an EMP'd bot attempts to use that hardware, they will lose their turn.
 
 | Tier | Range | Duration | Cooldown |
 | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Table of Contents
 | 3 | 5 | 2 | 6 |
 
 ## Inferno Lasers
-> Allows you to fire lasers, that sets the target on fire!
+> Allows you to fire lasers that set the target on fire!
 
 | Tier | Range | Damage | Burn Time |
 | --- | --- | --- | --- |
@@ -71,13 +71,13 @@ Table of Contents
 | 3 | 5 | 200 | 3 |
 
 ## Inferno Zapper
-> Temporarily enables an electric field around your bot, dealing damage to enemies at close range, while setting the, on fire! Note: bots diagonally adjacent to yours will only take ½ of the normal damage 
+> Temporarily enables an electric field around your bot, dealing damage to enemies at close range, while setting them, on fire! Note: bots diagonally adjacent to yours will only take ½ of the normal damage 
 
-| Tier | Burn Time | Duration | Cooldown
-| --- | --- | --- | --- |
-| 1 | 1 | 3 | 5 |
-| 2 | 2 | 4 | 4 |
-| 3 | 3 | 5 | 3 |
+| Tier | Burn Time | Duration | Cooldown | Damage |
+| --- | --- | --- | --- | --- |
+| 1 | 1 | 3 | 5 | 0 |
+| 2 | 2 | 4 | 4 | 0 |
+| 3 | 3 | 5 | 3 | 0 |
 
 ## Landmines
 > Lays landmines that explode on enemy machines
@@ -152,7 +152,7 @@ Temporarily reflects missiles and lasers
 | 3 | 500 | 12 | 6 |
 
 ## Stunning lasers
-> Allow you to fire lasers, that stuns the target
+> Allow you to fire lasers that stun the target
 
 | Tier | Range | Damage |
 | --- | --- | --- |
@@ -161,7 +161,7 @@ Temporarily reflects missiles and lasers
 | 3 | 5 | 200 |
 
 ## Teleport
-> Teleports you to the target location. You will be unable to act for some time after teleporting
+> Teleports you to the target location.
 
 | Tier | Range | Cooldown |
 | --- | --- | --- |
