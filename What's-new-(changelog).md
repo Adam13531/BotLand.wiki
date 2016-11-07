@@ -1,5 +1,19 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.39 (November 7th, 2016)
+In general: bug fixes.
+ - You are now warned when you try to cancel out of a defense or an attack and you have unsaved changes to blueprints or scripts.
+ - Address performance issue with WebGL hopefully.
+ - Fix bug with bots getting 2x turns. There was a problem earlier where bots would get twice as many turns as they should have. This is what resulted in bots stuttering around the Arena.
+ - Add debug API for getting player rankings. Go to http://acct.bot.land:8080/rankings or http://acct.bot.land:8080/rankings?orderByAttackRank - don't count on this API staying in the game; it's just a stop-gap so that Adam doesn't have to keep looking through the database manually.
+ - Wait for projectiles to settle after replays. I'm now waiting a little bit of time so that a GIF like this will no longer be as confusing in the future: http://i.imgur.com/FVplDPk.gif
+ - I had to wipe out all existing replays due to a small infrastructure change (which should be completely opaque to you, so I won't describe it here).
+ - Fixed a bug where pressing the "play" button when a replay is completely finished would crash the game.
+ - Fix bug with using the wrong kind of blueprint. Previously, when you entered Attack Mode, you could have a defense blueprint selected without realizing it. This led to some confusion because you would place a bot that seemingly didn't correspond to your blueprints.
+ - New replays are now marked as new. As soon as you log in, they're no longer marked as new in the database, but they're considered to be new on the client until you view them.
+ - Fixed a bug where you could only have one less than the maximum number of replays saved. This means you can now have the intended 10 replays instead of 9.
+ - Watched replays are prioritized for deletion over unwatched replays.
+
 # 0.0.38 (first uploaded November 4th, 2016)
 In general: bug fixes and feedback items.
  - Show atk/def ratings on News page.
