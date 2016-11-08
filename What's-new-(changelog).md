@@ -1,4 +1,10 @@
 This page details what's new in each version of Bot Land.
+# 0.0.40 (November 8th, 2016)
+In general: more UI!
+ - There is now UI that shows before you attack someone that lets you know their name, ratings, and when they last updated their defense.
+ - Skill-rating details now show in the battle log. You will probably not be able to see the attacker's information here, but for now, I thought it might be interesting.
+ - There is now UI that shows at the end of a match. This tells you whether you won or lost, and it also tells you how your ratings changed.
+ - I'm now tracking the overall number of wins/losses you have in the database. These are tracked separately for attacking/defending.
 
 # 0.0.39 (November 7th, 2016)
 In general: bug fixes.
