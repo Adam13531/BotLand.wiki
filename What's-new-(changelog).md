@@ -1,4 +1,14 @@
 This page details what's new in each version of Bot Land.
+
+# 0.0.41 (November 11th, 2016)
+In general: more UI!
+ - All attacker bots are now horizontally flipped.
+ - Overhauled the Blueprint Selector. This is the bar on the left that shows as you're defending or attacking.
+ - You can now select ANY bot or blueprint to find details about it. Previously, you could only select the opponent's bots to see their details, and that used to happen in a sliding panel on the left.
+ - You can now relocate deployed bots in the Arena by long-pressing them and then dragging them around. By dragging them into the gray area in the Arena, you can remove them (you can also remove them by using the info panel that pops up).
+ - You can no longer place bots by clicking invalid areas in the Arena. This used to be possible and it would just clamp the coordinates to valid ones. This was frustrating for some players who would accidentally place an extra bot when attempting to hit the "Commence" button while attacking.
+ - Fixed a bug where bots moving too quickly appeared to stutter.
+
 # 0.0.40 (November 8th, 2016)
 In general: more UI!
  - There is now UI that shows before you attack someone that lets you know their name, ratings, and when they last updated their defense.
