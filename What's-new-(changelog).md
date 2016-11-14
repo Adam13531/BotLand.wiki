@@ -1,5 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.42 (November 14th, 2016)
+In general: add very basic support for chips.
+ - You will see the letter 'S' in your defense now. These represent sockets in which you can place chips. The only chip in the game right now is the Regeneration Chip, which provides +15 regen per turn for all of the defending bots regardless of their distance to the chip. The attacker can destroy these chips to prevent the buff from being provided.
+ - Prevent Blockly flyout from autoclosing
+ - When you click a blueprint in the Blueprint Selector, bots of the same blueprint will now be highlighted in the Arena.
+ - Fix bug for cosmetics inventory scroll spy where clicking "head", "torso", or "foot" did not scroll the appropriate section into view.
+
 # 0.0.41 (November 11th, 2016)
 In general: more UI!
  - All attacker bots are now horizontally flipped.
