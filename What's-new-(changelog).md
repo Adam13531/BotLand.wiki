@@ -1,5 +1,16 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.43 (November 16th, 2016)
+In general: add better support for chips and fix bugs.
+ - You can now add chips to your defense through the UI. Make sure to place them in the white sockets in the Arena. I believe you're allowed to place 2 chips with the way that I've set up the server. I do not claim that there's any balance here yet!
+ - Clicking chips in the Arena will show you what they do via a tooltip. Clicking an empty space in the Arena will hide this tooltip. You can also press-and-drag to relocate chips or to remove them (by dragging off of the Arena entirely).
+ - The amount of time you have to press before it's registered is now 100 ms (down from 250 ms), so it should feel smoother to drag bots/chips around the Arena.
+ - Fix bugs where certain elements like replay controls or the blueprint info panel did not appear on Firefox or Safari.
+ - Fixed a bug where press-and-drag on a bot would sometimes leave the bot on the mouse. This is technically still possible but it shouldn't be hard to get out of this state.
+ - Fix bug around watching others' replays. It would try to mark the replay as "viewed" despite that it wasn't your replay.
+ - A special page is now shown when WebGL is not enabled in your browser.
+ - Fixed a crazy code-execution bug that Ovexator had found. I won't write the full details here, but you probably never would have hit this bug anyway.
+
 # 0.0.42 (November 14th, 2016)
 In general: add very basic support for chips.
  - You will see the letter 'S' in your defense now. These represent sockets in which you can place chips. The only chip in the game right now is the Regeneration Chip, which provides +15 regen per turn for all of the defending bots regardless of their distance to the chip. The attacker can destroy these chips to prevent the buff from being provided.
