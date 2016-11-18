@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.44 (November 18th, 2016)
+In general: fix bugs.
+ - Allow for deleting structures from the info tooltip. When you click a chip, a "Delete" button will show up as long as it's your chip and you're not playing back a match.
+ - Render lifebars for chips and CPU in tooltip.
+ - Clicking the CPU now shows you the name, description, and life of it.
+ - Fix bug where the Structure Info Panel wasn't showing in Firefox/Safari at all.
+ - Make chips panel scrollable.
+ - Fix bug around z-index of dragged blueprint. Previously, dragging a blueprint would show the dragged image beneath the Blueprint Selector.
+
 # 0.0.43 (November 16th, 2016)
 In general: add better support for chips and fix bugs.
  - You can now add chips to your defense through the UI. Make sure to place them in the white sockets in the Arena. I believe you're allowed to place 2 chips with the way that I've set up the server. I do not claim that there's any balance here yet!
