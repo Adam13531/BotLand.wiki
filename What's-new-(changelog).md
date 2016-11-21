@@ -1,5 +1,17 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.45 (November 21st, 2016)
+In general: quality-of-life improvements.
+ - A preview of the blueprint that you have selected is now rendered in the Arena.
+ - When a blueprint is selected and you click one of your own bots, it will remove the existing bot if the blueprints are the same type, and it will replace the existing bot if the blueprints are different.
+ - Added a quick-edit-script button to the bottom left of each blueprint icon in the side bar
+ - Deselecting blueprints
+     - Pressing escape will now deselect all blueprints. Remember that the number keys on your keyboard will select blueprints.
+     - Clicking a selected blueprint will deselect it instead of opening up the info panel.
+     - When you don't have a blueprint selected, clicking an entity in the Arena will show you details about that entity.
+ - Dragging a bot into the Arena from your side bar will only show an image of the bot now instead of all of the DOM elements that form that bot (e.g. its background, any buttons, etc.)
+
+
 # 0.0.44 (November 18th, 2016)
 In general: fix bugs.
  - Allow for deleting structures from the info tooltip. When you click a chip, a "Delete" button will show up as long as it's your chip and you're not playing back a match.
