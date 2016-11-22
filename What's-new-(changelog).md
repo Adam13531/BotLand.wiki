@@ -1,5 +1,16 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.46 (November 22nd, 2016)
+In general: quality-of-life improvements.
+ - Improved experience for dragging bots. When dragging a bot around the Arena, attempting to relocate it to an invalid location will simply do nothing (as opposed to deleting the bot like it did before). Dragging it outside of the Arena will still delete the bot (so this is unchanged). Dragging it to an empty location will still relocate the bot, but this code is now better. Finally, dragging it to another one of your bots will swap the two bots (instead of deleting both of them).
+ - When dragging a blueprint from the BlueprintSelector or when dragging an existing bot around the Arena, you will now see the correct preview image at your cursor.
+ - When you can't place a bot due to an invalid tile or an obstruction that you're not allowed/able to move, the preview image of the bot will now show with an explosion graphic over it. Previously, this graphic only showed up when attempting to place a bot on the CPU.
+ - Fixed a bug where the preview image of the bot that you'd place would show while playing out a game or replaying a game.
+ - Stopped selecting blueprints by default when you enter a game. Note that by not having a blueprint selected, you will be in "view mode", meaning that by clicking an entity in the Arena, you'll see details about it.
+ - Allow for pressing escape to close UI elements: you can now close the BlueprintInfoPanel, the StructureInfoPanel, and deselect your blueprint all via escape.
+ - Attempting to place a bot on something like the CPU used to place the bot on the nearest available tile. I don't think that's the intention of the user, so I made it just not place a bot at all in those cases.
+ - Fix bug in Firefox where you could drag an <img> tag from BlueprintSelector which led to weird behavior with a preview image getting "stuck" on your mouse.
+
 # 0.0.45 (November 21st, 2016)
 In general: quality-of-life improvements.
  - A preview of the blueprint that you have selected is now rendered in the Arena.
