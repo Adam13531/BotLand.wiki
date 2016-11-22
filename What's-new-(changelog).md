@@ -1,5 +1,7 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.47 (November 22nd, 2016)
+ - Hot-fixed an issue where the preview entity would try to render at the end of a match despite internal issues. This caused screen-flickering and multiple exceptions to be thrown.
 # 0.0.46 (November 22nd, 2016)
 In general: quality-of-life improvements.
  - Improved experience for dragging bots. When dragging a bot around the Arena, attempting to relocate it to an invalid location will simply do nothing (as opposed to deleting the bot like it did before). Dragging it outside of the Arena will still delete the bot (so this is unchanged). Dragging it to an empty location will still relocate the bot, but this code is now better. Finally, dragging it to another one of your bots will swap the two bots (instead of deleting both of them).
