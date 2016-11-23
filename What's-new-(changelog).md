@@ -1,6 +1,6 @@
 This page details what's new in each version of Bot Land.
 
-# 0.0.47 (November 22nd, 2016)
+# 0.0.48 (November 23rd, 2016)
 In general: fix bugs.
  - Fix bug around selecting scripts from dropdown. Previously, selecting a script from the ScriptLibraryDropdown would not fetch code for the newly selected script, so it couldn't update the Blockly canvas. Now it can update the canvas, but it involves flickering the code window so that Blockly is forced to update. 😢 
  - Canceling out of a match by pressing 'C' no longer crashes the game.
