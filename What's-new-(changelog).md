@@ -1,6 +1,15 @@
 This page details what's new in each version of Bot Land.
 
 # 0.0.47 (November 22nd, 2016)
+In general: fix bugs.
+ - Fix bug around selecting scripts from dropdown. Previously, selecting a script from the ScriptLibraryDropdown would not fetch code for the newly selected script, so it couldn't update the Blockly canvas. Now it can update the canvas, but it involves flickering the code window so that Blockly is forced to update. 😢 
+ - Canceling out of a match by pressing 'C' no longer crashes the game.
+ - Prevented default event handlers on key events. This mostly affected users with the AZERTY layout because '4' is really apostrophe which triggers Quick Find in Firefox.
+ - Fix bug around attacking repeatedly. Previously, double-clicking the attack button with any sort of latency would cause an error because the Account Server would try finding multiple matches for you. Now, the Attack button is essentially disabled as soon as you click it until you get a response.
+ - Fix bug where you cannot place bots. This most commonly occurred after you'd tested your defense.
+ - Fix severe bug around leaking user code. This was a combination of a debug feature (being able to watch any user's replay) and a mistake (injecting code into entities in the replay for no reason). Thanks for finding this, IAMABananaAMAA!
+
+# 0.0.47 (November 22nd, 2016)
  - Hot-fixed an issue where the preview entity would try to render at the end of a match despite internal issues. This caused screen-flickering and multiple exceptions to be thrown.
 
 # 0.0.46 (November 22nd, 2016)
