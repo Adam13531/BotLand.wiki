@@ -127,9 +127,13 @@ If an entity is specified, this will try to fire a missile at that entity. Other
 
 // TODO
 
+*Note: This requires Artillery hardware.*
+
 ##### `melee(direction | entity | undefined)`
 
 // TODO
+
+*Note: This requires Melee hardware.*
 
 ##### `zap()`
 
@@ -173,9 +177,13 @@ When using EMP it affects an area. Any bot trying to use the selected hardware i
 
 // TODO
 
+*Note: This requires Shield hardware.*
+
 ##### `repair()`
 
 // TODO
+
+*Note: This requires Repair hardware.*
 
 ## Built-in Functions
 
@@ -184,7 +192,6 @@ When using EMP it affects an area. Any bot trying to use the selected hardware i
 ##### `getX(entity)`
 
 Gets the X coordinate of the specified entity.
-
 
 ##### `getY(entity)`
 
@@ -199,7 +206,6 @@ If a direction is specified, this will return `true` if you can move in that dir
 Returns `true` if you can sense a path to the target coordinates or entity.
 
 *Note: This means if entity is, say, 10 tiles away, this will always return `false` because you can’t sense that far.*
-
 
 ##### `canCloak()`
 
