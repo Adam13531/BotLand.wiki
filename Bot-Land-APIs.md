@@ -1,0 +1,302 @@
+# Coding
+
+## Table of Contents
+
+- [Coding](#coding)
+  * [Terminology](#terminology)
+  * [APIs](#apis)
+  * [Miscellaneous](#miscellaneous)
+  * [Terminators](#terminators)
+    + [Movement](#movement)
+    + [Offense](#offense)
+    + [Support](#support)
+  * [Built-in Functions](#built-in-functions)
+  * [Built-in Variables](#built-in-variables)
+  * [Built-in Aliases](#built-in-aliases)
+
+## Terminology
+
+* **Terminator**: An action that will stop execution of your code (like a `return` in JavaScript).
+
+In the following example, nothing past `move('right');` will be executed:
+
+    move('right');
+    // This code never runs because "move" is a terminator, so the
+    // above "move" statement will exit your update function.
+    move('left');
+
+## APIs
+
+### udpate()
+
+Every script **must** include a top-level `update` function. This function will be called every time your bot gets a turn.
+
+    update = function () {
+      // Your code executed every turn goes here...
+    };
+
+### init()
+
+You may optionally define a top-level `init` function which will only be called once when your bot is deployed.
+
+*Note: This function will not run any [terminators](#Terminology).*
+
+    init = function () {
+      // Your initialization code goes here...
+    };
+
+## Miscellaneous
+
+### Directions
+
+When the API require a `direction`, the possible directions are : `up`, `right`, `down` and `left`.
+
+### Hardware categories
+
+Hardware is separated into categories. For example, Lasers and Inferno Lasers are both of type "lasers" (obviously). This means that you don't need to change your code if you switch which kind of hardware you're using within a category.
+
+The following code will simply shoot whichever kind of laser you have:
+
+    if (willLasersHit()) {
+      fireLasers();
+    }
+
+### Missing hardware
+
+If you attempt to use an API that requires hardware that you don’t have, it will be skipped (even [terminators](#Terminology)). For example, if you have this code:
+
+    // This would normally terminate, but if you don't have Lasers
+    // equipped, then it will be skipped.
+    fireLasers('right');
+    // This will always be hit if you don't have Lasers.
+    move('left');
+
+### Vision range
+
+Any API that takes in an entity will first check to see if you can sense that entity, meaning they are in your vision range (**5 tiles**) and they are not cloaked.
+
+### Cloaking
+
+Cloaked enemies cannot be sensed unless they're affected by a damage-over-time effect like being on fire.
+
+If there is a cloaked enemy to your right and you call `canMove('right')`, it will return `true` even though you actually can’t move right, because as far as your bot is concerned, there is no bot to the right (because it’s cloaked).
+
+*Note: Attempting to move into a cloaked enemy will uncloak it.*
+
+## Terminators
+
+### Movement
+
+##### `move(direction | undefined)`
+
+If a direction is specified, this will attempt to move in that direction. If no direction is specified, this will pick a random valid direction to move in.
+
+##### `moveTo(x, y)` OR `moveTo(entity)`
+
+Attempts to find a path to the target location or entity, taking into account revealed enemy mines if they are in the way.
+
+*Note: Remember that your vision range is only 5 tiles, so doing `moveTo(farAwayX, farAwayY)` may not be effective. Try using `canMoveTo` before calling this function.*
+
+##### `teleport(x, y)` OR `teleport(entity)`
+
+Teleports your bot to the target location or entity.
+
+*Note: This requires Teleport hardware.*
+
+##### `pursue(item)`
+
+// TODO
+
+### Offense
+
+##### `fireLasers(direction | entity | undefined)`
+
+If a direction is specified, this will attempt to fire lasers in that direction. This can be used to hit cloaked entities.
+
+If an entity is specified, this will attempt to fire the laser at that entity.
+
+*Note: This requires Lasers hardware.*
+
+##### `fireMissiles(direction | entity | undefined)`
+
+If an entity is specified, this will try to fire a missile at that entity. Otherwise, it finds the closest enemy bot and shoots at them.
+
+*Note: This requires Missiles hardware.*
+
+##### `fireArtillery(direction | entity | undefined)`
+
+// TODO
+
+##### `melee(direction | entity | undefined)`
+
+// TODO
+
+##### `zap()`
+
+Enables Zapper for X turns, then Zapper is on cooldown for Y turns.
+
+Zapper is a close-range electrical field that deals damage to enemies at the end of your turn.
+
+*Note: This requires Zapper hardware.*
+
+##### `layMine()`
+
+Lays a mine at the current location. Mines can only blow up on enemies. You are capped at a certain number of mines across all bots you own. All mines do the same amount of damage.
+
+*Note: You need Landmine hardware in order to use mines.*
+
+### Support
+
+##### `cloak()`
+
+Cloaks your bot for X turns, then cloaking is on cooldown for Y turns.
+
+*Note: This requires Cloaking hardware.*
+
+##### `reflect()`
+
+Enables reflect shield for X turns, then reflect shield is on cooldown for Y turns. Reflect has a chance to reflect incoming lasers and shields.
+
+*Note: This requires Reflect hardware.*
+
+##### `EMP(hardware)`
+
+When using EMP it affects an area. Any bot trying to use the selected hardware in the EMP will be stunned for 2 turns, this only affect enemy bots.
+
+*Note: This requires EMP hardware.*
+
+##### `activateSensors()`
+
+// TODO
+
+##### `shield()`
+
+// TODO
+
+##### `repair()`
+
+// TODO
+
+## Built-in Functions
+
+*Note: These functions will **NOT** terminate your turn.*
+
+##### `getX(entity)`
+
+Gets the X coordinate of the specified entity.
+
+
+##### `getY(entity)`
+
+Gets the Y coordinate of the specified entity.
+
+##### `canMove(direction | undefined)`
+
+If a direction is specified, this will return `true` if you can move in that direction. If no direction is specified, this will return `true` if you can move in any direction.
+
+##### `canMoveTo(x, y)` OR `canMoveTo(entity)`
+
+Returns `true` if you can sense a path to the target coordinates or entity.
+
+*Note: This means if entity is, say, 10 tiles away, this will always return `false` because you can’t sense that far.*
+
+
+##### `canCloak()`
+
+Returns `true` if you can cloak (which means you have the Cloaking hardware and it’s not on cooldown).
+
+##### `canZap()`
+
+Returns `true` if you can zap (which means you have the Zapper hardware and it’s not on cooldown).
+
+##### `canReflect()`
+
+Returns `true` if you can reflect (which means you have the Reflect hardware and it’s not on cooldown).
+
+##### `canLayMine()`
+
+Returns `true` if you can lay a mine (which means you’re not standing on a mine (that you can sense) and you have the Landmines hardware).
+
+##### `isCloaked()`
+
+Returns `true` if you’re currently cloaked.
+
+##### `isZapping()`
+
+Returns true if you’re currently zapping.
+
+##### `isReflecting()`
+
+Returns `true` if you’re currently reflecting.
+
+##### `getDistanceTo(x, y)` OR `getDistanceTo(entity)`
+
+Returns the Manhattan distance to the specified target. If you specified an entity that you can’t sense, this will return Infinity.
+
+##### `getEntityAt(x, y)`
+
+Returns the `entity` at the given coordinates (if you can sense that entity).
+
+##### `isEnemyMineAt(x, y)`
+
+Returns `true` if there’s a mine that you can sense at the given coordinates. You can reveal mines with `revealMines()`.
+
+##### `percentChance(number)`
+
+Returns `true “number%”` of the time. For example, if you pass in 50, this will return true half the time. If you pass 100, this will always return true.
+
+##### `randInt(inclusiveMin, exclusiveMax)`
+
+Generates a random integer between `inclusiveMin` and `exclusiveMax`.
+
+##### `willMissilesHit(entity | undefined)`
+
+If you pass an entity, this will return `true` if you can sense the target entity and it’s within missile range.
+
+If you pass nothing, this will return `true` if there is any enemy entity that you can hit with a missile.
+
+##### `willLasersHit(direction | entity | undefined)`
+
+If you pass a direction, this will return `true` if a laser will hit an entity in that direction.
+
+If you pass an entity, this will return `true` if you can hit that specific entity with a laser (which means that if a visible enemy is in between you and the specified entity, this will return `false`).
+
+If nothing is specified, then this will return `true` if firing a laser in any direction will cause the laser to hit.
+
+##### `findClosestEnemyBot()`
+
+This returns an `entity` representing the closest enemy bot, or `null` if you cannot sense one.
+
+##### `findClosestResource()`
+
+This returns an `entity` representing the closest resource, or `null` if you cannot sense one.
+
+##### `canSense(entity)`
+
+Returns `true` if you can sense the target entity (meaning they’re within vision range and they’re not cloaked).
+
+##### `exists(anyValue)`
+
+Returns `true` if the value is not `null` and is not `undefined`. This is useful for checking return values of APIs like `findClosestEnemyBot()` to make sure they exist.
+
+## Built-in Variables
+
+| Variables | Description | Type |
+| ----------|-------------| -----|
+| `sharedA` ... `sharedE` | Variable that is global amongst all your bots. | `undefined` |
+| `life` | The Bot's current life. | `integer` |
+| `x` | The Bot's coordinate on the X-Axis. | `integer` |
+| `y` | The Bot's coordinate on the Y-Axis. | `integer` |
+| `arenaWidth` | The width of the Arena. | `integer` |
+| `arenaHeight` | The height of the Arena. | `integer` |
+
+## Built-in Aliases
+
+| Alias name | Alias of |
+|:----------:|:-----------:|
+| `willMoveWork()` | `canMove()` |
+| `randomInteger()` | `randInt()` |
+| `isDefined()` | `exists()` |
+| `distanceTo()` | `getDistanceTo()` |
+| `pursueBot()` | `moveTo()` |
+| `pursue()` | `moveTo()` |
