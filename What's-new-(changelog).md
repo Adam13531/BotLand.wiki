@@ -1,5 +1,17 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.49 (November 25th, 2016)
+In general: fix bugs.
+ - Fix bug around canceling an attack. If you commenced an attack and then canceled (e.g. because it was taking too long), it wouldn't stop the journal from replaying, and that would cause huge bugs that people ran into constantly.
+ - Fix bug around on-fire entities. Entities that were ignited will still be on fire in later phases if the fire duration doesn't run out. There was a render bug on the client side with creating on-fire entities and a bug on the server with not saving the fire's duration. Both are fixed.
+ - Show preview entity after phase ends. This bug at least used to happen when you would lose an attack phase; the preview entity would just not show on the mouse until you'd clicked.
+ - Add button to the match results panel after finishing an attack that goes to the main menu.
+ - Remove Blockly "loops" section. This converted to JavaScript code that had a "var" in it, so it wouldn't validate and thus wouldn't let you save the Blockly script. I haven't really done much involving loops yet, so I'm just going to remove them for now instead of fixing them.
+ - Fix bugs around text consuming mouse events. The replay text ("replaying phase X out of Y") and the placement stats ("X bots placed out of Y") now no longer consume mouse events.
+ - Fix bug where you couldn't create new scripts. The ScriptLibraryDropdown has a "new script" button that didn't actually work when you were already editing a script.
+ - Fix bug where EULA checkbox is checked by default on play.bot.land.
+ - Fix bug around unsaved script changes. Attempting to cancel out of an attack or a defense where you haven't saved changes made to scripts will now warn you that you'll lose the changes.
+
 # 0.0.48 (November 23rd, 2016)
 In general: fix bugs.
  - Fix bug around selecting scripts from dropdown. Previously, selecting a script from the ScriptLibraryDropdown would not fetch code for the newly selected script, so it couldn't update the Blockly canvas. Now it can update the canvas, but it involves flickering the code window so that Blockly is forced to update. 😢 
