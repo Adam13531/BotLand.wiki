@@ -1,0 +1,137 @@
+
+# FAQ (Adam13531 / Bot Land)
+ - [What is Bot Land all about?](#what-is-bot-land-all-about)
+ - [Why isn't the game online?](#why-isnt-the-game-online)
+ - [Are there any rules that I have to follow in chat?](#are-there-any-rules-that-i-have-to-follow-in-chat)
+ - [What language are you coding in?](#what-language-are-you-coding-in)
+ - [Why aren’t you using a game engine like Unity or Unreal?](#why-arent-you-using-a-game-engine-like-unity-or-unreal)
+ - [How old are you?](#how-old-are-you)
+ - [How long have you been coding for? How did you get started with programming?](#how-long-have-you-been-coding-for-how-did-you-get-started-with-programming)
+ - [How can _I_ get started on programming?](#how-can-i-get-started-on-programming)
+ - [What is that keyboard? Why are you using it?](#what-is-that-keyboard-why-are-you-using-it)
+ - [What program are you using for ____? (i.e. "what's that in the taskbar?")](#what-program-are-you-using-for-____-ie-whats-that-in-the-taskbar)
+ - [Are you standing? Why? What desk do you have?](#are-you-standing-why-what-desk-do-you-have)
+ - [Is Bot Land your full-time job?](#is-bot-land-your-full-time-job)
+ - [When Bot Land is done, what will you do?](#when-bot-land-is-done-what-will-you-do)
+ - [How are you affording to work on Bot Land?](#how-are-you-affording-to-work-on-bot-land)
+ - [How did you get the idea for Bot Land?](#how-did-you-get-the-idea-for-bot-land)
+ - [How many people are working on Bot Land?](#how-many-people-are-working-on-bot-land)
+ - [When will the game be out?](#when-will-the-game-be-out)
+ - [What are loyalty points for?](#what-are-loyalty-points-for)
+ - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
+ - [How do your lights work?](#how-do-your-lights-work)
+ - [I hacked your lights to give me more time! Do you know about this?](#i-hacked-your-lights-to-give-me-more-time-do-you-know-about-this)
+ - [Where do you live?](#where-do-you-live)
+ - [Will there be a tutorial for how to play the game? Is Bot Land too complex for new players?](#will-there-be-a-tutorial-for-how-to-play-the-game-is-bot-land-too-complex-for-new-players)
+
+## What is Bot Land all about?
+[This video](https://youtu.be/glylEL7vmLA) (2m19s) sums up the overall gameplay of Bot Land. It's relatively dated now, but it should still give you a good idea about the game. If you'd rather read about it, then carry on:
+
+Bot Land is an online, multiplayer strategy game with automation at its core. First, you create bots with hardware like Missiles, Cloaking, Artillery, Shields, etc. After that, you write scripts for them, which is essentially AI. If you don't want to write scripts, that's fine too—there is a library of premade scripts, and the default AI for a bot is pretty well fleshed-out, so you never have to delve into code. This is _not_ a game just for programmers!
+
+## Why isn't the game online?
+
+The biggest reason why the game isn't online sometimes is that I've already gotten all of the feedback that I need from a particular build. Once we get to a proper alpha/beta release of the game, I think the game will be online much more frequently. Until then, it's usually only online for as long as it takes people to test things out.
+
+## Are there any rules that I have to follow in chat?
+
+There are two rules for chat:
+1. Don't be a jerk
+2. Don't post personal information of anybody (including me)
+
+## What language are you coding in?
+
+I'm coding all of Bot Land in JavaScript. This includes the clients, the servers, and the automated tests.
+
+## Why aren't you using a game engine like Unity or Unreal?
+
+Originally, I wanted to learn NodeJS, so when I set out to write the prototype for Bot Land, I had to use JavaScript. After 7 months of working on a prototype, I had a decent codebase that I wanted to be able to reuse. I also wanted the client and server to be written in the same language so that I could share classes.
+
+I do think that developing the client in a game engine would have made a lot of things easier (e.g. rendering, audio, publishing to multiple platforms), but there are some parts that would be much harder (code reuse, user-defined-code execution, testing).
+
+## How old are you?
+
+Sorry, this is one of those questions that I don't share the answer to. This started as an experiment at one of my last jobs, and now I'm doing it because I don't place a lot of importance on my age (but apparently enough importance not to tell you what it is!). :P
+
+## How long have you been coding for? How did you get started with programming?
+
+I started out as a hobbyist a long time ago. I don't share exactly when because I also don't share my age (sorry, I just consider it to be too personal). After coding as a hobby for a while, I started taking classes, went to college, got some professional jobs, then quit to work full-time on Bot Land.
+
+## How can _I_ get started on programming?
+
+I wrote a bunch of notes and put them [here](http://bot.land/share_with_others/learncoding.pdf). There aren't many specifics in there, but I find that it's good information for any new programmer to read through.
+
+## What is that keyboard? Why are you using it?
+I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/accessories/en-us/products/keyboards/natural-ergonomic-keyboard-4000/b2m-00012). It's curved like that so that your wrists are positioned more naturally which should cause less strain.
+
+## What program are you using for ____? (i.e. "what's that in the taskbar?")
+
+The text editor that I use is Sublime ([main page](http://www.sublimetext.com/)). I use Sublime Text 2 instead of 3 because I already bought a license and I've just never felt compelled to switch.
+
+The orange icon is Postman ([main page](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop)). It's a Chrome app used for testing REST services.
+
+The console that I use is ConEmu ([main page](http://conemu.github.io/)). I just wanted something that gave me tabbed console windows.
+
+The lock icon that you see in the taskbar is KeePass ([main page](http://keepass.info/)). I use it for creating and storing passwords.
+
+The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.org/)). I use this for machine emulation, that way I have access to a Linux box without having to pay monthly or use another physical machine.
+
+For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise.
+
+## Are you standing? Why? What desk do you have?
+I *may* be standing! I try to stand for a few hours every day if I can. I find that I move more when I'm standing, so I thinks it's better for my posture. The desk that I have is from Costco, and the approximate link is [here](http://web.archive.org/web/20160222192938/http://www.costco.com/Uptown-30%22-x-60%22-Height-Adjustable-Table.product.100215828.html), (the link kept changing, so I'm now linking to the Wayback Machine).
+
+## Is Bot Land your full-time job?
+Yes, it is. I stream for about 32 hours a week. I started on September 8th, 2015. The first stream I conducted as a Twitch partner was on September 28th, 2016.
+
+## When Bot Land is done, what will you do?
+First of all, Bot Land is probably going to take well into 2017 before it could even be considered "done"; after I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
+
+After that, if Bot Land is not successful, you'll likely see me fade away into a gray blob somewhere in corporate America. This is obviously not what I'm hoping for!
+
+If Bot Land _is_ successful, then I plan on supporting it for up to five years. Depending on the level of success, this may mean things like hiring more developers, buying office space, etc., or it could just mean building new features for the game.
+
+Either way, I'd _like_ to still stream, but I can't promise anything. If Bot Land isn't successful, then I should really spend more time on other aspects in my life. If it's successful, then I may be too busy to stream or I may not even be a developer anymore for all I know. ¯\\\_(ツ)\_/¯
+
+## How are you affording to work on Bot Land?
+I had some savings from past professional jobs going into this, so that's paying for Bot Land. My wife has a paying job and that pays for our day-to-day expenses.
+
+## How did you get the idea for Bot Land?
+In 2010, I was playing Diablo II and I was blown away by how many bots there were on the ladder. Diablo II is not a game designed to be played by bots, so by having one, a player could gain an incredible advantage in experience points and wealth (and even sell items for real money!). Seeing how the game had changed from the Diablo II that I knew, I began to wonder, "what if there was a game where everyone was expected to bot?"
+
+From there, I went on to try to make several iterations of Bot Land (an RPG, another RPG, an RTS) before Ian asked me one day the same sort of question: "what if we made a game about programming?" I'd been thinking about Bot Land for a while, and we eventually steered the new game toward what you see me developing today.
+
+## How many people are working on Bot Land?
+I founded Xtonomous LLC with Ian, who was originally working as a game designer for Bot Land. He's since left the company due to time constraints. I've hired several contractors to work on art and UI.
+
+## When will the game be out?
+Originally, Bot Land was slated for a beta release in August 2016. Due to changes in game design, I've had to push this date back. I'm aiming for January 2017 for an alpha/beta, and then mid 2017 for a release.
+
+## What are loyalty points for?
+You can spend your points on "!lunchbrb" (25 pts - this puts your name into Adam's "BRB" screen at lunch time for a single day) or on !buylights (25 pts - a single-use token to control Adam's lights that expires at the end of the stream).
+
+You get points by sticking around in chat (1 point every 10 minutes).
+
+## What's the TODO list plug-in for Sublime?
+The TODO list plug-in is called [PlainTasks](https://packagecontrol.io/packages/PlainTasks). The commenting plug-in is [DocBlockr](https://packagecontrol.io/packages/DocBlockr). I wrote a blog post on Sublime plug-ins [here](http://botland.net/blog/index.php/2015/10/05/my-sublime-environment/).
+
+## How do your lights work?
+To find out how my lights work, [read this](http://pastebin.com/WAMfhk5r).
+
+## I hacked your lights to give me more time! Do you know about this?
+
+By changing the URL or refreshing the light-control page, you can make it _seem_ like you have more time, but it's controlled by the server. You're welcome to test this out for yourself if you want, but it's just a client-side bug. :)
+
+Also, the lights stay however you left them even after your time is up. If no one else controls them within 5 minutes, then they'll reset to dim/white.
+
+## Where do you live?
+I live in the Greater Seattle Area.
+
+## Will there be a tutorial for how to play the game? Is Bot Land too complex for new players?
+
+Yes, there will be a tutorial for new players. We want to teach the basics of the game, then allow you to jump in to the main experience. However, we also want an "advanced" tutorial that will teach things like:
+
+ - How does scripting work?
+ - How does cloaking work? How does it impact APIs?
+
+Regarding whether Bot Land is too complex: this is something that's been under scrutiny, and I want to closely monitor how quickly new players become acclimated to the game. It's entirely possible right now that it's too complex, but it's also possible that a lot of the complexity can be alleviated by better, more polished, more final UI.
