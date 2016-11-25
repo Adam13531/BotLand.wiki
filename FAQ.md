@@ -14,9 +14,11 @@
  - [Is Bot Land your full-time job?](#is-bot-land-your-full-time-job)
  - [When Bot Land is done, what will you do?](#when-bot-land-is-done-what-will-you-do)
  - [How are you affording to work on Bot Land?](#how-are-you-affording-to-work-on-bot-land)
+ - [Do you plan on making money with Bot Land? How?](#do-you-plan-on-making-money-with-bot-land-how)
  - [How did you get the idea for Bot Land?](#how-did-you-get-the-idea-for-bot-land)
  - [How many people are working on Bot Land?](#how-many-people-are-working-on-bot-land)
  - [When will the game be out?](#when-will-the-game-be-out)
+ - [How is Bot Land different from other automation games like Screeps?](#how-is-bot-land-different-from-other-automation-games-like-screeps)
  - [What are loyalty points for?](#what-are-loyalty-points-for)
  - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
  - [How do your lights work?](#how-do-your-lights-work)
@@ -96,6 +98,9 @@ Either way, I'd _like_ to still stream, but I can't promise anything. If Bot Lan
 ## How are you affording to work on Bot Land?
 I had some savings from past professional jobs going into this, so that's paying for Bot Land. My wife has a paying job and that pays for our day-to-day expenses.
 
+## Do you plan on making money with Bot Land? How?
+Yes. Bot Land will be a free-to-pay (but not pay-to-win) game. You can find out more about this [here](http://botland.net/share_with_others/monetization.html).
+
 ## How did you get the idea for Bot Land?
 In 2010, I was playing Diablo II and I was blown away by how many bots there were on the ladder. Diablo II is not a game designed to be played by bots, so by having one, a player could gain an incredible advantage in experience points and wealth (and even sell items for real money!). Seeing how the game had changed from the Diablo II that I knew, I began to wonder, "what if there was a game where everyone was expected to bot?"
 
@@ -105,7 +110,12 @@ From there, I went on to try to make several iterations of Bot Land (an RPG, ano
 I founded Xtonomous LLC with Ian, who was originally working as a game designer for Bot Land. He's since left the company due to time constraints. I've hired several contractors to work on art and UI.
 
 ## When will the game be out?
-Originally, Bot Land was slated for a beta release in August 2016. Due to changes in game design, I've had to push this date back. I'm aiming for January 2017 for an alpha/beta, and then mid 2017 for a release.
+Originally, Bot Land was slated for a beta release in August 2016. Due to changes in game design, I've had to push this date back. I'm aiming for an alpha version to be out in late January 2017. The game should be released around summer of 2017.
+
+## How is Bot Land different from other automation games like Screeps?
+I've always tried to make Bot Land as accessible as possible, meaning the game focuses on automation but isn't necessarily targeted at coders. The game has a relatively simple API and uses Blockly to make visual coding possible. Finally, there's no need to even write scripts at first, so new players should be able to dive in quickly and focus on learning the rest of the game and having fun!
+
+Comparing it directly to Screeps: Bot Land is free-to-play and is in the strategy genre as opposed to the MMORTS genre.
 
 ## What are loyalty points for?
 You can spend your points on "!lunchbrb" (25 pts - this puts your name into Adam's "BRB" screen at lunch time for a single day) or on !buylights (25 pts - a single-use token to control Adam's lights that expires at the end of the stream).
