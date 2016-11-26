@@ -21,13 +21,14 @@
 In the following example, nothing past `move('right');` will be executed:
 
     move('right');
+
     // This code never runs because "move" is a terminator, so the
     // above "move" statement will exit your update function.
     move('left');
 
 ## APIs
 
-### udpate()
+### update()
 
 Every script **must** include a top-level `update` function. This function will be called every time your bot gets a turn.
 
@@ -49,7 +50,7 @@ You may optionally define a top-level `init` function which will only be called 
 
 ### Directions
 
-When the API require a `direction`, the possible directions are : `up`, `right`, `down` and `left`.
+When the API requires a `direction`, the possible directions are : `up`, `right`, `down` and `left`.
 
 ### Hardware categories
 
@@ -68,6 +69,7 @@ If you attempt to use an API that requires hardware that you don’t have, it wi
     // This would normally terminate, but if you don't have Lasers
     // equipped, then it will be skipped.
     fireLasers('right');
+
     // This will always be hit if you don't have Lasers.
     move('left');
 
