@@ -1,5 +1,16 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.50 (November 28th, 2016)
+In general: added replay controls.
+ - Added better replay controls. You can now jump to a specific phase in a replay and you can slow down and speed up the replay rate.
+     - At any point where a game is playing out, you can press - or + on your keyboard (or numpad) to adjust the replay speed. This affects all game modes, so increasing the speed while playing out an attack will also have it be increased when defending.
+     - Allow for pressing space to pause/play replay.
+ - Allow for replaying while attacking. After attacking for at least one phase, a "Replay" button will appear that you can use to enter a pseudo Replay Mode that will allow you to see what happened so far during the game.
+ - Fix bug around exiting replay while it's playing. When you were watching a replay while you're attacking and you try to exit, it would cause an error. This was affecting a lot of people.
+ - Fixed a bug where you couldn't test your defense.
+ - There's currently a bug around the quick-edit-script button on a blueprint while in a game if the blueprint doesn't already have a script. For now, I just put in a window.alert telling you that the button doesn't work in that case.
+ - Fix bug where around replays and explosions. Explosions previously didn't take the replay speed into account, so they would either last for a really long time or a really short time. I also ensure that they at least get to render for one frame before "dying".
+
 # 0.0.49 (November 25th, 2016)
 In general: fix bugs.
  - Fix bug around canceling an attack. If you commenced an attack and then canceled (e.g. because it was taking too long), it wouldn't stop the journal from replaying, and that would cause huge bugs that people ran into constantly.
