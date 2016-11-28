@@ -80,6 +80,8 @@ The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.
 
 For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise.
 
+The black circle is for [OBS](https://obsproject.com/). I use this for streaming.
+
 ## Are you standing? Why? What desk do you have?
 I *may* be standing! I try to stand for a few hours every day if I can. I find that I move more when I'm standing, so I thinks it's better for my posture. The desk that I have is from Costco, and the approximate link is [here](http://web.archive.org/web/20160222192938/http://www.costco.com/Uptown-30%22-x-60%22-Height-Adjustable-Table.product.100215828.html), (the link kept changing, so I'm now linking to the Wayback Machine).
 
@@ -107,7 +109,7 @@ In 2010, I was playing Diablo II and I was blown away by how many bots there wer
 From there, I went on to try to make several iterations of Bot Land (an RPG, another RPG, an RTS) before Ian asked me one day the same sort of question: "what if we made a game about programming?" I'd been thinking about Bot Land for a while, and we eventually steered the new game toward what you see me developing today.
 
 ## How many people are working on Bot Land?
-I founded Xtonomous LLC with Ian, who was originally working as a game designer for Bot Land. He's since left the company due to time constraints. I've hired several contractors to work on art and UI.
+I founded Xtonomous LLC with Ian, who was originally working as a game designer for Bot Land. He's since left the company due to time constraints. I've hired several contractors to work on art and UI. I am the only developer.
 
 ## When will the game be out?
 Originally, Bot Land was slated for a beta release in August 2016. Due to changes in game design, I've had to push this date back. I'm aiming for an alpha version to be out in late January 2017. The game should be released around summer of 2017.
