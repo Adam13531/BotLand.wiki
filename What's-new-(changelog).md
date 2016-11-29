@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.51 (November 29th, 2016)
+In general: added experience/Botcoin progression.
+ - You now earn experience points when you win as an attacker (+50) or a defender (+250). Only 1000 can be earned per day.
+ - You can level up your computer when you get enough experience points. Given that it takes 16 days to earn enough experience points to level up, testing this won't really be possible yet.
+ - You now earn Botcoin every time you win an attack: +20, +15, +10, +8, +7, and then no reward for all subsequent wins of the day.
+ - You can now earn or lose Botcoin every time you defend. When you lose a defense, you lose 10 Botcoin, and when you win, you earn 20 Botcoin. The payout only happens once a day (based on midnight GMT), and it can't go below -50 or above 50.
+ - New accounts start with Lasers, Missiles, Artillery, Melee, Thrusters, Shield, and Reflect instead of a much larger inventory. There are also no duplicates granted any longer.
+ - Clicking the credit-card icon in the upper left of the News page will set a user's Botcoin to 10000. This is just a debug API that I'll disable eventually.
+
 # 0.0.50 (November 28th, 2016)
 In general: added replay controls.
  - Added better replay controls. You can now jump to a specific phase in a replay and you can slow down and speed up the replay rate.
