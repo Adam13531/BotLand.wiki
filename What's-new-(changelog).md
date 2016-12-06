@@ -1,5 +1,35 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.52 (December 6th, 2016)
+In general: tilesets and bugs.
+ - Added support for tilesets rather than a blue checkerboard Arena. The default tileset is the computer-y tileset that everyone will have for now. It is always randomized even during play sessions, but eventually that won't be the case.
+    - Sockets are now rendered underneath chips.
+ - Categorize hardware only as ATTACK or DEFENSE, not ATK/DEF/UTIL.
+ - Show BlueprintInfoPanel higher than replay text.
+ - Style cursor correctly for some Close buttons.
+ - When dragging a hardware or cosmetic slot off of a loadout, it will now highlight the background color in red to indicate that it will be deleted.
+ - Fix bug around updating attacker placement stats. The repro steps for the bug were as follows:
+    - Attack someone.
+    - Play a phase.
+    - When it's done, place a bot. The Commence button will be enabled.
+    - Click "replay".
+    - Replay the last phase.
+    - Exit the replay mode.
+    - After running these steps, the Commence button would no longer be
+enabled. This is now fixed.
+ - Show replay arrow when finished watching replay. To clarify: when you finished watching the last phase in a replay, it used to show you the "Play" button, but clicking it didn't do anything. Now, it will show you the "Replay" button (which is a circular arrow), and clicking it will play the first phase in the replay.
+ - Fix bugs around artillery shells not working.
+ - Fix various image issues
+ - Render percent completion for replays. The UI for this isn't great, but it's at least a way of letting users know how far along a replay they are (which is especially helpful for stalemate conditions that take a while to play out).
+ - Prevent editing/creating blueprints while testing your defense.
+ - Fix replay bug where you could still remove bots.
+ - Fix bug where replay button wasn't disabled. It is now disabled as soon as you press Commence rather than once the server has responded.
+ - When you enter replay mode as an attacker, the cancel button now exits replay mode instead of exiting the attack entirely.
+ - Fixed a bug where canceling out of testing a defense wouldn't just stop the test, it would go back to the main menu.
+ - Fixed a bug where canceling out of a defense while testing would leave your temporary blueprints on the client. Attempting to later use these blueprints would fail because they didn't exist on the server.
+ - Fixed a bug where sockets would stop showing up after testing your defense. This was because the game thought we were in the RESULTS phase.
+ - Fix HammerJS thresholds. There was a bug where sometimes users would click and it wouldn't get registered as a click. I'm assuming that what was really happening is that it was getting registered as a pan event instead of a tap, so users couldn't place bots easily. HiDeo gave me some HammerJS threshold code that could rectify this.
+
 # 0.0.51 (November 29th, 2016)
 In general: added experience/Botcoin progression.
  - You now earn experience points when you win as an attacker (+50) or a defender (+250). Only 1000 can be earned per day.
