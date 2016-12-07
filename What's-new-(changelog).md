@@ -1,5 +1,15 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.53 (December 7th, 2016)
+In general: artwork!
+ - Added artwork for 7 new bots: Battery, Bat, Crabby, Jaguar, Jackhammer, Scorpion, and Steamroller.
+ - Draw a "crosshair" of tiles highlighting the bot that you're about to place in the Arena.
+ - Information tables now show in the store and in your hardware inventory (when a piece of hardware is selected) that will describe the stats of each hardware. This isn't polished yet, so the information isn't displayed in the friendliest way.
+ - Allow for pressing T to toggle the tile grid.
+ - Lower HammerJS movement threshold from 100 to 30. This should make it more natural to pan around the Arena.
+ - Always show amount of chips placeable regardless of whether the panel is "expanded".
+ - Fix bug where number of wins showed as undefined when you lost a game.
+
 # 0.0.52 (December 6th, 2016)
 In general: tilesets and bugs.
  - Added support for tilesets rather than a blue checkerboard Arena. The default tileset is the computer-y tileset that everyone will have for now. It is always randomized even during play sessions, but eventually that won't be the case.
