@@ -101,7 +101,7 @@ Either way, I'd _like_ to still stream, but I can't promise anything. If Bot Lan
 I had some savings from past professional jobs going into this, so that's paying for Bot Land. My wife has a paying job and that pays for our day-to-day expenses.
 
 ## Do you plan on making money with Bot Land? How?
-Yes. Bot Land will be a free-to-pay (but not pay-to-win) game. You can find out more about this [here](http://botland.net/share_with_others/monetization.html).
+Yes. Bot Land will be a free-to-play (but not pay-to-win) game. You can find out more about this [here](http://botland.net/share_with_others/monetization.html).
 
 ## How did you get the idea for Bot Land?
 In 2010, I was playing Diablo II and I was blown away by how many bots there were on the ladder. Diablo II is not a game designed to be played by bots, so by having one, a player could gain an incredible advantage in experience points and wealth (and even sell items for real money!). Seeing how the game had changed from the Diablo II that I knew, I began to wonder, "what if there was a game where everyone was expected to bot?"
