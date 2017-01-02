@@ -27,7 +27,7 @@
  - [Will there be a tutorial for how to play the game? Is Bot Land too complex for new players?](#will-there-be-a-tutorial-for-how-to-play-the-game-is-bot-land-too-complex-for-new-players)
 
 ## What is Bot Land all about?
-[This video](https://www.youtube.com/watch?v=ZH2zoDOjIwE) (2m19s) sums up the overall gameplay of Bot Land. It's relatively dated now, but it should still give you a good idea about the game. If you'd rather read about it, then carry on:
+[This video](https://www.youtube.com/watch?v=ZH2zoDOjIwE) (4m31s) sums up the overall gameplay of Bot Land. It's relatively dated now, but it should still give you a good idea about the game. If you'd rather read about it, then carry on:
 
 Bot Land is an online, multiplayer strategy game with automation at its core. First, you create bots with hardware like Missiles, Cloaking, Artillery, Shields, etc. After that, you write scripts for them, which is essentially AI. If you don't want to write scripts, that's fine too—there is a library of premade scripts, and the default AI for a bot is pretty well fleshed-out, so you never have to delve into code. This is _not_ a game just for programmers!
 
