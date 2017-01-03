@@ -2,7 +2,7 @@ This page details what's new in each version of Bot Land.
 
 # 0.0.54 (January 3rd, 2017)
 In general: graphics.
- - Show tile grid as long as user has toggled it. Previously, the grid that would show in the Arena when you press 'T'would only be enabled if you could place a bot at the time. Now, it shows up as long as you've pressed 'T'.
+ - Show tile grid (by pressing 'T') even while a game is playing out. Note that this still doesn't work across games, so you have to enable it every time you enter the Arena.
  - Add new graphics: landmines, explosions, artillery shell, missile, reflect, "nope.png" (for showing that you can't place a bot somewhere).
  - Added 9 new bot families: Air, Drill, Ladybug, Mantis, Armadillo, Horse, Eye, Camera, Wrecking Ball. Also, I renamed these sprites:
     - Omega --> Default
