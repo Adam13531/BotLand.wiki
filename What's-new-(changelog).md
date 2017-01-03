@@ -1,5 +1,17 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.54 (January 3rd, 2017)
+In general: graphics.
+ - Show tile grid as long as user has toggled it. Previously, the grid that would show in the Arena when you press 'T'would only be enabled if you could place a bot at the time. Now, it shows up as long as you've pressed 'T'.
+ - Add new graphics: landmines, explosions, artillery shell, missile, reflect, "nope.png" (for showing that you can't place a bot somewhere).
+ - Added 9 new bot families: Air, Drill, Ladybug, Mantis, Armadillo, Horse, Eye, Camera, Wrecking Ball. Also, I renamed these sprites:
+    - Omega --> Default
+    - Geode --> Earth
+    - V8 --> Engine
+    - Blacksmith --> Fire
+ - Fix quick-edit-script button. Previously, I'd temporarily disabled the quick-edit-script button when you didn't have a script on a blueprint due to a bug where it couldn't associated the newly created script with the existing blueprint. I've just fixed that bug in this commit.
+ - Fix bug around preview entity. Fixed a bug where the preview entity and crosshair wouldn't show up after exiting replay mode (as an attacker) even though you had a selected blueprint.
+
 # 0.0.53 (December 7th, 2016)
 In general: artwork!
  - Added artwork for 7 new bots: Battery, Bat, Crabby, Jaguar, Jackhammer, Scorpion, and Steamroller.
