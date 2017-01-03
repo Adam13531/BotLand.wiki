@@ -2,6 +2,10 @@
 
 [http://play.bot.land](http://play.bot.land)
 
+# Changelog
+
+To get details about what's new in each version of Bot Land, just check the [changelog](https://github.com/Adam13531/Bot-Land-Wiki/wiki/What's-new-(changelog)).
+
 # Setting expectations
 
 Bot Land is by no means complete! The version that you’re seeing online would not even be considered an alpha, so please keep in mind that you’ll find bugs, a lack of explanation inside the game, and missing features.
