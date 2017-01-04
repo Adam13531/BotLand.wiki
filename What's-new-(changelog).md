@@ -1,5 +1,11 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.55 (January 4th, 2017)
+In general: force players into finishing games (see below).
+ - You are now forced to play against the defender you are matched with. Previously, you could cancel out of the match or refresh the page and the Account Server wouldn't remember who you were playing against. Now, canceling or refreshing will re-download the game that you were playing.
+ - Show preview images of cosmetic items in store
+ - Stop rendering waypoints. This was the green square that would show up at the upper left of the Arena when you selected a defending bot. This was confusing people since waypoints aren't fully supported in the game right now.
+
 # 0.0.54 (January 3rd, 2017)
 In general: graphics.
  - Show tile grid (by pressing 'T') even while a game is playing out. Note that this still doesn't work across games, so you have to enable it every time you enter the Arena.
