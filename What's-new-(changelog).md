@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.56 (January 9th, 2017)
+In general: unranked matches.
+ - Unranked matches are now possible. Previously, you could be paired up with someone you'd already played against, but all it would do is print a message on the Account Server saying that the match should be unranked. Now, unranked matches will not affect your Glicko scores. Unfortunately, I haven't updated the UI yet for this, so there's no indication that you're playing an unranked match (except for at the end of the match when it says that your rating hasn't changed).
+ - Fixed a few matchmaking issues. Matches WOULD be better if there were more players, but you probably won't notice any differences until there are >1000 players in Bot Land.
+
 # 0.0.55 (January 4th, 2017)
 In general: force players into finishing games (see below).
  - You are now forced to play against the defender you are matched with. Previously, you could cancel out of the match or refresh the page and the Account Server wouldn't remember who you were playing against. Now, canceling or refreshing will re-download the game that you were playing.
