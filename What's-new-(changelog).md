@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.57 (January 10th, 2017)
+In general: minor client-side improvements.
+ - Allow surrendering a game. The only weird thing I did here is that if you forfeit before playing even a single phase, the game will still be saved as a replay for the defender, but when they try to watch it, it will do a window.alert telling them that there is no associated replay data.
+ - When playing an unranked match, the client will now tell you that they're unranked before you play them. Unranked matches were already working on the server (in that they didn't affect your rating on completion), but there was no indication that you were playing in an unranked match until the very end of it on the client.
+
 # 0.0.56 (January 9th, 2017)
 In general: unranked matches.
  - Unranked matches are now possible. Previously, you could be paired up with someone you'd already played against, but all it would do is print a message on the Account Server saying that the match should be unranked. Now, unranked matches will not affect your Glicko scores. Unfortunately, I haven't updated the UI yet for this, so there's no indication that you're playing an unranked match (except for at the end of the match when it says that your rating hasn't changed).
