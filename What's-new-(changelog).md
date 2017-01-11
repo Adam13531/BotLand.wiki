@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.58 (January 11th, 2017)
+In general: bug fixes.
+ - Fix bug around incorrect placement stats. Due to incorrectly ordered code, I was always updating the amount of bots placed as an attacker for the entire game to 0. This meant that you were only limited by how many you could place in a single phase. That in itself led to another bug where you could only place 11 bots total in groups of up to 4, so players online would place 4, then 4, then try to place 4 again, and the client wouldn't stop them, but the server would and they'd have no explanation as to why.
+ - Fix CSS bug with the BlueprintSelector where changing between blueprints and chips would sometimes change the width of the panel which would push the canvas to the side (which would show some blank space off to the right).
+ - Fix bug around the blueprint info panel remaining open. If you went into Replay Mode as an attacker for a phase that you'd lost and selected one of your own bots (which was guaranteed to not exist at the end of the replay thanks to your losing), then exiting the replay would keep the info panel open, and what's more is that the edit/remove buttons would be enabled for a bot that no longer exists. That led to its own weird bugs. I've fixed them all by just closing the info panel at the end of a replay if the bot no longer exists.
+ - Fix a bug where blueprints disappear. When you would create a new script on an attack blueprint from the quick-edit-script button on the blueprint's icon, it would seemingly delete the blueprint. What was actually happening is that the blueprint would be categorized as a defense blueprint despite that you were attacking, so it wouldn't be visible. I've fixed this.
+ - Switch back to official Interact.js. If you end up with any weird mouse-drag issues (i.e. NOT mouse-click issues), then it's probably a result of this and you should report it to me.
+ - Remove outline on canvas. This was a subtle bug on Firefox.
+
 # 0.0.57 (January 10th, 2017)
 In general: minor client-side improvements.
  - Allow surrendering a game. The only weird thing I did here is that if you forfeit before playing even a single phase, the game will still be saved as a replay for the defender, but when they try to watch it, it will do a window.alert telling them that there is no associated replay data.
