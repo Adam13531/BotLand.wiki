@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.59 (January 13th, 2017)
+In general: lazily load images.
+ - Lazily load images in store. Previously, when you clicked the "Cosmetics" tab in the store, there was a long load time for two reasons: base64 data had to be generated, and then it had to be put in the DOM. However, this was done on every single item regardless of whether it was currently in-view in the DOM. I'm now using react-lazy-load, which means that we're only loading images for items that are in-view.
+
 # 0.0.58 (January 11th, 2017)
 In general: bug fixes.
  - Fix bug around incorrect placement stats. Due to incorrectly ordered code, I was always updating the amount of bots placed as an attacker for the entire game to 0. This meant that you were only limited by how many you could place in a single phase. That in itself led to another bug where you could only place 11 bots total in groups of up to 4, so players online would place 4, then 4, then try to place 4 again, and the client wouldn't stop them, but the server would and they'd have no explanation as to why.
