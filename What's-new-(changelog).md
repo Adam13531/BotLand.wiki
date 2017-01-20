@@ -1,5 +1,13 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.60 (January 20th, 2017)
+In general: rendering performance improvements.
+ - Upgraded to Pixi v4. This should give better rendering performance, especially on devices.
+ - Added a debug button on the News page to toggle the FPS display. This setting is not persistent. Also, FPS is shown by default.
+ - Fix several small bugs
+    - There was a bug where if you showed the cross-hairs to place a bot over a tile that was VERY far out-of-bounds, the cross-hairs would fade to an alpha of 0, and then I think it would go negative or something, which would cause it to render with full opacity.
+    - I am now rendering the preview entity (and the little 'X' indicator) even when the entity is out-of-bounds, that way you can tell that it can't be placed there.
+
 # 0.0.59 (January 13th, 2017)
 In general: lazily load images.
  - Lazily load images in store. Previously, when you clicked the "Cosmetics" tab in the store, there was a long load time for two reasons: base64 data had to be generated, and then it had to be put in the DOM. However, this was done on every single item regardless of whether it was currently in-view in the DOM. I'm now using react-lazy-load, which means that we're only loading images for items that are in-view.
