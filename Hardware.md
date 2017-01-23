@@ -75,9 +75,9 @@ Table of Contents
 
 | Tier | Burn Time | Duration | Cooldown | Damage |
 | --- | --- | --- | --- | --- |
-| 1 | 1 | 3 | 5 | 0 |
-| 2 | 2 | 4 | 4 | 0 |
-| 3 | 3 | 5 | 3 | 0 |
+| 1 | 2 | 3 | 5 | 100 |
+| 2 | 2 | 4 | 4 | 150 |
+| 3 | 3 | 5 | 3 | 150 |
 
 ## Landmines
 > Lays landmines that explode on enemy machines
@@ -103,7 +103,7 @@ Table of Contents
 | Tier | Damage | Cooldown |
 | --- | --- | --- |
 | 1 | 400 | 7 |
-| 2 | 450 | 4 |
+| 2 | 475 | 4 |
 | 3 | 550 | 4 |
 
 ## Missiles
@@ -166,7 +166,7 @@ Temporarily reflects missiles and lasers
 | Tier | Range | Cooldown |
 | --- | --- | --- |
 | 1 | N/A | N/A |
-| 2 | 5 | 15 |
+| 2 | 5 | 10 |
 | 3 | N/A | N/A |
 
 ## Thrusters
@@ -192,6 +192,6 @@ Temporarily reflects missiles and lasers
 
 | Tier | Damage | Duration | Cooldown |
 | --- | --- | --- | --- |
-| 1 | 200 | 4 | 5 |
-| 2 | 250 | 5 | 4 |
-| 3 | 300 | 6 | 3 |
+| 1 | 250 | 4 | 5 |
+| 2 | 300 | 5 | 4 |
+| 3 | 350 | 6 | 3 |
