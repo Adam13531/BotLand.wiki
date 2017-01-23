@@ -4,7 +4,7 @@ Please read through this before submitting an issue.
 
 ## Submitting new issues
 
-Before submitting a new issue, *please search to see if the issue has already been submitted.* This will help us keep up with the critical issues and reduce time spent on deleting duplicate issues. If the issue does exist, feel free to add information to the issue if it would be beneficial. For new issues, please follow this template:
+Before submitting a new issue, **please search [the existing issues] [issues] to see if it has already been submitted.** This will help us keep up with the critical issues and reduce time spent on deleting duplicate issues. If the issue does exist, feel free to add information to the issue if it would be beneficial. For new issues, please follow this template:
 
 ### Issue template
   - Steps to reproduce the bug
@@ -33,6 +33,4 @@ Click [here to submit a new issue] [issue]
 If a screenshot or video is helpful to describe the problem, please include one directly in the issue.
 
    [issue]: <https://github.com/Adam13531/Bot-Land-Wiki/issues/new>
-   [wiki]: <https://github.com/Adam13531/Bot-Land-Wiki/wiki>
-   [botland]: <http://bot.land>
-   [stream]: <http://www.twitch.tv/adam13531>
+   [issues]: <https://github.com/Adam13531/Bot-Land-Wiki/issues>
