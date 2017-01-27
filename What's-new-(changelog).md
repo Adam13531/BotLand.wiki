@@ -1,5 +1,32 @@
 This page details what's new in each version of Bot Land.
 
+# 0.0.61 (January 27th, 2017)
+In general: alpha preparation, bug fixes, and some new APIs.
+* User-defined code changes:
+  * Add findEntity API, which is sort of like "findClosestX" but more generic in that it can filter based   on [lowest|highest] [life|distance].
+  * Add APIs that will greatly impact how certain scenarios like repairing bots work: findEntities and filterEntities. findEntities will return all friendly or enemy entities of a specified type. filterEntities will then return a single entity based on up to two filters, e.g. "lowest distance" and then "lowest life".
+  * Added/removed some Blockly snippets. There are new ones around repairing and many now use the new findEntity API. I removed some premade scripts that were terrible and got rid of a few blocks that are now redundant or irrelevant (e.g. waypoint-related APIs).
+  * Allow "canTeleport" with no argument. Previously, having no argument meant that you were trying to teleport to an entity that didn't exist. Now, you can just do something like "if (canTeleport()) teleport(x-2,y+2);".
+* Alpha-preparation:
+  * Prevent players from buying hardware duplicates. When you attempt to purchase hardware (NOT cosmetic items) that you already own, you'll get an error.
+  * Added a button for filing a bug on GitHub.
+  * Disable salvage packs and pseudo money for Alpha.
+  * Disable selling items for the sake of Alpha.
+  * Remove debug API to grant Botcoin; clicking the credit-card icon no longer sets your Botcoin to 10000.
+  * Rebalance for Alpha. Adjusted almost all progression to make it MUCH faster.
+  * [Rebalance hardware](/Adam13531/BotLand/wiki/Hardware):
+    * Melee lv. 2 damage up from 450 to 475.
+    * Teleport cooldown down from 15 turns to 10.
+    * All Zapper levels' damage up 50 (to 250/300/350).
+    * Inferno Zapper levels buffed across the board (in either fire duration or direct damage).
+* Bug fixes:
+  * Fix [bug around forfeiting a game](/Adam13531/BotLand/issues/2).
+  * Fix bug around not being able to upgrade. I just had pointer-events set to 'none' on the parent div of the Upgrade button.
+  * Fix bug where on-fire sprite never went away. When igniting a bot, it would *appear* to be on fire forever despite not actually being on fire.
+  * Fix bug around dragging bots on mobile. I'd only had a mouse-event handler for updating the coordinates of the bot that you're dragging. I added a touch handler for it.
+  * Fix bugs around dragging BlueprintInfoPanel. There was a problem where the remove/edit/close buttons inside of the info panel did not work with touch events. This is due to this issue: https://github.com/taye/interact.js/issues/371
+  * Delete artillery shells at the end of a phase, Previously, artillery shells would still move toward their target and then sort of just hover there because nothing ever told them to explode. That was confusing for players, so I'm now deleting them when the phase ends.
+
 # 0.0.60 (January 20th, 2017)
 In general: rendering performance improvements.
  - Upgraded to Pixi v4. This should give better rendering performance, especially on devices.
