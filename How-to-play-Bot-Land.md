@@ -91,17 +91,17 @@ For more information about writing scripts, see [this section of the wiki](./Bot
 # Progression
 
 Progression in Bot Land involves:
- - Earning experience points (so that you can upgrade your computer)
- - Unlocking more hardware
- - Buying cosmetic items
- - Increasing your attack/defense ratings
+ - Earning experience points. This allows you to upgrade your computer so that you can place more bots and chips.
+ - Unlocking more hardware. This gives you access to more weaponry/armor that you can use in the game.
+ - Buying cosmetic items. This makes your bots look pretty.
+ - Increasing your attack/defense ratings. These affect your overall ranking in Bot Land.
 
 To read more detail about all of this, check out [the design document](https://docs.google.com/document/d/1mrd49PH4w2mRt_v87N1sUZL5_RFzcI31H_Qn44ypQHk). Progression has been sped up for the sake of testing Alpha though:
 
  - Botcoin
    - You earn 1 Botcoin every time you win an attack against someone else. You can get up to 25 Botcoin/day this way.
    - You lose 10 Botcoin when another player beats your defense, and gain 20 Botcoin when you successfully defend. This is paid out once per day (midnight UTC) and is capped between -10 and +25 Botcoin per day.
-   - The above mean that you can earn a maximum of +50 Botcoin per day.
+   - This means that you can earn a maximum of 50 Botcoin per day.
    - Hardware items cost 50 Botcoin.
    - Cosmetic items cost 20 Botcoin.
  - Experience
