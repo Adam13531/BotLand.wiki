@@ -2,6 +2,10 @@
 
 [http://play.bot.land](http://play.bot.land)
 
+# What gives? It's not online!
+
+During Alpha, Bot Land will probably only be online while [I'm streaming](https://www.twitch.tv/Adam13531). [Find out more here](../FAQ#why-isnt-the-game-online).
+
 # Changelog
 
 To get details about what's new in each version of Bot Land, just check the [changelog](https://github.com/Adam13531/Bot-Land-Wiki/wiki/What's-new-(changelog)).
@@ -82,7 +86,7 @@ When editing your defense or attacking someone else, you can create or edit blue
 
 Blockly is selected by default. This is a visual way of editing scripts. I suggest sticking to the **Snippets** menu as much as possible to simplify things.
 
-For more information about writing scripts, see [this section of the wiki](./Bot-Land-APIs).
+For more information about writing scripts, see [this section of the wiki](../Bot-Land-APIs).
 
 # Progression
 
