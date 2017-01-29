@@ -8,20 +8,80 @@ To get details about what's new in each version of Bot Land, just check the [cha
 
 # Setting expectations
 
-Bot Land is by no means complete! The version that you’re seeing online would not even be considered an alpha, so please keep in mind that you’ll find bugs, a lack of explanation inside the game, and missing features.
+Bot Land is by no means complete! It is currently in [Alpha][alpha], so please keep in mind that you’ll find bugs, a lack of explanation inside the game, and missing features. Read more about [Alpha][alpha] here.
 
-# Attacking
+# Video intro
+[Watch here](https://www.youtube.com/watch?v=ZH2zoDOjIwE) - this doesn't cover everything, but it can act as a basic tutorial for now.
 
-To attack another player, press the **Attack** button at the bottom right.
+# News screen (main page)
+![News screen](http://i.imgur.com/8zQaTO3.png)
 
-**Goal:** as an attacker, your goal is to destroy the enemy CPU. You have 3 phases in which to accomplish this goal.
-
-**Placing bots:** you have lots of time to figure out where best to place your bots. To place bots, select a blueprint (either by clicking it or pressing the corresponding number key on your keyboard) and then left-click somewhere in the Arena. Left-clicking a placed bot will unplace it.
+From here, you can:
+ - Edit your defense (lower left)
+ - Attack someone (lower right)
+ - Enter the store (upper right)
+ - Watch replays (left side)
+ - Toggle some debug functions (right side)
 
 # Defending
 
-## Setting up a defense
+To create or edit your defense, press the **Edit Defense** button at the bottom left of the News page. You'll need to create blueprints by clicking the **+** button at the left side (see [this section](#blueprints)).
 
-To create a defense, press the **Edit Defense** button at the bottom left.
+![Defending a player](http://i.imgur.com/xIMv6bx.png)
 
-Place bots and towers such that they will defend the CPU. You can test your defense using the button at the bottom right (and you can end the test early by pressing the cancel button). When you’re happy with the defense, make sure to save it!
+**Placing bots:** to place bots, select a blueprint (either by clicking it or pressing the corresponding number key on your keyboard) and then left-click somewhere in the Arena. Left-clicking a placed bot will unplace or overwrite the existing one depending on what you have selected.
+
+**Placing chips:** click the "Chips" button at the bottom left to see which chips are available to be placed. Chips can only be placed in sockets. They provide a buff to all of your bots regardless of where they're located, but they can be destroyed.
+
+You can relocate already-placed bots and chips by dragging them around the Arena.
+
+**Testing/saving your defense**: test your defense using the button at the bottom right (and you can end the test early by pressing the cancel button). When you’re happy with the defense, make sure to save it!
+
+**Upgrading your computer**: when you've earned enough experience points, you can [upgrade your computer](https://docs.google.com/document/d/1mrd49PH4w2mRt_v87N1sUZL5_RFzcI31H_Qn44ypQHk/edit#heading=h.i95ewjjag103). This lets you place more bots and chips so that you can make more complex strategies. However, your opponents will also be able to place more bots. Make sure to save your defense after upgrading your computer.
+
+# Attacking
+
+To attack another player, press the **Attack** button at the bottom right of the News page.
+
+![Attacking another player](http://i.imgur.com/HfkIzZy.png)
+
+**Goal:** as an attacker, your goal is to destroy the enemy CPU. You have 3 phases in which to accomplish this goal.
+
+**Inspecting enemy bots**: the first thing to do when attacking is to try to figure out the enemy's weaknesses. You can do this by clicking the enemy bots to see their blueprints. You can also inspect their chips by clicking them.
+
+**Placing bots**: placing bots while attacking works almost identically to placing them while defending. However, you cannot place bots too close to the enemy CPU. Also, you're limited in how many bots you can place both in the current phase and in the overall game.
+
+**Commencing**: when you're happy with how you've placed your bots, press **Commence** to see how your bots will do.
+
+# Speed controls
+
+If the game is playing out too slowly, press **+**/**-** on your keyboard to change the replay speed. As of January 29th, 2017, there is a single speed that affects every game mode (defense, attack, and replay), so this can be done anywhere.
+
+# Buying items
+
+Click the **Store** button from the News page to purchase items.
+
+![Store page](http://i.imgur.com/EeBucAL.png)
+
+Here, you can toggle between **Hardware** and **Cosmetics**. Your money is shown at the top (39755 in the image I've linked). Click items to find out more about them.
+
+# Blueprints
+
+When editing your defense or attacking someone else, you can create or edit blueprints at the left side.
+
+![Editing a blueprint](http://i.imgur.com/gfnDsAG.png)
+
+**Editing cosmetics**: click the **Edit** button on the left side to modify the appearance of your bot. You can only use items that you've already purchased from the store.
+**Editing hardware**: click the **Edit** button on the right side to modify the functional components of your bot. From here, drag items from your inventory to your first empty slot. The level is chosen depending on where you drop the hardware as shown in this image:
+
+![Dragging Missiles level 2 onto my bot](http://i.imgur.com/8lKBkKg.png)
+
+**Setting up a script**: use the section at the bottom left to customize the behavior of your bot (you should see a **Create new script** button there).
+
+![Creating a simple Blockly script](http://i.imgur.com/37zpnTa.png)
+
+Blockly is selected by default. This is a visual way of editing scripts. I suggest sticking to the **Snippets** menu as much as possible to simplify things.
+
+For more information about writing scripts, see [this section of the wiki](../Bot-Land-APIs).
+
+   [alpha]: <https://docs.google.com/document/d/1b4JXG0hTMB2fKiUtiBoRK11dQoe0L26S24JXuhnAJJQ/edit#>
