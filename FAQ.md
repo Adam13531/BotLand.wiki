@@ -1,4 +1,3 @@
-
 # FAQ (Adam13531 / Bot Land)
  - [What is Bot Land all about?](#what-is-bot-land-all-about)
  - [Why isn't the game online?](#why-isnt-the-game-online)
@@ -34,7 +33,9 @@ Bot Land is an online, multiplayer strategy game with automation at its core. Fi
 
 ## Why isn't the game online?
 
-The biggest reason why the game isn't online sometimes is that I've already gotten all of the feedback that I need from a particular build. Once we get to a proper alpha/beta release of the game, I think the game will be online much more frequently. Until then, it's usually only online for as long as it takes people to test things out.
+For now, the game is only online while I'm streaming. This is the case because:
+ - First impressions are everything. When people find the game through the stream, they can talk to me directly. When they find the game through a site like reddit, they could think that it's a complete game that's just in bad shape.
+ - It costs money for every hour that I keep the infrastructure online.
 
 ## Are there any rules that I have to follow in chat?
 
@@ -113,7 +114,7 @@ From there, I went on to try to make several iterations of Bot Land (an RPG, ano
 I founded Xtonomous LLC with Ian, who was originally working as a game designer for Bot Land. He's since left the company due to time constraints. I've hired several contractors to work on art and UI. I am the only developer.
 
 ## When will the game be out?
-Originally, Bot Land was slated for a beta release in August 2016. Due to changes in game design, I've had to push this date back. I'm aiming for an alpha version to be out in late January 2017. The game should be released around summer of 2017.
+Originally, Bot Land was slated for a beta release in August 2016. Due to changes in game design, I've had to push this date back. Alpha was launched on January 30th, 2017. Beta should be out several months later. Read more in [the Schedule section in the Alpha document here](https://docs.google.com/document/d/1b4JXG0hTMB2fKiUtiBoRK11dQoe0L26S24JXuhnAJJQ/edit#heading=h.63zz64shi0d1).
 
 ## How is Bot Land different from other automation games like Screeps?
 I've always tried to make Bot Land as accessible as possible, meaning the game focuses on automation but isn't necessarily targeted at coders. The game has a relatively simple API and uses Blockly to make visual coding possible. Finally, there's no need to even write scripts at first, so new players should be able to dive in quickly and focus on learning the rest of the game and having fun!
