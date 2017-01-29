@@ -82,6 +82,6 @@ When editing your defense or attacking someone else, you can create or edit blue
 
 Blockly is selected by default. This is a visual way of editing scripts. I suggest sticking to the **Snippets** menu as much as possible to simplify things.
 
-For more information about writing scripts, see [this section of the wiki](../Bot-Land-APIs).
+For more information about writing scripts, see [this section of the wiki](./Bot-Land-APIs).
 
    [alpha]: <https://docs.google.com/document/d/1b4JXG0hTMB2fKiUtiBoRK11dQoe0L26S24JXuhnAJJQ/edit#>
