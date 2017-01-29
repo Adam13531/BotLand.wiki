@@ -84,4 +84,26 @@ Blockly is selected by default. This is a visual way of editing scripts. I sugge
 
 For more information about writing scripts, see [this section of the wiki](./Bot-Land-APIs).
 
+# Progression
+
+Progression in Bot Land involves:
+ - Earning experience points (so that you can upgrade your computer)
+ - Unlocking more hardware
+ - Buying cosmetic items
+ - Increasing your attack/defense ratings
+
+To read more detail about all of this, check out [the design document](https://docs.google.com/document/d/1mrd49PH4w2mRt_v87N1sUZL5_RFzcI31H_Qn44ypQHk). Progression has been sped up for the sake of testing Alpha though:
+
+ - Botcoin
+   - You earn 1 Botcoin every time you win an attack against someone else. You can get up to 25 Botcoin/day this way.
+   - You lose 10 Botcoin when another player beats your defense, and gain 20 Botcoin when you successfully defend. This is paid out once per day (midnight UTC) and is capped between -10 and +25 Botcoin per day.
+   - The above mean that you can earn a maximum of +50 Botcoin per day.
+   - Hardware items cost 50 Botcoin.
+   - Cosmetic items cost 20 Botcoin.
+ - Experience
+   - Everyone starts at a computer level of 2.
+   - You earn 100 experience by beat another player's defense.
+   - You earn 400 experience by successfully defending.
+   - You cannot earn more than 4000 experience per day.
+
    [alpha]: <https://docs.google.com/document/d/1b4JXG0hTMB2fKiUtiBoRK11dQoe0L26S24JXuhnAJJQ/edit#>
