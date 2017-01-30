@@ -1,5 +1,11 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.0 (January 30th, 2017) - **Alpha launch**
+In general: launch Alpha.
+* Stop showing FPS by default.
+* Add some news items instead of placeholder text.
+* Add Google Analytics for just the main page.
+
 # 0.0.61 (January 27th, 2017)
 In general: alpha preparation, bug fixes, and some new APIs.
 * User-defined code changes:
