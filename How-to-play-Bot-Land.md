@@ -14,6 +14,10 @@ To get details about what's new in each version of Bot Land, just check the [cha
 
 Bot Land is by no means complete! It is currently in [Alpha][alpha], so please keep in mind that you’ll find bugs, a lack of explanation inside the game, and missing features. Read more about [Alpha][alpha] here.
 
+# Ad-blockers
+
+Please disable your ad-blockers (uBlock, AdBlock, uMatrix, etc.) on [Bot Land](play.bot.land) so that Adam can collect anonymous Google Analytics data. Thanks!
+
 # Video intro
 [Watch here](https://www.youtube.com/watch?v=ZH2zoDOjIwE) - this doesn't cover everything, but it can act as a basic tutorial for now.
 
