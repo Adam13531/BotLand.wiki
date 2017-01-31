@@ -1,5 +1,18 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.1 (January 31st, 2017)
+In general: handle Alpha feedback
+* Balance changes
+ * Move chips to make them easier to defend. The top- and bottom-most chips have been moved farther to the left so that they're closer to your CPU. This is another effort to improve defenders' win ratios.
+ * Double life value of all chips
+* Require players to place all defense bots. Previously, you were allowed to place any number UP TO the maximum, but you weren't forced to place the maximum. This should make it so that all defenses that players find online will at least have bots in it even if the bots don't do anything.
+* Give everyone Steamroller cosmetic set. New accounts will automatically be given all three Steamroller parts. The buy price is set to 0 so that old accounts can benefit too.
+* Delete oldest replay when at max. When attempting to save a new replay while you're already at the maximum number of allowed replays, the oldest one is now deleted no matter what. Previously, I tried to delete replays where you'd won over replays where you lost so that you could learn more from the replay, and I also tried to take whether you'd viewed the replay into account. Those rules were a little bit complex and I'm not sure if they made as much sense as sorting chronologically.
+* Prevent exporting defense from outside of editing. I think people were accidentally hitting the 'X' key while attacking another player, and because your defense may not have been loaded, I think this led to your defense getting wiped out. I sort of addressed this in a previous bug by requiring that you always have the maximum number of allowed defender bots placed before being able to save, but this should address the cause of the issue instead of a symptom.
+* Lower matchmake rate limit from 10s to 2s.
+* Apply Google Analytics to most pages. When transitioning between pages, I now call into Google Analytics, that way I capture everything from one code location.
+* Stop trying to download wall.png. This was resulting in a 404 even though wall.png wasn't being used.
+
 # 0.1.0 (January 30th, 2017) - **Alpha launch**
 In general: launch Alpha.
 * Stop showing FPS by default.
