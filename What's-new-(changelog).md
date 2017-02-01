@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.2 (February 1st, 2017)
+In general: high-priority bug fixes.
+* Fix GitHub issue Adam13531/BotLand#3. The isDirty flag was not getting reset when we saved your scripts, so the "you have unsaved changes" dialog would pop up all the time.
+* Replace window.alert almost everywhere.
+* Fix GitHub issue Adam13531/BotLand#9. I doubled the press threshold from 100ms to 200ms because a lot of players were complaining about their "tap" action being interpreted as a "press" action.
+* Compress images using pngquant. I'd hacked this together for version 0.1.1, but now I'm doing it properly in version 0.1.2.
+* Fix link to EULA and PP.
+* Fix GitHub issue Adam13531/BotLand#10. News links now open in new tabs.
+
 # 0.1.1 (January 31st, 2017)
 In general: handle Alpha feedback
 * Balance changes
