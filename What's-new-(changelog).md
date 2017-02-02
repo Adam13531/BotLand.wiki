@@ -1,5 +1,20 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.3 (February 2nd, 2017)
+In general: tackle Alpha feedback.
+* Force attackers to use all bots in a game. Note: attackers can still place however many they want per phase as long as it will allow them to use all of their bots over the course of the entire game. For example, if you're allowed to place 2 per phase and 5 for the whole game and you place only a single bot in the first phase, then you should be forced into placing two bots in each subsequent phase so that you can still hit 5 bots total.
+* Fix the balancing of testing your own defense:
+  * When testing your defense on smaller Arena sizes, bots will still be deployed.
+  * When testing your defense on lower computer levels, fewer AI bots will be deployed.
+* Increase max bot and script name lengths from 12 to 25 characters.
+* Increase amount of scripts from 8 to 16.
+* Differentiate the first 6 computer levels in Arena size (earlier levels are smaller).
+* Stop creating a bot for new accounts. I used to make 'BotLad' which had Lasers lv. 3 (and nothing else) on it for users, but I don't think it's helping with anything, so this forces users to make their own bots for defending.
+* Unranked matches no longer affect stats. Previously, even unranked matches would result in experience points, num_wins and num_losses getting updated, and also Botcoin payouts. None of those things happen any longer.
+* Add link to rankings on the News page. I don't have ranking information in a more consumable way, so as a stop- gap measure, I'm putting a link to the CodePen that maytim made.
+* Add confirmations via the new Modal dialog. There was one confirmation already in the game ("are you sure you want to go back to the main menu when you have unsaved changes?"); I converted that to use the new Modal dialog. I added confirmations for deleting a blueprint, deleting a script, and forfeiting a match.
+* Fetch battle log more frequently. The battle log is fetched automatically every minute instead of every 5 minutes. Also, it's only done automatically when the page has the focus.
+
 # 0.1.2 (February 1st, 2017)
 In general: high-priority bug fixes.
 * Fix [unsaved change confirmation bug](/Adam13531/BotLand/issues/3). The isDirty flag was not getting reset when we saved your scripts, so the "you have unsaved changes" dialog would pop up all the time.
