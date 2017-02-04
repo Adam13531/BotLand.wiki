@@ -1,3 +1,19 @@
+# How does attack priority work in Bot Land?
+
+There is a Blockly block that looks like this in Bot Land:
+
+![Set attack priority Blockly block](http://i.imgur.com/3izmH0V.png)
+
+This *only* comes into play when you attempt to attack in a generic way and you have multiple possible targets. For example, if you have a target stored in the `enemy` variable and you call `fireLasers(enemy)`, attack priority would not be considered because you specified a particular target. However, in this situation:
+
+![Bot, CPU, and chip close by](http://i.imgur.com/lKwZpFk.png)
+
+Imagine if your bot was positioned at the 'X' in the image. There's a CPU to the left, a bot above, and a chip to the right. If you were to call `fireLasers()`, it would consult your attack priority to figure out which to hit.
+
+Now imagine that the bot in the image is too far away to be hit by your lasers. Your attack priority will only consider between CPUs and chips. I.e. it will *not* attempt to move closer to the bot even if you are able; that's the job of your movement code.
+
+Make sure you consider the attack range and properties of each weapon. For example, Artillery has a minimum range of 5 tiles, so nothing in the picture above is a possible target because they're too close. Thus, your attack priority isn't considered at all.
+
 # Why isn't there a team-based game mode in Bot Land?
 (answer first written on February 3rd, 2017)
 
