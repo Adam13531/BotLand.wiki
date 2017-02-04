@@ -1,3 +1,8 @@
+# Why isn't there a team-based game mode in Bot Land?
+(answer first written on February 3rd, 2017)
+
+Think of some popular team games: Overwatch, League of Legends, even real-world games like football. If you were to try to play any of those games by yourself against a team of players, there's no way you would win; they're all speed- and dexterity-based games. Bot Land has no speed or dexterity component. As is mentioned elsewhere on this page, copying and pasting strategies is trivially easy. If you were to play Bot Land as a 1v5 with no time limit, then you would actually stand a decent chance at winning the game. *With* a time limit the game becomes be more about speed-coding than strategizing. That's not a bad thing in general, but it would greatly change the target audience of Bot Land. Thus, the biggest reason why I don't think a team-based mode is worthwhile is because the game design doesn't benefit from having multiple players on the same team. Sure, there's a social aspect (assuming you don't just exploit the system and play on five separate accounts at once!), but I hope to eventually add that in Bot Land in a way that meshes better with the game design.
+
 # Why can't you challenge arbitrary players in Bot Land?
 (answer first written on February 3rd, 2017)
 
