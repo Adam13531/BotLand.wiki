@@ -176,7 +176,7 @@ Temporarily reflects missiles and lasers
 | 3 | N/A | N/A |
 
 ## Thrusters
-> Lowers post-movement cooldown
+> Passively lowers post-movement cooldown.
 
 | Tier | Cooldown |
 | --- | --- |
