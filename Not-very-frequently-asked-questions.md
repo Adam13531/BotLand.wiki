@@ -6,7 +6,7 @@ Every bot has a default vision range of 5 tiles:
 
 This means that the red bot can see the blue bot and vice versa. Remember that Bot Land uses [Manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry), meaning that a tile diagonally adjacent to you is two tiles away.
 
-When you call `activateSensors()` in your script, you'll extend that range by 2 tiles for a short time (~3 turns at the time of writing). This lets you find enemies from farther away and it also enables you to shoot Artillery up to 7 tiles away. `activateSensors()` does not require any hardware; all bots have access to it.
+When you call `activateSensors()` in your script, you'll extend that range by 2 tiles for a short time (~3 turns at the time of writing). This lets you find enemies from farther away and it also enables you to shoot Artillery up to 7 tiles away. `activateSensors()` does not require any hardware; all bots have access to it. Activating your sensors is a terminator meaning that it does cost a turn to use it.
 
 Keep in mind that bots cannot sense cloaked entities by default. For more information, see [this](https://github.com/Adam13531/BotLand/wiki/Bot-Land-APIs#cloaking).
 
