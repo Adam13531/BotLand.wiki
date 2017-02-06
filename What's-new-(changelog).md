@@ -1,5 +1,18 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.4 (February 6th, 2017)
+In general: tackle Alpha feedback.
+ - [Fix bug around quick-edit-script button](/Adam13531/BotLand/issues/36). This was a bug around the quick-edit-script button when you associated a new or different script with the blueprint.
+ - [Fix another unsaved-changes confirmation problem](/Adam13531/BotLand/issues/37). Forfeiting a game no longer triggers an "unsaved changes" dialog even if you had unsaved changes. In the case that you DO have unsaved changes, it will now warn you that you'll lose those.
+ - [Fix bugs around the "forfeit" button](/Adam13531/BotLand/issues/34) (also also fixes [#15]((/Adam13531/BotLand/issues/15))). Disable forfeit button appropriately, either while a match is playing out or once it's done.
+ - Stop saving password to localStorage. I'm letting the browser save the name/password when logging in or registering.
+ - Update hardware descriptions. Many of them used to be "Base Artillery Description" or something equally uninformative.
+ - Rework cooldowns so that they're never negative. Previously, cooldowns in the UI would show as negative sometimes because the "real" cooldown was always (cooldown + duration). This meant that if Shield had a duration of 12 and we wanted the cooldown to be 7 that we'd have to represent the cooldown as -5. Now, we can just say the cooldown is 7, which makes more sense for everyone.
+ - Fix all target="_blank" links to have a "rel" tag. Without doing this, the page that I open could control Bot Land via redirect or impacting performance.
+ - Allow EMP('REPAIR') through Blockly. All other EMP variations were already allowed, but Repair wasn't for some reason.
+ - Clean up settings/logout. I didn't actually implement either of these yet, but now they are consistent in their use of icon+text, and the unimplemented features now pop up an alert telling you that I haven't coded them.
+ - Add Blockly snippet for activateSensors. This used to only exist in the premade Artillery script.
+
 # 0.1.3 (February 2nd, 2017)
 In general: tackle Alpha feedback.
 * Force attackers to use all bots in a game. Note: attackers can still place however many they want per phase as long as it will allow them to use all of their bots over the course of the entire game. For example, if you're allowed to place 2 per phase and 5 for the whole game and you place only a single bot in the first phase, then you should be forced into placing two bots in each subsequent phase so that you can still hit 5 bots total.
