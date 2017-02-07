@@ -392,3 +392,4 @@ Returns `true` if the value is not `null` and is not `undefined`. This is useful
 | `distanceTo()` | `getDistanceTo()` |
 | `pursueBot()` | `moveTo()` |
 | `pursue()` | `moveTo()` |
+| `canSense()` | `canSenseEntity()` |
