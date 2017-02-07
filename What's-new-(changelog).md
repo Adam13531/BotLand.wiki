@@ -1,5 +1,13 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.5 (February 7th, 2017)
+In general: added Area Repair!
+ - Add Area Repair hardware.
+ - Animate explosions using new sprites. This was mostly for testing, so you'll still see changes here eventually.
+ - Fix [bug where you were able to save your defense while testing it](/Adam13531/BotLand/issues/31).
+ - Fix bug around updating placement stats. When deleting a blueprint, all placed bots corresponding to that blueprint would get deleted, but the placement statistics wouldn't get updated. This could result in the "Commence" button being enabled when it shouldn't have been.
+ - Make it clearer how to go from Store to News. It used to be in the upper right of the page just floating around and a lot of people were confused. Now it's at the bottom left where "STORE FOOTER CONTENT HERE" used to be.
+
 # 0.1.4 (February 6th, 2017)
 In general: tackle Alpha feedback.
  - [Fix bug around quick-edit-script button](/Adam13531/BotLand/issues/36). This was a bug around the quick-edit-script button when you associated a new or different script with the blueprint.
