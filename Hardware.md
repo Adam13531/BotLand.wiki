@@ -109,8 +109,8 @@ Bots can attack, move, teleport, etc. while cloaked. There are some soft counter
 
 | Tier | Damage | Charge cooldown |
 | --- | --- | --- |
-| 1 | 400 | 7 |
-| 2 | 475 | 4 |
+| 1 | 350 | 7 |
+| 2 | 450 | 4 |
 | 3 | 550 | 4 |
 
 ## Missiles
