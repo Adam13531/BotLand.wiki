@@ -18,6 +18,7 @@ Table of Contents
 * [Reflect](#reflect)
 * [Regen](#regen)
 * [Repair](#repair)
+* [Area Repair](#area-repair)
 * [Shield](#shield)
 * [Stunning lasers](#stunning-lasers)
 * [Teleport](#teleport)
@@ -147,6 +148,15 @@ Temporarily reflects missiles and lasers
 | 1 | 50 | 1 |
 | 2 | 100 | 1 |
 | 3 | 150 | 1 |
+
+## Area Repair
+> Repairs all allies within a certain range.
+
+| Tier | Heals | Range | Cooldown |
+| --- | --- | --- | --- |
+| 1 | 50 | 3 | 8 |
+| 2 | 100 | 3 | 8 |
+| 3 | 150 | 3 | 8 |
 
 ## Shield
 > Creates a shield to absorb damage
