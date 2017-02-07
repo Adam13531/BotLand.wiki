@@ -113,7 +113,7 @@ Teleports your bot to the target location or entity.
 
 ---
 
-##### `pursue(item)`
+##### `pursue(item|entity)` or `moveTo(item)` or `pursueBot(entity)`
 
 // TODO
 
@@ -359,7 +359,7 @@ This returns an `entity` representing the closest resource, or `null` if you can
 
 ---
 
-##### `canSense(entity)`
+##### `canSense(entity)` or `canSenseEntity(entity)`
 
 Returns `true` if you can sense the target entity (meaning they’re within vision range and they’re not cloaked).
 
