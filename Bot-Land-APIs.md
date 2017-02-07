@@ -12,6 +12,7 @@
     + [Support](#support)
   * [Built-in Functions](#built-in-functions)
   * [Built-in Util Functions](#built-in-util-functions)
+  * [Built-in Math Functions](#built-in-math-functions)
   * [Built-in Variables](#built-in-variables)
   * [Built-in Aliases](#built-in-aliases)
 
@@ -390,6 +391,54 @@ Clamps `number` within the `lower` and `upper` bounds.
 
 ---
 
+##### `size(Array|string)`
+
+Returns the size of an Array or a string.
+
+---
+
+## Built-in Math Functions
+
+_Note: These functions will **NOT** terminate your turn._
+
+---
+
+##### `abs(number)`
+
+Returns the absolute value of `number`.
+
+---
+
+##### `floor(number)`
+
+Returns the largest integer less than or equal to `number`.
+
+---
+
+##### `ceil(number)`
+
+Returns the smallest integer greater than or equal to `number`.
+
+---
+
+##### `round(number)`
+
+Returns the value of `number` rounded to the nearest integer.
+
+---
+
+##### `min(value1[, value2[, ...]])`
+
+Returns the smallest between multiple numbers.
+
+---
+
+##### `max(value1[, value2[, ...]])`
+
+Returns the largest between multiple numbers.
+
+---
+
 ## Built-in Variables
 
 | Variables | Description | Type |
@@ -414,3 +463,4 @@ Clamps `number` within the `lower` and `upper` bounds.
 | `canSense()` | `canSenseEntity()` |
 | `EMP()` | `emp()` |
 | `canEmp()` | `canEMP()` |
+| `count()` | `size()` |
