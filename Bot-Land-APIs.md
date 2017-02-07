@@ -11,6 +11,7 @@
     + [Offense](#offense)
     + [Support](#support)
   * [Built-in Functions](#built-in-functions)
+  * [Built-in Util Functions](#built-in-util-functions)
   * [Built-in Variables](#built-in-variables)
   * [Built-in Aliases](#built-in-aliases)
 
@@ -227,7 +228,7 @@ When using EMP it affects an area. Any bot trying to use the selected hardware i
 
 ## Built-in Functions
 
-*Note: These functions will **NOT** terminate your turn.*
+_Note: These functions will **NOT** terminate your turn._
 
 ---
 
@@ -323,18 +324,6 @@ Returns `true` if there’s a mine that you can sense at the given coordinates. 
 
 ---
 
-##### `percentChance(number)`
-
-Returns `true “number%”` of the time. For example, if you pass in 50, this will return true half the time. If you pass 100, this will always return true.
-
----
-
-##### `randInt(inclusiveMin, exclusiveMax)`
-
-Generates a random integer between `inclusiveMin` and `exclusiveMax`.
-
----
-
 ##### `willMissilesHit(entity | undefined)`
 
 If you pass an entity, this will return `true` if you can sense the target entity and it’s within missile range.
@@ -374,6 +363,30 @@ Returns `true` if you can sense the target entity (meaning they’re within visi
 ##### `exists(anyValue)`
 
 Returns `true` if the value is not `null` and is not `undefined`. This is useful for checking return values of APIs like `findClosestEnemyBot()` to make sure they exist.
+
+---
+
+## Built-in Util Functions
+
+_Note: These functions will **NOT** terminate your turn._
+
+---
+
+##### `percentChance(number)`
+
+Returns `true “number%”` of the time. For example, if you pass in 50, this will return true half the time. If you pass 100, this will always return true.
+
+---
+
+##### `randInt(inclusiveMin, exclusiveMax)`
+
+Generates a random integer between `inclusiveMin` and `exclusiveMax`.
+
+---
+
+##### `clampNumber(number, lower, upper)`
+
+Clamps `number` within the `lower` and `upper` bounds.
 
 ---
 
