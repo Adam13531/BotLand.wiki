@@ -269,6 +269,12 @@ Returns `true` if you can zap (which means you have the Zapper hardware and it�
 
 ---
 
+##### `canEMP()`
+
+Returns `true` if you can EMP (which means you have the EMP hardware and it’s not on cooldown).
+
+---
+
 ##### `canReflect()`
 
 Returns `true` if you can reflect (which means you have the Reflect hardware and it’s not on cooldown).
@@ -394,3 +400,4 @@ Returns `true` if the value is not `null` and is not `undefined`. This is useful
 | `pursue()` | `moveTo()` |
 | `canSense()` | `canSenseEntity()` |
 | `EMP()` | `emp()` |
+| `canEmp()` | `canEMP()` |
