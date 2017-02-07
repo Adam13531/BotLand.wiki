@@ -393,3 +393,4 @@ Returns `true` if the value is not `null` and is not `undefined`. This is useful
 | `pursueBot()` | `moveTo()` |
 | `pursue()` | `moveTo()` |
 | `canSense()` | `canSenseEntity()` |
+| `EMP()` | `emp()` |
