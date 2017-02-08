@@ -375,7 +375,7 @@ Takes in an array of entities and reduces them to the total amount of missing li
 
 ##### `getLife(entity)`
 
-Returns the life value of a bot, enemies or allies.
+Returns the life value of a bot, enemies or allies. You can also use `.life` to get the same values.
 
 ---
 
