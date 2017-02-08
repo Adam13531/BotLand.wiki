@@ -78,7 +78,7 @@ Bots can attack, move, teleport, etc. while cloaked. There are some soft counter
 | 3 | 5 | 200 | 3 |
 
 ## Inferno Zapper
-> Temporarily enables an electric field around your bot, dealing damage to enemies at close range, while setting them, on fire!
+> Temporarily enables an electric field around your bot, dealing damage to enemies at close range, while setting them on fire. Note: bots diagonally adjacent to yours will only take ½ of the normal damage.
 
 | Tier | Burn Time | Duration | Cooldown | Damage |
 | --- | --- | --- | --- | --- |
@@ -204,7 +204,7 @@ Temporarily reflects missiles and lasers
 | 3 | 5 | 300 | 30% |
 
 ## Zapper
-> Temporarily enables an electric field around your bot, dealing damage to enemies at close range.
+> Temporarily enables an electric field around your bot, dealing damage to enemies at close range. Note: bots diagonally adjacent to yours will only take ½ of the normal damage.
 
 | Tier | Damage | Duration | Cooldown |
 | --- | --- | --- | --- |
