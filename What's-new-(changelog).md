@@ -1,5 +1,20 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.6 (February 8th, 2017)
+In general: handled more Alpha feedback.
+- Buff defenders by giving +1 bot to people with computer levels from 2 to 5 (inclusive). Note: you have to edit your defense and add these bots manually; you'll still be in the valid pool of defenders even if you're not using the maximum number of bots.
+- Nerf Melee. It used to do 400/475/550 damage, now it does 350/450/550 damage so that the lower levels are slightly less powerful.
+- Add/modify several user-accessible APIs
+ - `reduceEntities`: this takes in an array of entities and reduces them to the total amount of missing life that they have. In the future, we could expose more options than just "missing life".
+ - `size` (alias: `count`): this is simply an alias to Lodash's `_.size` function. It's used to count how many elements are in an array or object.
+ - `.life` and `getLife`: you are allowed to get the life values of enemies as well as allies.
+ - `findEntities` now takes a third parameter to say whether the bot finding the entities can be returned if it matches the search parameters.
+ - `findEntitiesInRange`: this is essentially the `findEntities` function but with a `range` parameter.
+- Added a snippet for Area Repair that finds all friendly bots within 3 tiles and checks if the total amount of missing life is high enough to call repair().
+- Add a "repair all" Blockly block. Note: this block is functionally identical to "repair self" because the underlying JavaScript API is simply "repair()" with no arguments. However, users were confused when they didn't find an "area repair"block, so I think this will alleviate some confusion.
+- Fix a bug where replay sizes were blown way out of proportion when EMP was used during the match.
+- Log to the journal when a code-timeout happens. Liquidor had run into a problem on the production server where his bots stopped working and I think it was due to a code timeout getting hit, but I had no way to confirm. Now, journals will contain information about whether it was hit and how long the bot took.
+
 # 0.1.5 (February 7th, 2017)
 In general: added Area Repair!
  - Add Area Repair hardware.
