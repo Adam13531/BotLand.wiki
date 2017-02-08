@@ -168,7 +168,7 @@ Temporarily reflects missiles and lasers
 | 3 | 500 | 12 | 6 |
 
 ## Stunning lasers
-> Allow you to fire lasers that stun the target
+> Allow you to fire lasers that stun the target. Stunned targets will have an extra turn of cooldown applied as long as they weren't already stunned. You cannot stun-lock a target.
 
 | Tier | Range | Damage |
 | --- | --- | --- |
