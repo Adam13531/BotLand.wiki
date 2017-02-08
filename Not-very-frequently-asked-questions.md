@@ -26,6 +26,8 @@ Now imagine that the bot in the image is too far away to be hit by your lasers. 
 
 Make sure you consider the attack range and properties of each weapon. For example, Artillery has a minimum range of 5 tiles, so nothing in the picture above is a possible target because they're too close. Thus, your attack priority isn't considered at all.
 
+Finally, the `find` functions like `findEntitiesInRange` are not affected by this because they do not attack anything.
+
 # Why isn't there a team-based game mode in Bot Land?
 (answer first written on February 3rd, 2017)
 
