@@ -367,7 +367,7 @@ Returns `true` if the value is not `null` and is not `undefined`. This is useful
 
 ---
 
-##### `reduceEntities(entities)`
+##### `reduceEntities(entities, REDUCE_BY_MISSING_LIFE)`
 
 Takes in an array of entities and reduces them to the total amount of missing life that they have.
 
