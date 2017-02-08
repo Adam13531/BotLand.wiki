@@ -367,6 +367,36 @@ Returns `true` if the value is not `null` and is not `undefined`. This is useful
 
 ---
 
+##### `reduceEntities(entities)`
+
+Takes in an array of entities and reduces them to the total amount of missing life that they have.
+
+---
+
+##### `getLife(entity)`
+
+Returns the life value of a bot, enemies or allies.
+
+---
+
+##### `findEntities(friendlyOrEnemy, type, allowReturningSelf)`
+
+Returns all friendly or enemy entities of a specified type. `allowReturningSelf` says whether the bot finding the entities can be returned if it matches the search parameters or not.
+
+---
+
+##### `findEntitiesInRange(friendlyOrEnemy, type, allowReturningSelf, range)`
+
+Returns all friendly or enemy entities of a specified type within a specific range. `allowReturningSelf` says whether the bot finding the entities can be returned if it matches the search parameters or not.
+
+---
+
+##### `filterEntities(entities, filter1, [filter2])`
+
+Filters a list of entities and returns a single entity based on up to two filters, e.g. "lowest distance" and then "lowest life".
+
+---
+
 ## Built-in Util Functions
 
 _Note: These functions will **NOT** terminate your turn._
