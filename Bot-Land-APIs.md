@@ -143,7 +143,7 @@ If an entity is specified, this will try to fire a missile at that entity. Other
 
 ---
 
-##### `fireArtillery(direction | entity | undefined)`
+##### `fireArtillery(entity | undefined)`
 
 // TODO
 
