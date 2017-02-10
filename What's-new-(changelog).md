@@ -1,5 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.7 (February 10th, 2017)
+In general: rework incentive system for defenders.
+ - Change Botcoin incentive system for defenders. Previously, wins/losses as a defender would translate into a daily Botcoin payout or removal based on how well you did (and this value was clamped between a range like [-10, +25]). Now, there's no monetary penalty for losing, and every time you win, you immediately get a certain amount of Botcoin. The UI is not all there yet for this feature, so there's no easy way to know how much Botcoin you're earning through defending now.
+ - Address confusion around placement stats. Previously, if you were allowed to place 10 bots in the game and up to four per phase and you placed four in the first two phases, then the final phase would say "you've placed 0 of 4 bots in this phase" even though you were only allowed to place two. This confused players. I've changed it so that the last phase will only tell you how many you have remaining ("0 of 2" in this case).
+ - Color defense and attack buttons on News page.
+ - Fix [replay issue](/Adam13531/BotLand/issues/42). I'm now saving computer_level directly into the replay so that I can restore it when you try to watch it.
+
 # 0.1.6 (February 8th, 2017)
 In general: handled more Alpha feedback.
 - Buff defenders by giving +1 bot to people with computer levels from 2 to 5 (inclusive). Note: you have to edit your defense and add these bots manually; you'll still be in the valid pool of defenders even if you're not using the maximum number of bots.
