@@ -1,3 +1,11 @@
+# Why did my rating go up despite losing a game?
+
+I'm using [the Glicko 2 rating system](http://www.glicko.net/glicko/glicko2.pdf). In short, the way that it works is by assigning a rating and a deviation to each player. This means that we're uncertain about any individual player's exact skill level, but we can be roughly sure that they're within a range from (rating - deviation) to (rating + deviation). In order to present a single rating to you in Bot Land, I display what's called the "conservative rating estimate" (CRE), which is (rating - 4 * deviation).
+
+Let's say your rating is 1100 and your deviation is 200. This means that your CRE would be 300. When you lose a match, your rating will drop. However, your deviation may also drop, meaning we're more certain that you're at a lower skill range than you were. Suppose your rating fell to 1050 and your deviation fell to 185. Your CRE would be 1050 - 4 * 185, which is 310, so it appears as though your overall rating went up by 10.
+
+To address this, I either can't show you your rating estimate, or I have to come up with a better way of estimating it.
+
 # How do sensors work in Bot Land? What does "activating them" mean?
 
 Every bot has a default vision range of 5 tiles:
