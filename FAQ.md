@@ -22,6 +22,7 @@
  - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
  - [How do your lights work?](#how-do-your-lights-work)
  - [Why do you use Bing?](#why-do-you-use-bing)
+ - [Why do you use Windows?](#why-do-you-use-windows)
  - [I hacked your lights to give me more time! Do you know about this?](#i-hacked-your-lights-to-give-me-more-time-do-you-know-about-this)
  - [Where do you live?](#where-do-you-live)
  - [Will there be a tutorial for how to play the game? Is Bot Land too complex for new players?](#will-there-be-a-tutorial-for-how-to-play-the-game-is-bot-land-too-complex-for-new-players)
@@ -134,6 +135,9 @@ To find out how my lights work, [read this](http://pastebin.com/WAMfhk5r).
 
 ## Why do you use Bing?
 Because it works well and Adam gets [Bing Rewards](http://www.bing.com/explore/rewards) for free money.
+
+## Why do you use Windows?
+The main reason why I use Windows is because I've gotten used to it and I don't think I'm lacking much in terms of efficiency. The only thing I'd really like to improve about my Windows experience is the terminal.
 
 ## I hacked your lights to give me more time! Do you know about this?
 
