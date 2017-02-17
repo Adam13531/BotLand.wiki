@@ -104,8 +104,7 @@ To read more detail about all of this, check out [the design document](https://d
 
  - Botcoin
    - You earn 1 Botcoin every time you win an attack against someone else. You can get up to 25 Botcoin/day this way.
-   - You lose 10 Botcoin when another player beats your defense, and gain 20 Botcoin when you successfully defend. This is paid out once per day (midnight UTC) and is capped between -10 and +25 Botcoin per day.
-   - This means that you can earn a maximum of 50 Botcoin per day.
+   - You earn X Botcoin every time you win as a defender (where X starts at 1 every day). Every time you win, X increases by 1. Every time you lose, X decreases by 1 (but can go no lower than 1). The amount you can earn in a day is capped based on your computer level. For more information, read [this section in the design document](https://docs.google.com/document/d/1mrd49PH4w2mRt_v87N1sUZL5_RFzcI31H_Qn44ypQHk/edit#).
    - Hardware items cost 50 Botcoin.
    - Cosmetic items cost 20 Botcoin.
  - Experience
