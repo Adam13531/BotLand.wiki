@@ -50,9 +50,9 @@ Table of Contents
 
 | Tier | Duration | Cooldown |
 | --- | --- | --- |
-| 1 | 3 | 5 |
-| 2 | 4 | 4 |
-| 3 | 6 | 2 |
+| 1 | 3 | 8 |
+| 2 | 4 | 8 |
+| 3 | 6 | 8 |
 
 Bots can attack, move, teleport, etc. while cloaked. There are some soft counters to cloaking:
  * Area-of-effect abilities like Zapper or Artillery
@@ -67,7 +67,7 @@ Bots can attack, move, teleport, etc. while cloaked. There are some soft counter
 | --- | --- | --- | --- |
 | 1 | N/A | N/A | N/A |
 | 2 | N/A | N/A | N/A |
-| 3 | 5 | 2 | 6 |
+| 3 | 5 | 2 | 8 |
 
 ## Inferno Lasers
 > Allows you to fire lasers that set the target on fire!
@@ -83,9 +83,9 @@ Bots can attack, move, teleport, etc. while cloaked. There are some soft counter
 
 | Tier | Burn Time | Duration | Cooldown | Damage |
 | --- | --- | --- | --- | --- |
-| 1 | 2 | 3 | 5 | 100 |
-| 2 | 2 | 4 | 4 | 150 |
-| 3 | 3 | 5 | 3 | 150 |
+| 1 | 2 | 3 | 8 | 100 |
+| 2 | 2 | 4 | 8 | 150 |
+| 3 | 3 | 5 | 8 | 150 |
 
 ## Landmines
 > Lays landmines that explode on enemy machines
@@ -137,9 +137,9 @@ Temporarily reflects missiles and lasers
 
 | Tier | Chance | Duration | Cooldown |
 | --- | --- | --- | --- |
-| 1 | 55% | 4 | 5 |
-| 2 | 65% | 5 | 4 |
-| 3 | 75% | 6 | 3 |
+| 1 | 55% | 4 | 9 |
+| 2 | 65% | 5 | 9 |
+| 3 | 75% | 6 | 9 |
 
 ## Regen
 > Regenerates life each turn
@@ -173,7 +173,7 @@ Temporarily reflects missiles and lasers
 
 | Tier | Absorbs | Duration | Cooldown |
 | --- | --- | --- | --- |
-| 1 | 300 | 10 | 4 |
+| 1 | 300 | 10 | 6 |
 | 2 | 400 | 12 | 6 |
 | 3 | 500 | 12 | 6 |
 
@@ -218,6 +218,6 @@ Temporarily reflects missiles and lasers
 
 | Tier | Damage | Duration | Cooldown |
 | --- | --- | --- | --- |
-| 1 | 250 | 4 | 5 |
-| 2 | 300 | 5 | 4 |
-| 3 | 350 | 6 | 3 |
+| 1 | 250 | 4 | 9 |
+| 2 | 300 | 5 | 9 |
+| 3 | 350 | 6 | 9 |
