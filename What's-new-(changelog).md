@@ -1,5 +1,23 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.8 (February 20th, 2017)
+In general: lots of improvements!
+* This version took so long to produce because I refactored a bunch of database tables. This won't result in many visible differences (the ones that **are** present have been listed below), but it's much nicer from a developer perspective! To accommodate the database refactor, I've reset the entire database, so you'll have to recreate your accounts and scripts.
+* Add Acceleration Missiles. Consecutively firing these missiles lowers their cooldown. Performing other actions resets their cooldown.
+* Battle Log improvements
+ * Explicitly state when matches are canceled
+ * Show Botcoin earnings for the last few days in the Battle Log
+ * Show when you last edited your defense in the Battle Log
+ * No longer show the "Replay" button in the Battle Log on the client when there's no replay associated. There's a special message based on what the outcome of the match was (e.g. forfeit vs. canceling).
+* Start only 1 game server instance instead of 2. This may cut down on the number of times bots hit the code execution cooldown since the servers are one-core machines anyway.
+* Increase allowed script lengths.
+ * Allowed Blockly went from 15000 characters to 30000
+ * Allowed JavaScript went from 5000 characters to 10000 characters
+* Warn user on navigating away with unsaved changes. This should help stop people from accidentally hitting the "back" button on their mouse and losing all of their script edits.
+* Start BlueprintInfoPanel on right side of screen. Note: this UI eventually won't exist, but for now, it may as well not be obscured by the Blueprint Selector.
+* Fix replay-related bugs
+ * When forfeiting during phase 0 or when canceling a game due to upgrading game versions, a replay will no longer be created. Previously, I'd created one with a null journal, so it only served to fill up your replay slots for no reason.
+
 # 0.1.7 (February 10th, 2017)
 In general: rework incentive system for defenders.
  - Change Botcoin incentive system for defenders. Previously, wins/losses as a defender would translate into a daily Botcoin payout or removal based on how well you did (and this value was clamped between a range like [-10, +25]). Now, there's no monetary penalty for losing, and every time you win, you immediately get a certain amount of Botcoin. The UI is not all there yet for this feature, so there's no easy way to know how much Botcoin you're earning through defending now.
