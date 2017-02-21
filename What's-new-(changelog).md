@@ -1,4 +1,13 @@
 This page details what's new in each version of Bot Land.
+# 0.1.9 (February 21st, 2017)
+In general: bug fixes
+* [Fix bug where replays wouldn't save](/Adam13531/BotLand/issues/49). I'm not sure about the extent of this bug because it was due to sloppy coding and bad eslint rules, but one definite repro was when you won a match in a single phase; it wouldn't produce a replay at all. I corrected the logic and order of statements to fix this bug.
+* Fix bug in returning battle log. I wasn't doing an "orderBy" clause, so I was just fetching 20 random matches instead of the latest 20 matches.
+* [Fix 47-year-old defense bug](/Adam13531/BotLand/issues/48). I'm no longer showing that you updated your defense if you never updated it.
+* Sort Battle Log chronologically. This is still a bit weird because some entries are based on UTC and some are based on your local timezone.
+* Include attack Botcoin earned in Battle Log. Clicking a BotcoinLogEntry will now show you how much you earned as an attacker in that particular day.
+* Fix bug where Botcoin roll-ups were always today. I was using an undefined variable, so it would always make a new Moment which used today as the default value.
+* Fix bug around Acceleration Missiles. I was applying the cooldown of Acceleration Missiles to non-missiles actions, e.g. moving randomly without ever firing missiles would be very slow.
 
 # 0.1.8 (February 20th, 2017)
 In general: lots of improvements!
