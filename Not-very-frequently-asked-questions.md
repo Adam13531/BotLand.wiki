@@ -1,3 +1,12 @@
+# What are unranked matches? Why am I only being entered into unranked matches?
+Note: this was written on February 22nd, 2017 and may have changed since then if enough time has passed.
+
+In Bot Land, if you've beaten a player's defense, then you'll likely be able to beat it again the second time you play against it with exactly the same strategy. In order to prevent people from abusing that property of Bot Land, we give defenders 24 hours after losing a match to change their defense before they're able to be matched with the same attacker. Stated differently: this means that you can't attack the same person twice in 24 hours and have them both count as ranked matches.
+
+However, while Bot Land is still growing, we don't want players to try attacking and get an error like "you have played against all possible players; please come back later", so I've provided the ability for you to play unranked matches. The only way you should get unranked matches for now is if you've played ranked matches against all possible defenders in the last 24 hours.
+
+Eventually, this shouldn't be a problem because Bot Land should have more than ~500 valid defenders at any given time, so you should always have plenty of people to choose from.
+
 # Why did my rating go up despite losing a game?
 
 I'm using [the Glicko 2 rating system](http://www.glicko.net/glicko/glicko2.pdf). In short, the way that it works is by assigning a rating and a deviation to each player. This means that we're uncertain about any individual player's exact skill level, but we can be roughly sure that they're within a range from (rating - deviation) to (rating + deviation). In order to present a single rating to you in Bot Land, I display what's called the "conservative rating estimate" (CRE), which is (rating - 4 * deviation).
