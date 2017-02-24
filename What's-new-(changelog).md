@@ -1,4 +1,12 @@
 This page details what's new in each version of Bot Land.
+
+# 0.1.11 (February 24th, 2017)
+In general: improve load times
+* Spritesheets are only downloaded when needed. At the login page, that means I only have to download a few of them so that we can render a random bot image. After you've logged in, we download all of the remaining spritesheets necessary for playing a game. For some quick stats, you previously had to download ~5MB before the login UI would even show. Now, you only have to download 2 MB for the UI to show, and after logging in, an additional 1 MB needs to be downloaded. The 2 MB that you're NOT downloading is spritesheets that just never show up in the game yet (they're for detailed bot images, and I'll eventually show them in the blueprint/store UIs).
+* Fix bug with unranked matches. Previously, I didn't allow you to play a ranked match against someone who you played against in the last 24 hours *regardless of whether that last match was ranked or unranked*. This meant that if you played a number of games every day equal to the number of possible defenders that you could never earn Botcoin by attacking again (unless more people signed up for the game) because all matches would be considered unranked after the first day, and playing any match would prevent you from getting ranked matches. I fixed this for now by only preventing you from playing against players when you recently played a RANKED match against them.
+* Add images for some hardware in the store.
+* Fix bug where bot icons in the UI would be stretched.
+
 # 0.1.9 (February 21st, 2017)
 In general: bug fixes
 * [Fix bug where replays wouldn't save](/Adam13531/BotLand/issues/49). I'm not sure about the extent of this bug because it was due to sloppy coding and bad eslint rules, but one definite repro was when you won a match in a single phase; it wouldn't produce a replay at all. I corrected the logic and order of statements to fix this bug.
