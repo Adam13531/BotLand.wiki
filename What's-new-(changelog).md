@@ -1,5 +1,15 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.12 (February 27th, 2017)
+In general: improve UI
+* UI changes
+ * Changed the styling on the landing page (centered items, fixed some paddings, etc.).
+ * The NewsScroller is now part of the LandingNav component as opposed to being placed in the center of the page.
+ * I'm now showing a placeholder avatar on the landing page.
+ * Got rid of a pink border that I'd inexplicably left in.
+ * Render upgrade-defense controls correctly
+ * Add icons for in-game defense buttons
+
 # 0.1.11 (February 24th, 2017)
 In general: improve load times
 * Spritesheets are only downloaded when needed. At the login page, that means I only have to download a few of them so that we can render a random bot image. After you've logged in, we download all of the remaining spritesheets necessary for playing a game. For some quick stats, you previously had to download ~5MB before the login UI would even show. Now, you only have to download 2 MB for the UI to show, and after logging in, an additional 1 MB needs to be downloaded. The 2 MB that you're NOT downloading is spritesheets that just never show up in the game yet (they're for detailed bot images, and I'll eventually show them in the blueprint/store UIs).
