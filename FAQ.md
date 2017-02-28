@@ -139,6 +139,8 @@ Because it works well and Adam gets [Bing Rewards](http://www.bing.com/explore/r
 ## Why do you use Windows?
 The main reason why I use Windows is because I've gotten used to it and I don't think I'm lacking much in terms of efficiency. The only thing I'd really like to improve about my Windows experience is the terminal.
 
+Sometimes people ask me this question in a leading way, e.g. "why **don't** you use Linux?" My general response is "why do you think I should switch?"
+
 ## I hacked your lights to give me more time! Do you know about this?
 
 By changing the URL or refreshing the light-control page, you can make it _seem_ like you have more time, but it's controlled by the server. You're welcome to test this out for yourself if you want, but it's just a client-side bug. :)
