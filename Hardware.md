@@ -46,13 +46,13 @@ Table of Contents
 | 3 | 5 | 12 | 500 | 30 |
 
 ## Cloaking
-> Temporarily makes your machine invisible
+> Temporarily makes your machine invisible. All damage dealt while cloaked is decreased.
 
-| Tier | Duration | Cooldown |
-| --- | --- | --- |
-| 1 | 3 | 8 |
-| 2 | 4 | 8 |
-| 3 | 6 | 8 |
+| Tier | Duration | Cooldown | Damage dealt reduction |
+| --- | --- | --- | --- |
+| 1 | 3 | 8 | 40% |
+| 2 | 4 | 8 | 40% |
+| 3 | 6 | 8 | 40% |
 
 Bots can attack, move, teleport, etc. while cloaked. There are some soft counters to cloaking:
  * Area-of-effect abilities like Zapper or Artillery
