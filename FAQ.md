@@ -112,7 +112,7 @@ In 2010, I was playing Diablo II and I was blown away by how many bots there wer
 From there, I went on to try to make several iterations of Bot Land (an RPG, another RPG, an RTS) before Ian asked me one day the same sort of question: "what if we made a game about programming?" I'd been thinking about Bot Land for a while, and we eventually steered the new game toward what you see me developing today.
 
 ## How many people are working on Bot Land?
-I founded Xtonomous LLC with Ian, who was originally working as a game designer for Bot Land. He's since left the company due to time constraints. I've hired several contractors to work on art and UI. I am the only developer.
+I founded Xtonomous LLC with Ian, who was originally working as a game designer for Bot Land. He's since left the company due to time constraints. I've hired several contractors to work on art, UI, and sound design. I am the only developer.
 
 ## When will the game be out?
 Originally, Bot Land was slated for a beta release in August 2016. Due to changes in game design, I've had to push this date back. Alpha was launched on January 30th, 2017. Beta should be out several months later. Read more in [the Schedule section in the Alpha document here](https://docs.google.com/document/d/1b4JXG0hTMB2fKiUtiBoRK11dQoe0L26S24JXuhnAJJQ/edit#heading=h.63zz64shi0d1).
