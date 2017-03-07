@@ -1,5 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.13 (March, 7th, 2017)
+* Nerf cloaking. Damage dealt while cloaked is reduced by 40%.
+* Rebalance computer levels to favor defenders more. Read more about the balance changes here: https://goo.gl/mBIitq
+* Change starting bot color formula. It used to be much brighter and flashier; they're now a bit more subdued.
+* Fix several Pixi-related memory leaks.
+* Add functionality to "clear all" button. When editing your defense or attacking someone, you can now clear all of your bots. Clicking the button prompts before clearing.
+
 # 0.1.12 (February 27th, 2017)
 In general: improve UI
 * UI changes
