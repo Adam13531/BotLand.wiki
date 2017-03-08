@@ -1,6 +1,15 @@
 This page details what's new in each version of Bot Land.
 
-# 0.1.13 (March, 7th, 2017)
+# 0.1.14 (March 8th, 2017)
+* Add shader effects for Lasers:
+ * Firing an inferno laser will flash the target red.
+ * Firing a vampiric laser will flash the target purple.
+ * Firing a regular laser will flash the target gray.
+ * All other projectiles have no impact on the shaders.
+* Fix bug where BattleLog wouldn't update while you were looking at it. This was because the component could only update after it had been removed from the DOM and re-added.
+* Fix bug where Vampiric Lasers didn't steal life at all.
+
+# 0.1.13 (March 7th, 2017)
 * Nerf cloaking. Damage dealt while cloaked is reduced by 40%.
 * Rebalance computer levels to favor defenders more. Read more about the balance changes here: https://goo.gl/mBIitq
 * Change starting bot color formula. It used to be much brighter and flashier; they're now a bit more subdued.
