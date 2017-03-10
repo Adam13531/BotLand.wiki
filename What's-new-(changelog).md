@@ -1,5 +1,8 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.15 (March 10th, 2017)
+* Fix bug around cloaking and its damage reduction. The cause of the bug was that I only took the source entity's cloaking status into account at DAMAGE time, not at FIRING time, so if an entity shot artillery or laid a landmine while cloaked but the shell/landmine didn't deal damage until the entity decloaked, then it would do full damage despite that it should have been reduced since it was created while the source entity was cloaked.
+
 # 0.1.14 (March 8th, 2017)
 * Add shader effects for Lasers:
  * Firing an inferno laser will flash the target red.
