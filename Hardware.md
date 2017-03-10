@@ -50,9 +50,9 @@ Table of Contents
 
 | Tier | Duration | Cooldown | Damage dealt reduction |
 | --- | --- | --- | --- |
-| 1 | 3 | 8 | 40% |
-| 2 | 4 | 8 | 40% |
-| 3 | 6 | 8 | 40% |
+| 1 | 3 | 9 | 40% |
+| 2 | 4 | 9 | 40% |
+| 3 | 6 | 9 | 40% |
 
 Bots can attack, move, teleport, etc. while cloaked. There are some soft counters to cloaking:
  * Area-of-effect abilities like Zapper or Artillery
