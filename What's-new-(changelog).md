@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.16 (March 13th, 2017)
+In general: Bot Land is playable again.
+* Fix many critical bugs preventing people from playing:
+ * Chips were being given CodeComponents despite that they shouldn't have them, so defenses with chips couldn't be tested.
+ * Fix a bug where chips were always giving a buff of "1". With percentage-based buffs, this meant 100%, meaning Haste, Damage Dealt, and Damage Taken chips were out of control.
+ * Fix a bug where you couldn't resume matches against players.
+* Prevent clearing all bots while testing defense. The "Clear All" button used to be enabled even while you were testing your defense. Pressing it would lead to an exception.
+* Nerf cloaking: cooldown on all levels increased from 8 to 9.
+
 # 0.1.15 (March 10th, 2017)
 * Fix bug around cloaking and its damage reduction. The cause of the bug was that I only took the source entity's cloaking status into account at DAMAGE time, not at FIRING time, so if an entity shot artillery or laid a landmine while cloaked but the shell/landmine didn't deal damage until the entity decloaked, then it would do full damage despite that it should have been reduced since it was created while the source entity was cloaked.
 
