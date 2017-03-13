@@ -1,3 +1,9 @@
+# Why do you want to make some hardware only available to either attackers or defenders?
+
+Bot Land is set up such that attackers can get an overview of a defender's strategy before choosing their own strategy. For example, if you see a defender whose only weaponry is Lasers, you can equip Reflect to counter them. Likewise, if you saw a defender using Reflect on all of their bots, you would not choose Lasers on your own bots knowing that they'd be countered.
+
+Because of this, hardware that requires you to react should not be given to attackers. The hardware that best exemplifies this is Infinite Shield, which is something I tried adding to the game a while ago. Infinite Shield absorbs very little damage for as long as the bot is alive and has no cooldown. For comparison, "Regular" Shield absorbs a good deal of damage for a certain number of turns and has a cooldown. You were meant to spam Infinite Shield in your "downtime" to build up an increasingly powerful shield, but it would take tens of turns to get the point where it surpasses Regular Shield. This worked fine for defenders because attackers could see that this strategy was being employed and kill the shielding bots. However, there was no downside to this as an attacker; you could sit in the corner for 200 turns and build up a super shield. Defenders can't "respond" to this without crippling their defense to all other strategies.
+
 # What are unranked matches? Why am I only being entered into unranked matches?
 Note: this was written on February 22nd, 2017 and may have changed since then if enough time has passed.
 
