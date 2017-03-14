@@ -1,6 +1,7 @@
 # FAQ (Adam13531 / Bot Land)
+ - [What are you doing on-stream?](#what-are-you-doing-on-stream)
  - [What is Bot Land all about?](#what-is-bot-land-all-about)
- - [Why isn't the game online?](#why-isnt-the-game-online)
+ - [Where do I play Bot Land?](#where-do-i-play-bot-land)
  - [Are there any rules that I have to follow in chat?](#are-there-any-rules-that-i-have-to-follow-in-chat)
  - [What language are you coding in?](#what-language-are-you-coding-in)
  - [Why aren’t you using a game engine like Unity or Unreal?](#why-arent-you-using-a-game-engine-like-unity-or-unreal)
@@ -27,12 +28,19 @@
  - [Where do you live?](#where-do-you-live)
  - [Will there be a tutorial for how to play the game? Is Bot Land too complex for new players?](#will-there-be-a-tutorial-for-how-to-play-the-game-is-bot-land-too-complex-for-new-players)
 
+## What are you doing on-stream?
+I'm making Bot Land! Check out the answer to [this question](#what-is-bot-land-all-about) to find out more.
+
+More specifically, you can type the "!today" command to find out what I'm up to at the moment.
+
 ## What is Bot Land all about?
 [This video](https://www.youtube.com/watch?v=ZH2zoDOjIwE) (4m31s) sums up the overall gameplay of Bot Land. It's relatively dated now, but it should still give you a good idea about the game. If you'd rather read about it, then carry on:
 
 Bot Land is an online, multiplayer strategy game with automation at its core. First, you create bots with hardware like Missiles, Cloaking, Artillery, Shields, etc. After that, you write scripts for them, which is essentially AI. If you don't want to write scripts, that's fine too—there is a library of premade scripts, and the default AI for a bot is pretty well fleshed-out, so you never have to delve into code. This is _not_ a game just for programmers!
 
-## Why isn't the game online?
+## Where do I play Bot Land?
+
+Check out the ["How to play Bot Land" guide here](https://github.com/Adam13531/BotLand/wiki/How-to-play-Bot-Land).
 
 For now, the game is only online while I'm streaming. This is the case because:
  - First impressions are everything. When people find the game through the stream, they can talk to me directly. When they find the game through a site like reddit, they could think that it's a complete game that's just in bad shape.
