@@ -4,7 +4,7 @@
 
 # What gives? It's not online!
 
-During Alpha, Bot Land will probably only be online while [I'm streaming](https://www.twitch.tv/Adam13531). [Find out more here](./FAQ#why-isnt-the-game-online).
+During Alpha, Bot Land will probably only be online while [I'm streaming](https://www.twitch.tv/Adam13531). [Find out more here](./FAQ#where-do-i-play-bot-land).
 
 # Changelog
 
