@@ -1,5 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.17 (March 14th, 2017)
+In general: fix Matchmaker bugs.
+* Fix Matchmaker bugs:
+ * Fix a bug where Matchmaker players could be duplicated. This led to a second bug where you may find unranked matches much sooner than you expected; this is because the duplicated players were "clogging" the Matchmaker.
+ * After completing a game against a defender, I now update the Matchmaker with the defender's up-to-date glicko score if they're still a valid defender. If they're NOT a valid defender (which currently is only possible if they haven't logged in for 30 days) then they'll be outright removed from the Matchmaker.
+* Nerf cloaking again. Reduced damage dealt while cloaked from -40% to -80%. This is meant as a stop-gap nerf until I change Cloaking so that attacking breaks stealth.
+
 # 0.1.16 (March 13th, 2017)
 In general: Bot Land is playable again.
 * Fix many critical bugs preventing people from playing:
