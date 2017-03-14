@@ -78,7 +78,7 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!howtoplay` | Links to the 'How to Play' wiki page, allowing the user to find out how to play, and how to get access to Bot Land. |
 | `!conceptart` | Links to the video(s) showing off the Concept Art shown so far. |
 | `!monetization` | Links to a webpage Adam made to explain the use of monetization in the final game. |
-| `!sloc` | Adam last checked how many lines of code Bot Land has, and it's at ~34k as of Wed 10/05/2016 - 09:21 AM |
+| `!sloc` | Shows how many lines of code Bot Land is up to |
 
 ## User-central
 
