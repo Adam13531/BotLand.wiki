@@ -123,7 +123,7 @@ From there, I went on to try to make several iterations of Bot Land (an RPG, ano
 I founded Xtonomous LLC with Ian, who was originally working as a game designer for Bot Land. He's since left the company due to time constraints. I've hired several contractors to work on art, UI, and sound design. I am the only developer.
 
 ## When will the game be out?
-Originally, Bot Land was slated for a beta release in August 2016. Due to changes in game design, I've had to push this date back. Alpha was launched on January 30th, 2017. Beta should be out several months later. Read more in [the Schedule section in the Alpha document here](https://docs.google.com/document/d/1b4JXG0hTMB2fKiUtiBoRK11dQoe0L26S24JXuhnAJJQ/edit#heading=h.63zz64shi0d1).
+Originally, Bot Land was slated for a beta release in August 2016. Due to changes in game design, I've had to push this date back. Alpha was launched on January 30th, 2017. Beta should be released in the summer of 2017. Read more in [the Schedule section in the Alpha document here](https://docs.google.com/document/d/1b4JXG0hTMB2fKiUtiBoRK11dQoe0L26S24JXuhnAJJQ/edit#heading=h.63zz64shi0d1).
 
 ## How is Bot Land different from other automation games like Screeps?
 I've always tried to make Bot Land as accessible as possible, meaning the game focuses on automation but isn't necessarily targeted at coders. The game has a relatively simple API and uses Blockly to make visual coding possible. Finally, there's no need to even write scripts at first, so new players should be able to dive in quickly and focus on learning the rest of the game and having fun!
