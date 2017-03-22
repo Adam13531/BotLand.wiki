@@ -1,3 +1,12 @@
+# Why don't artillery shells land/explode at the end of a phase?
+Artillery shells are the only projectile in the game that take time to reach their targets. When you see them hanging in the air at the end of a match, it's because the match ended before they got a chance to land. You may wonder, "Why don't you delay the match's end until the shells land?" The reason is because if we waited for shells to land, then we should give bots a chance to run their code as well. However, by doing that, bots would get a chance to dodge, heal, shield themselves, etc., which would lead to this scenario:
+
+1. Attacker has one bot left and fires an artillery shell at a defender bot. The shell hasn't landed yet.
+2. While the shell is in the air, the attacker's single bot dies (which would trigger the end of a phase).
+3. The defender bots end up getting an extra turn. Maybe they all use Repair on themselves since they can no longer detect enemy bots. The resulting healing could be worth more life than the artillery shell would deal if it landed.
+
+Note: it may __seem__ like Lasers and Missiles also take time to reach their targets, but they are actually instantaneous projectiles; damage is dealt as soon as you call fireLasers() or fireMissiles(). The projectiles/animation only exist on the client so that players aren't confused about damage sources. 
+
 # Why do you want to make some hardware only available to either attackers or defenders?
 
 Bot Land is set up such that attackers can get an overview of a defender's strategy before choosing their own strategy. For example, if you see a defender whose only weaponry is Lasers, you can equip Reflect to counter them. Likewise, if you saw a defender using Reflect on all of their bots, you would not choose Lasers on your own bots knowing that they'd be countered.
