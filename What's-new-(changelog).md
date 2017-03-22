@@ -1,6 +1,9 @@
 This page details what's new in each version of Bot Land.
 
-# 0.1.18 (March 21th, 2017)
+# 0.1.19 (March 22nd, 2017)
+ * Fix a bug in how blueprints and scripts are validated. The bug itself isn't important, and you only could have hit it if you were intentionally trying to manipulate the server.
+
+# 0.1.18 (March 21st, 2017)
 In general: back-end fixes.
  * Enforce cosmetic constraints. Previously, you only had to own a single cosmetic item in order to use it across any number of blueprints. Now you need to own one cosmetic item for each blueprint that you're using it on. Note that attack and defense blueprints have separate counts for this, so if you own a single Wasp Head, you can equip it on one defense blueprint and one attack blueprint, but not two defense blueprints like you could before.
  * Enforce limits on numbers of blueprints and scripts. You used to be limited to 20 blueprints total across your attacks and defenses. Now, you can have 10 defense blueprints and 10 attack blueprints. This means that if you previously had more than 10 of a particular kind of blueprint, you'll have to delete some of those blueprints before you'll be able to play Bot Land. Also, you're still allowed 16 total scripts across both kinds of blueprints.
