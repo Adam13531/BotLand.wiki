@@ -1,5 +1,17 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.20 (March 24th, 2017)
+ * Fix bug around whiffed lasers. Previously, a laser that didn't hit anything would try to set a shader value on its target, but it didn't have a target because it didn't hit anything, so it would fail and throw exceptions.
+ * Fix bug with not having code when testing defense. If you viewed a script's code at any point BEFORE testing your defense, then the UI would have the code set correctly, but your underlying Player object used for testing would not have it set, so your bots would default to figureItOut. This only should have affected testing defenses.
+ * Address performance issue with testing defenses. Previously, animations would try to run while simulating the defense being tested. Both operations are CPU-intensive, so lower-end devices would lag. This would cause the code execution timeout to get hit, which means bots would lose their turns. I'm now disabling animation entirely before simulating the test, then I reenable it before playing back the resulting journal.
+ * Blockly changes
+   * Add a grid (and snapping) to Blockly.
+   * Disable sounds. There's no way to turn them back on for now. These were sounds that would play when you snapped two blocks together or deleted blocks.
+ * [Fix bug where you couldn't access the Store page while editing a blueprint or script](/Adam13531/BotLand/issues/11). I also changed some styling so that the store's footer is smaller and the "back" button has an icon.
+ * [Fix UV coords in shaders](/Adam13531/BotLand/issues/8). It turns out that I have no idea how shaders work. I was never using the mappedMatrix that was passed in because I didn't know what exactly it was for, and I didn't even realize that issue #8 (the one this commit fixes) was an issue at all. This commit technically changes nothing, but in the case that I want to use vTextureCoord in the future, I should instead use mapCoord.
+ * Fix bug around Botcoin total being incorrect. There was a race condition between a setInterval call to update your Botcoin total and winning a match (which would add the payout to your total); if the interval occurred just before winning, then your Botcoin total would seem slightly higher than it really was.
+ * Fix server-side bug with new blueprints. You used to be unable to use an existing script from a new blueprint because of a false assumption I'd made.
+
 # 0.1.19 (March 22nd, 2017)
  * Fix a bug in how blueprints and scripts are validated. The bug itself isn't important, and you only could have hit it if you were intentionally trying to manipulate the server.
 
