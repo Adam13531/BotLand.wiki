@@ -1,5 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.21 (March 27th, 2017)
+In general: bug fixes.
+ * Address Pixi issues
+   * https://github.com/pixijs/pixi.js/issues/3873 - this caused map coordinates to be based on the visible portion of sprites in Bot Land
+   * https://github.com/pixijs/pixi.js/issues/3869 - this fixed a memory leak caused by highlighting tiles in Bot Land
+ * Fix bug around creating blueprint+script. When you created a blueprint and a script at the same time while attacking and then tried to use the quick-edit-script button in the BlueprintSelector, the UI would think that your script didn't exist and would create a new one. Now it knows to edit the script you just created.
+
 # 0.1.20 (March 24th, 2017)
  * Fix bug around whiffed lasers. Previously, a laser that didn't hit anything would try to set a shader value on its target, but it didn't have a target because it didn't hit anything, so it would fail and throw exceptions.
  * Fix bug with not having code when testing defense. If you viewed a script's code at any point BEFORE testing your defense, then the UI would have the code set correctly, but your underlying Player object used for testing would not have it set, so your bots would default to figureItOut. This only should have affected testing defenses.
