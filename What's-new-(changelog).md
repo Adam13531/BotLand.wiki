@@ -1,5 +1,19 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.22 (March 29th, 2017)
+In general: the replay UI is working much better!
+* Almost finished implementing the replay UI:
+  * Controls that were buggy or unimplemented should now be working.
+  * When watching a replay (not as an attacker), any phases that never played out will be gray.
+  * Added a progress bar for bot-placement in the entire game behind all of the phase progress bars.
+  * When you've placed enough bots as an attacker to be able to hit Commence without it erroring, the background of the replay phase will change.
+  * Remove unused replay controls:
+    * Attacker placement stats (which now show in the "replay" UI)
+    * The floating "Cancel" button on every page
+    * The "Replay" button that showed as an attacker
+    * The entire ReplayHUD (it has now been subsumed by the bottom bar)
+* [Fix issue around replay progress](/Adam13531/BotLand/issues/issueNumber). Previously, the progress shown on screen as a match was playing out would increment based on turns, not on time. See the issue for more information.
+
 # 0.1.21 (March 27th, 2017)
 In general: bug fixes.
  * Address Pixi issues
