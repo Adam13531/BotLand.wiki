@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.23 (April 3rd, 2017)
+In general: UI work (replays + avatars)
+ * Avatars are now in the game! You can customize them from the News page (click "Edit" on the left side). Note that selling an item that's in use by your avatar will remove it from your avatar.
+ * Finished replay UI.
+   * When you're finished attacking someone, you can now watch the phases that you played out.
+     * Phases that don't have replay data will be grayed out.
+     * Clicking a phase that _does_ have replay data will set up the Arena for that phase and hide the match results. The results can be shown/hidden again via an icon on the bottom bar.
+   * There is now a "next battle" button so that you don't have to go back to the News page in order to play against a new defender. This button also shows in the match results as opposed to "exit to main menu"
+
 # 0.1.22 (March 29th, 2017)
 In general: the replay UI is working much better!
 * Almost finished implementing the replay UI:
