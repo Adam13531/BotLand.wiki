@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.24 (April 7th, 2017)
+In general: basic code-splitting and Blockly work.
+* Greatly improve performance of loading on non-Chrome browsers. Load times used to be upwards of 25 seconds, now they should be at most about 5 seconds.
+* Add colors to Blockly categories.
+* Fix some minor Blockly bugs.
+  * The toolbox would cover the header section when you first created a script. That no longer happens.
+  * Removed a brief flash when you switched between two saved Blockly scripts.
+* Fixed a bug where bots facing left would not render when they were right at the edge of the camera's display area.
+
 # 0.1.23 (April 3rd, 2017)
 In general: UI work (replays + avatars)
  * Avatars are now in the game! You can customize them from the News page (click "Edit" on the left side). Note that selling an item that's in use by your avatar will remove it from your avatar.
