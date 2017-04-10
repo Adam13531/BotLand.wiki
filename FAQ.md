@@ -79,7 +79,7 @@ I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/ac
 
 ## What program are you using for ____? (i.e. "what's that in the taskbar?")
 
-The text editor that I use is Sublime ([main page](http://www.sublimetext.com/)). I use Sublime Text 2 instead of 3 because I already bought a license and I've just never felt compelled to switch.
+The text editor that I use is Sublime Text 3 ([main page](http://www.sublimetext.com/)).
 
 The orange icon is Postman ([main page](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop)). It's a Chrome app used for testing REST services.
 
