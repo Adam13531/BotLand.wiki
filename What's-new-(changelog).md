@@ -1,5 +1,11 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.25 (April 10th, 2017)
+In general: misc. changes.
+ * Implement temporary color-picking UI. This is just a stop-gap for now that lets you change your player colors through the UI. There are buttons for "randomize primary color" and "randomize secondary color". Also, it technically doesn't cost any Botcoin to change your COLOR right now, but it does to change your avatar, and the two are linked.
+ * Fix Acceleration Missiles. They didn't have a damage source associated with them, so creating the projectile on the client didn't work.
+ * Improve hardware customization experience. Previously, when you tried to add hardware to a bot that already existed in a similar form (e.g. putting Inferno Lasers on a bot with Lasers), it would fail and not tell you why. Now it silently replaces the existing hardware.
+
 # 0.1.24 (April 7th, 2017)
 In general: basic code-splitting and Blockly work.
 * Greatly improve performance of loading on non-Chrome browsers. Load times used to be upwards of 25 seconds, now they should be at most about 5 seconds.
