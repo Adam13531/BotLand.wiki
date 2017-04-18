@@ -1,5 +1,8 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.26 (April 18th, 2017)
+In general: the only changes here were in refactoring or on the back-end.
+
 # 0.1.25 (April 10th, 2017)
 In general: misc. changes.
  * Implement temporary color-picking UI. This is just a stop-gap for now that lets you change your player colors through the UI. There are buttons for "randomize primary color" and "randomize secondary color". Also, it technically doesn't cost any Botcoin to change your COLOR right now, but it does to change your avatar, and the two are linked.
