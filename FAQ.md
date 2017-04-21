@@ -81,7 +81,7 @@ I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/ac
 
 The text editor that I use is Sublime Text 3 ([main page](http://www.sublimetext.com/)).
 
-The orange icon is Postman ([main page](https://chrome.google.com/webstore/detail/postman/fhbjgbiflinjbdggehcddcbncdddomop)). It's a Chrome app used for testing REST services.
+The orange icon is Postman ([main page](https://www.getpostman.com/)). It's an application used for testing REST services.
 
 The console that I use is ConEmu ([main page](http://conemu.github.io/)). I just wanted something that gave me tabbed console windows.
 
