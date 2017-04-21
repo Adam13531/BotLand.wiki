@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.27 (April 21st, 2017)
+In general: salvage UI.
+ * Add a visual way of opening salvage packs. This UI can be opened from the header on the news/avatar/store/blueprints pages. The UI is NOT final; I know it doesn't look the best yet.
+
 # 0.1.26 (April 18th, 2017)
 In general: the only changes here were in refactoring or on the back-end.
 
