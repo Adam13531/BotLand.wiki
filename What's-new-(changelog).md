@@ -1,5 +1,16 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.28 (April 26th, 2017)
+In general: missions!
+* Missions are in the game!
+  * You now get one mission per calendar day (according to UTC).
+  * There are a total of four missions to choose from.
+  * Completing a mission will give you a reward of 15 Botcoin.
+  * You can abandon a mission once per day to get a new mission assigned.
+  * You can hold up to a total of three missions at a time and make progress toward all of them.
+  * Progress can only be made while **winning** as an **attacker**.
+  * View your missions in the "Missions" tab on the News page.
+
 # 0.1.27 (April 21st, 2017)
 In general: salvage UI.
  * Add a visual way of opening salvage packs. This UI can be opened from the header on the news/avatar/store/blueprints pages. The UI is NOT final; I know it doesn't look the best yet.
