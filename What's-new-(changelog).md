@@ -1,5 +1,8 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.28 (April 28th, 2017) (didn't change version number)
+In general: rebalanced mission goals a bit to normalize the time taken to complete them.
+
 # 0.1.28 (April 26th, 2017)
 In general: missions!
 * Missions are in the game!
