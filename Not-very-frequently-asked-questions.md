@@ -1,3 +1,9 @@
+# Are you planning on having different terrain in Bot Land?
+
+No. I don't think this is interesting for an automated game. In a manually controlled game like [Advance Wars](http://gamingmemoirs.co.uk/wp-content/uploads/2013/11/Advance-Wars-Screenshot.jpg), this increases the complexity of your decision tree because you have to take the cost of traveling over certain terrain types into account. In Bot Land, you would need to perform these decisions up-front in your scripts, and it's not the easiest code to write. Typically, your bots are concerned with a single general task at any given point, e.g. "kill that", "move there", or "shield them". If you had to take terrain types into account, then you'd probably expect me to expose functions like findShortestPath and findFastestPath, otherwise it would be too complex for most people to code around terrain.
+
+Also, for a while, I had planned on having pits and walls in the game (FYI: pits would stop movement of bots, walls would stop movement of bots AND projectiles). I scrapped the idea because I didn't think they'd affect your overall strategy as a defender too much, but also because anything that affects pathfinding is obnoxious as an attacker due to your bots' limited vision range.
+
 # Why don't artillery shells land/explode at the end of a phase?
 Artillery shells are the only projectile in the game that take time to reach their targets. When you see them hanging in the air at the end of a match, it's because the match ended before they got a chance to land. You may wonder, "Why don't you delay the match's end until the shells land?" The reason is because if we waited for shells to land, then we should give bots a chance to run their code as well. However, by doing that, bots would get a chance to dodge, heal, shield themselves, etc., which would lead to this scenario:
 
