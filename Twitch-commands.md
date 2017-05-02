@@ -69,12 +69,12 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!unity` | Read up on Adam's Unity notes - Because no life is complete without having read these. |
 | `!learn` | Adam's [advice for how to learn programming](http://bot.land/share_with_others/learncoding.pdf) |
 
-## Botland
+## Bot Land
 
 | Command | Description |
 | ------- | ----------- |
 | `!botland` | Gives information about the game Adam is developing, Bot Land. |
-| `!infra` | Give more informations regarding Botland's new infrastructure. |
+| `!infra` | Give more informations regarding Bot Land's infrastructure. |
 | `!howtoplay` | Links to the 'How to Play' wiki page, allowing the user to find out how to play, and how to get access to Bot Land. |
 | `!conceptart` | Links to the video(s) showing off the Concept Art shown so far. |
 | `!monetization` | Links to a webpage Adam made to explain the use of monetization in the final game. |
