@@ -1,9 +1,11 @@
 This page details what's new in each version of Bot Land.
 
-# 0.1.28 (April 28th, 2017) (didn't change version number)
-In general: rebalanced mission goals a bit to normalize the time taken to complete them.
+# 0.1.29 (May 2nd, 2017)
+In general: sound effects!
 
-Note: I just realized that I should have uploaded these changes on the client as well; mission goals are different only on the server for today, meaning you won't be able to tell how much progress you still have to make to complete the mission. Sorry. :( 
+* Added sound effects, although they're off by default. Many UI actions have sounds associated with them (although not all of them). Almost every game action (e.g. firing a laser) should have a sound associated with it.
+* The "Settings" button at the upper right now actually does something! Clicking it will allow you to change sound settings. These persist to localStorage automatically.
+* Rebalanced mission goals a bit to normalize the time taken to complete them.
 
 # 0.1.28 (April 26th, 2017)
 In general: missions!
