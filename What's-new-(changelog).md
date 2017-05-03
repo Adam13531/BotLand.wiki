@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.30 (May 3rd, 2017)
+In general: there are more options for testing your defense.
+* Previously, when you clicked "test" while you were editing your defense, it would immediately place AI bots that would attack you. Now, it transitions you into "test mode", where you're able to place any attack blueprints that you've already made or use preset configurations of bots (which you can also move around). Note that you cannot create or edit your attack blueprints from this mode.
+
 # 0.1.29 (May 2nd, 2017)
 In general: sound effects!
 
