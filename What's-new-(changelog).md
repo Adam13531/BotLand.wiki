@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.31 (May 12th, 2017)
+In general: you can now attack your own defense for testing!
+* Implemented most of a feature where you can attack your own defense for the sake of testing. This allows you to save your attack blueprints without having to play a "real" match against another person. This is still a bit rough around the edges.
+* Fix bug around testing defense where your defending bots may not have their scripts set correctly so they would default to figureItOut().
+
 # 0.1.30 (May 3rd, 2017)
 In general: there are more options for testing your defense.
 * Previously, when you clicked "test" while you were editing your defense, it would immediately place AI bots that would attack you. Now, it transitions you into "test mode", where you're able to place any attack blueprints that you've already made or use preset configurations of bots (which you can also move around). Note that you cannot create or edit your attack blueprints from this mode.
