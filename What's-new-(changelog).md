@@ -1,5 +1,19 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.32 (May 15th, 2017)
+In general: bug fixes and incorporating feedback
+* Add an option after pressing 'Attack' from the News page that lets you choose between attacking someone else or attacking your own defense. Your choice is persisted in localStorage so that it is remembered next time you revisit the pre-attack screen.
+* Fix bug where you could edit attack blueprints. Previously, you could edit your attack blueprints through the BlueprintInfoPanel when testing your defense. This shouldn't have been allowed because there's no way to save those blueprints.
+* Fix bug where defenders' positions were reset. In the case where the attacker won without killing the defender's bots, the defender would see their bots overlap the attackers at the end of the replay.
+* Fix bug around pressing 'V'. If you pressed 'V' while editing your defense without having enabled test mode, you would get an error since the game would try simulating the defense without having any AI scenario set up.
+* Add clear-all button when testing defense. There was already one present while EDITING your defense, but now there's a way to clear the attacker bots when you're testing it.
+* Fix bug around relocating test bots. When testing your defense, you can relocate attack bots manually to valid tiles (this part always worked). However, if you go back to editing your defense and place defense bots where the attack bots were, then re-entering test mode would try to relocate the attack bots automatically. It only ever checked for an unoccupied tile though, not a VALID tile; it wasn't taking into account whether the tile was too close to the CPU. Now it does.
+* Restore attacker state after testing defense. When you click the "Test" button, I now save the attacker state so that finishing the test or re-entering test mode will restore the state. This lets you test your defense, then maybe realize that you want to make changes, then once you're done, you can test against the same attack that made you want to improve your defense in the first place.
+* Add replay-speed buttons while testing defense. These are just temporary; there's a shoddy UI I implemented as a stop-gap measure that contains a slow-down button, a speed-up button, and the current replay speed. These only show while test is playing back.
+* Change "test" into "cancel" while testing. The Test button gets replaced with a Cancel button while you're testing your defense.
+* Disable testing appropriately for editing defense. You can't press the "test" button until you have bots placed.
+* Remove forfeit button when attacking self.
+
 # 0.1.31 (May 12th, 2017)
 In general: you can now attack your own defense for testing!
 * Implemented most of a feature where you can attack your own defense for the sake of testing. This allows you to save your attack blueprints without having to play a "real" match against another person. This is still a bit rough around the edges.
