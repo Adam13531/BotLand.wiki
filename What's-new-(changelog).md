@@ -1,6 +1,23 @@
 This page details what's new in each version of Bot Land.
 
-# 0.1.32 (May 15th, 2017)
+# 0.1.34 (May 19th, 2017)
+In general: tech tree and chips.
+* Chip changes!
+  * You can now buy chips from the Store page. Note that I granted all of the chips to all existing accounts, so there isn't a NEED to buy chips yet, but it's possible.
+  * Placing/relocating chips now works very similarly to how placing/relocating bots works; you can click to select a chip and then "paint" it into the sockets in the Arena. Swapping chips by dragging them between sockets also works.
+* Hardware requirements have been implemented! "Special" hardware (Inferno Lasers, Stunning Lasers, Vampiric Lasers, Acceleration Missiles, Inferno Zapper, and Area Repair) now require the "basic" hardware (Lasers, Missiles, Zapper, and Repair respectively). If you don't meet the requirement, the hardware will be highlighted red in the store.
+* Show proper UI after finishing attacking yourself. Before, a window.alert would pop up. Now a proper MatchResults dialog shows, and clicking "Next battle" will bring you back to the AttackChoice dialog so that you could potentially attack another player.
+* Show mission log before attacking. Instead of showing a relatively bare page when you click the "Attack" button from the News page, we now show your active missions.
+* Fix transparency effect on preview/dragged entities. Previously, when cloaking entities, dragging them, or drawing the "preview" entity, the alpha would get combined where the torso overlapped with the head or the foot. Now I apply alpha through a shader to avoid this.
+* Fix bug around testing defenses. There was a bug where we wouldn't restore the attacker state when custom-testing your defense.
+* Nerf some level-1 hardware.
+  * Melee lv. 1: damage down from 350 to 300
+  * Artillery lv. 1: damage down from 300 to 250
+  * Shield lv. 1: duration down from 10 to 9
+  * Reflect lv. 1: chance to reflect down from 55% to 50%
+* Make "Clear all" also remove chips when you're editing your defense.
+
+# 0.1.33 (May 15th, 2017)
 In general: bug fixes and incorporating feedback
 * Add an option after pressing 'Attack' from the News page that lets you choose between attacking someone else or attacking your own defense. Your choice is persisted in localStorage so that it is remembered next time you revisit the pre-attack screen.
 * Fix bug where you could edit attack blueprints. Previously, you could edit your attack blueprints through the BlueprintInfoPanel when testing your defense. This shouldn't have been allowed because there's no way to save those blueprints.
@@ -14,7 +31,7 @@ In general: bug fixes and incorporating feedback
 * Disable testing appropriately for editing defense. You can't press the "test" button until you have bots placed.
 * Remove forfeit button when attacking self.
 
-# 0.1.31 (May 12th, 2017)
+# 0.1.32 (May 12th, 2017)
 In general: you can now attack your own defense for testing!
 * Implemented most of a feature where you can attack your own defense for the sake of testing. This allows you to save your attack blueprints without having to play a "real" match against another person. This is still a bit rough around the edges.
 * Fix bug around testing defense where your defending bots may not have their scripts set correctly so they would default to figureItOut().
