@@ -41,7 +41,7 @@ Table of Contents
 
 | Tier | Min Range | Max Range | Impact Damage | Splash Damage |
 | --- |  --- |  --- |  --- |  --- |
-| 1 | 5 | 12 | 300 | 10 |
+| 1 | 5 | 12 | 250 | 10 |
 | 2 | 5 | 12 | 400 | 20 |
 | 3 | 5 | 12 | 500 | 30 |
 
@@ -110,7 +110,7 @@ Bots can attack, move, teleport, etc. while cloaked. There are some soft counter
 
 | Tier | Damage | Charge cooldown |
 | --- | --- | --- |
-| 1 | 350 | 7 |
+| 1 | 300 | 7 |
 | 2 | 450 | 4 |
 | 3 | 550 | 4 |
 
@@ -137,7 +137,7 @@ Temporarily reflects missiles and lasers
 
 | Tier | Chance | Duration | Cooldown |
 | --- | --- | --- | --- |
-| 1 | 55% | 4 | 9 |
+| 1 | 50% | 4 | 9 |
 | 2 | 65% | 5 | 9 |
 | 3 | 75% | 6 | 9 |
 
@@ -173,7 +173,7 @@ Temporarily reflects missiles and lasers
 
 | Tier | Absorbs | Duration | Cooldown |
 | --- | --- | --- | --- |
-| 1 | 300 | 10 | 6 |
+| 1 | 300 | 9 | 6 |
 | 2 | 400 | 12 | 6 |
 | 3 | 500 | 12 | 6 |
 
