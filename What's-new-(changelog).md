@@ -4,6 +4,7 @@ This page details what's new in each version of Bot Land.
 In general: fix sprite-offset issue.
 * Fix [sprite-offset bug](https://goo.gl/sgcME5). Now any sprites like shield/reflect/zapper or even just projectiles tracking to a target should use the right coordinates.
 * Dragging/placing chips works just like how it does with bots; a preview entity shows to indicate where you'll end up placing the chip and you can also "paint" chips into available sockets by left-clicking when you have one selected.
+* Added five new sets of cosmetic pieces: Junk, Bear, Vacuum, Rocket, and Water. These are available in 
 
 # 0.1.34 (May 19th, 2017)
 In general: tech tree and chips.
