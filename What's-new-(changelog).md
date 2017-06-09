@@ -1,5 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.36 (June 9th, 2017)
+In general: add in hardware graphics
+* Bots now take out their weapons in the Arena before using them! This is purely aesthetic. See picture below.
+* Add four new bot families: Blender, Rice Cooker, Sewing Machine, and Ninja.
+
+![Bots holding hardware](http://i.imgur.com/HKaNJ3N.png)
+
 # 0.1.35 (May 29th, 2017)
 In general: fix sprite-offset issue.
 * Fix [sprite-offset bug](https://goo.gl/sgcME5). Now any sprites like shield/reflect/zapper or even just projectiles tracking to a target should use the right coordinates.
