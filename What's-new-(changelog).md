@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.37 (June 16th, 2017)
+In general: add in tutorial.
+* The tutorial has been about 80-90% implemented. Press F12 and type "debugMain.testTutorial()" to get to it for now. This command will eventually be removed.
+* Fixed a bug where you couldn't upgrade your defense.
+
 # 0.1.36 (June 9th, 2017)
 In general: add in hardware graphics
 * Bots now take out their weapons in the Arena before using them! This is purely aesthetic. See picture below.
