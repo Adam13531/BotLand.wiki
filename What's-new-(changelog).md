@@ -1,5 +1,11 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.38 (June 23th, 2017)
+In general: _really_ add in the tutorial.
+* "Finished" the tutorial; there's just some polish-level work left. Players automatically start the tutorial when they register for an account. Players have to go through the tutorial before they're able to attack or be attacked.
+* Tutorial progress is now saved on the server so that you can pick up where you left off if you close Bot Land.
+* New accounts now start at level 0 with 0 experience (instead of level 2 with 4000 experience). Going through the tutorial makes you upgrade it to level 1. The only reason you started at level 2 before is so that we could test more complex defenses.
+
 # 0.1.37 (June 16th, 2017)
 In general: add in tutorial.
 * The tutorial has been about 80-90% implemented. Press F12 and type "debugMain.testTutorial()" to get to it for now. This command will eventually be removed.
