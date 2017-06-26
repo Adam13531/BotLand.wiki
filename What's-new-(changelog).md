@@ -1,5 +1,20 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.39 (June 26th, 2017)
+In general: handle tutorial feedback.
+* Tutorial work
+  * Split tutorial messages. Instead of one dialog with two sentences, I'm preferring two dialogs each with one sentence.
+  * Theme IntroJS Next/Done buttons differently to make them more visible.
+  * Testing your defense in the first part of the tutorial should result in a win now that there are only two enemy bots (down from four).
+  * Remove unnecessary sentences.
+* Fix bug with projectiles tracking to the wrong destinations; they would target the upper left of the CPU and chips, and when lasers missed altogether, they would hit seemingly random coordinates in the Arena.
+* Fix text rendering bug. Text used to be blurry and have weird outline problems. I now use a very
+large font size and then rely on Pixi's scaling to make it look crisp.
+* Move debug buttons from News to Settings.
+* Contain HTML preview to BlueprintSelector. When dragging a bot or a chip from the left side, you would previously
+see two preview images: one in HTML and one in WebGL. I now hide the HTML image when you're dragging outside of the BlueprintSelector.
+* Render test-defense options ("Mixed bag", "All melee", etc.) as a dropdown instead of individual buttons.
+
 # 0.1.38 (June 23th, 2017)
 In general: _really_ add in the tutorial.
 * "Finished" the tutorial; there's just some polish-level work left. Players automatically start the tutorial when they register for an account. Players have to go through the tutorial before they're able to attack or be attacked.
