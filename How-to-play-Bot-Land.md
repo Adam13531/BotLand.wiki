@@ -19,3 +19,5 @@ Bot Land is by no means complete! It is currently in [Alpha][alpha], so please k
 ### Ad-blockers
 
 Please disable your ad-blockers (uBlock, AdBlock, uMatrix, etc.) on [Bot Land](play.bot.land) so that Adam can collect anonymous Google Analytics data. Thanks!
+
+   [alpha]: <https://docs.google.com/document/d/1b4JXG0hTMB2fKiUtiBoRK11dQoe0L26S24JXuhnAJJQ/edit#>
