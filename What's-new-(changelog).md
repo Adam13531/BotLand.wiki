@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.40 (June 27th, 2017)
+In general: handle more tutorial feedback.
+* Greatly improve tutorial (including reducing the amount of time needed to complete it)
+* Show "AT MAX" when trying to place a bot or chip when you already have as many as you're allowed.
+
 # 0.1.39 (June 26th, 2017)
 In general: handle tutorial feedback.
 * Tutorial work
