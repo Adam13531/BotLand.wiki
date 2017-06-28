@@ -26,7 +26,6 @@
  - [Why do you use Windows?](#why-do-you-use-windows)
  - [I hacked your lights to give me more time! Do you know about this?](#i-hacked-your-lights-to-give-me-more-time-do-you-know-about-this)
  - [Where do you live?](#where-do-you-live)
- - [Will there be a tutorial for how to play the game? Is Bot Land too complex for new players?](#will-there-be-a-tutorial-for-how-to-play-the-game-is-bot-land-too-complex-for-new-players)
 
 ## What are you doing on-stream?
 I'm making Bot Land! Check out the answer to [this question](#what-is-bot-land-all-about) to find out more.
@@ -58,7 +57,7 @@ I'm coding all of Bot Land in JavaScript. This includes the clients, the servers
 
 ## Why aren't you using a game engine like Unity or Unreal?
 
-Originally, I wanted to learn NodeJS, so when I set out to write the prototype for Bot Land, I had to use JavaScript. After 7 months of working on a prototype, I had a decent codebase that I wanted to be able to reuse. I also wanted the client and server to be written in the same language so that I could share classes.
+Originally, I wanted to learn NodeJS, so when I set out to write the prototype for Bot Land, I had to use JavaScript. After 7 months of working on a prototype, I had a decent codebase that I wanted to be able to reuse. I also wanted the client and server to be written in the same language so that I could share classes. Finally, it's important that people are able to play the game without having to download/trust anything (i.e. just by going to a URL on http://bot.land/)
 
 I do think that developing the client in a game engine would have made a lot of things easier (e.g. rendering, audio, publishing to multiple platforms), but there are some parts that would be much harder (code reuse, user-defined-code execution, testing).
 
@@ -100,7 +99,7 @@ I *may* be standing! I try to stand for a few hours every day if I can. I find t
 Yes, it is. I stream for about 32 hours a week. I started on September 8th, 2015. The first stream I conducted as a Twitch partner was on September 28th, 2016.
 
 ## When Bot Land is done, what will you do?
-First of all, Bot Land is probably going to take well into 2017 before it could even be considered "done"; after I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
+First of all, Bot Land is probably going to take well into 2018 before it could even be considered "done"; after I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
 
 After that, if Bot Land is not successful, you'll likely see me fade away into a gray blob somewhere in corporate America. This is obviously not what I'm hoping for!
 
@@ -123,7 +122,7 @@ From there, I went on to try to make several iterations of Bot Land (an RPG, ano
 I founded Xtonomous LLC with Ian, who was originally working as a game designer for Bot Land. He's since left the company due to time constraints. I've hired several contractors to work on art, UI, and sound design. I am the only developer.
 
 ## When will the game be out?
-Originally, Bot Land was slated for a beta release in August 2016. Due to changes in game design, I've had to push this date back. Alpha was launched on January 30th, 2017. Beta should be released in the summer of 2017. Read more in [the Schedule section in the Alpha document here](https://docs.google.com/document/d/1b4JXG0hTMB2fKiUtiBoRK11dQoe0L26S24JXuhnAJJQ/edit#heading=h.63zz64shi0d1).
+Alpha was launched on January 30th, 2017. Beta should be released in early September 2017. Read more in [the Schedule section in the Beta document here](https://docs.google.com/document/d/1LeDtG1UpGdEbTErtJu4uPzXNB9thLMxUkA1GldCghog/edit?usp=sharing).
 
 ## How is Bot Land different from other automation games like Screeps?
 I've always tried to make Bot Land as accessible as possible, meaning the game focuses on automation but isn't necessarily targeted at coders. The game has a relatively simple API and uses Blockly to make visual coding possible. Finally, there's no need to even write scripts at first, so new players should be able to dive in quickly and focus on learning the rest of the game and having fun!
@@ -157,12 +156,3 @@ Also, the lights stay however you left them even after your time is up. If no on
 
 ## Where do you live?
 I live in the Greater Seattle Area.
-
-## Will there be a tutorial for how to play the game? Is Bot Land too complex for new players?
-
-Yes, there will be a tutorial for new players. We want to teach the basics of the game, then allow you to jump in to the main experience. However, we also want an "advanced" tutorial that will teach things like:
-
- - How does scripting work?
- - How does cloaking work? How does it impact APIs?
-
-Regarding whether Bot Land is too complex: this is something that's been under scrutiny, and I want to closely monitor how quickly new players become acclimated to the game. It's entirely possible right now that it's too complex, but it's also possible that a lot of the complexity can be alleviated by better, more polished, more final UI.
