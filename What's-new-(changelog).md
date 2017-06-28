@@ -1,5 +1,8 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.42 (June 28th, 2017)
+In general: more tutorial feedback.
+
 # 0.1.41 (June 27th, 2017)
 In general: more tutorial feedback—mostly bug fixes and wording.
 
