@@ -1,5 +1,17 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.44 (July 3rd, 2017)
+In general: small cosmetic changes.
+* Allow clicking cosmetic slots to remove items. Clicking hardware items on your blueprint would remove items, but until now, it didn't work for cosmetic items.
+* Show item images for cosmetics and hardware while customizing a blueprint or your avatar.
+* Hide buy/sell buttons for cosmetic items while editing a blueprint; you have to go to the Store page to do this.
+* Added four new bot families
+  * Seahorse
+  * Sea monster
+  * Anglerfish
+  * Boat (note: this will probably eventually be limited to Twitch followers or subscribers)
+* Lay out ScriptEdit buttons on right side to be consistent with other navigation buttons.
+
 # 0.1.42 (June 28th, 2017)
 In general: more tutorial feedback.
 
