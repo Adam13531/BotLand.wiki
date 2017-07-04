@@ -26,6 +26,7 @@
  - [Why do you use Windows?](#why-do-you-use-windows)
  - [I hacked your lights to give me more time! Do you know about this?](#i-hacked-your-lights-to-give-me-more-time-do-you-know-about-this)
  - [Where do you live?](#where-do-you-live)
+ - [Will there eventually be a mobile app / phone version of the game?](#will-there-eventually-be-a-mobile-app--phone-version-of-the-game)
 
 ## What are you doing on-stream?
 I'm making Bot Land! Check out the answer to [this question](#what-is-bot-land-all-about) to find out more.
@@ -156,3 +157,8 @@ Also, the lights stay however you left them even after your time is up. If no on
 
 ## Where do you live?
 I live in the Greater Seattle Area.
+
+## Will there eventually be a mobile app / phone version of the game?
+(keywords: phone, tablet, mobile, app)
+
+Yes, the plan is to eventually have apps that are likely just webview wrappers around play.bot.land. Beta will only launch with the web version available though (which _could_ work on mobile but won't be guaranteed).
