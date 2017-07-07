@@ -1,5 +1,30 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.45 (July 7th, 2017)
+In general: tutorial improvements and bug fixes.
+* Bug fixes:
+  * Fix bug where whiffed lasers didn't play sounds or show the laser's hardware graphic
+  * [Fix sprite-flicker issue](/Adam13531/BotLand/issues/80)
+  * Assign random name to unnamed blueprints. Without doing this, the BOTS would get random names, so it meant placing an unnamed blueprint multiple times would produce bots of different names (which was confusing).
+  * [Fix issue with deleting hardware slots](/Adam13531/BotLand/issues/83)
+  * Fix bug around showing "Attack Missions" twice when on the AttackChoice page.
+  * Fix bug where popups showed above modal dialogs (so you wouldn't see an error when trying to purchase a salvage pack without having money).
+  * Fix bug where findClosestAlliedBot would always return null.
+* Improve tutorial experience
+  * Add text to the tutorial indicating that you can zoom.
+  * Show hint in tutorial for placing a chip.
+  * Going into the Script Editor for the first time when your computer level is <= 1 will show you a placeholder dialog so that you can eventually get help on how to use the editor.
+  * Prevent removing hardware during tutorial. Technically this was already prevented, but the hardware would remain red-highlighted after clicking it. I fixed that part.
+  * Change wording and remove unnecessary messages in tutorial
+  * Prevent closing post-tutorial modal by clicking outside of it.
+  * You now place two attack bots instead of one so that we don't need to clarify why we have you place just one bot. The original reason was so that you'd lose the first phase, but a commit from a week or two ago made it so that you have less life in phase 1 (so you'll likely lose anyway).
+  * Prevent you from editing your cosmetics loadout and instead show an error dialog.
+  * Show the player how to get back to their blueprints when chips are showing.
+  * Make it less confusing when it comes to instructing players how to configure blueprints. Instead of telling you to drag highlighted hardware to highlighted slots, I just tell you to start by dragging Lasers. Dragging to the wrong level tells you specifically which level you needed instead of overwhelming you with the entire blueprint's hardware configuration.
+* Add placeholder for Script Editor help
+* Always show replay speed buttons when testing your defense, that way you can change the speed without having to press the "test" button.
+* Show your bot names in the Arena. Previously they only showed in two out-of-way places, so this makes them more prominent. For other players' bots, you'll just see their account name.
+
 # 0.1.44 (July 3rd, 2017)
 In general: small cosmetic changes.
 * Allow clicking cosmetic slots to remove items. Clicking hardware items on your blueprint would remove items, but until now, it didn't work for cosmetic items.
