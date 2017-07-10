@@ -1,5 +1,11 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.46 (July 10th, 2017)
+In general: bug fixes.
+* Fix a bug with scripts where assigning a new script to a bot in a specific way would wipe out the new script's code
+* Fix bug around placing chips. If you had a chip selected when you entered Test Mode, it would only ever let you try to place chips (which was impossible). I now close the chips panel entirely when you enter test mode so that you'll be placing bots.
+* Fix bug where you can edit/create blueprints. When an attack was playing out and you paused it, you would be able to create or edit blueprints. I've disabled this now.
+
 # 0.1.45 (July 7th, 2017)
 In general: tutorial improvements and bug fixes.
 * Bug fixes:
