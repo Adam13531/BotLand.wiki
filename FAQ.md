@@ -93,6 +93,8 @@ For source control, I use Git. My repositories are backed by [BitBucket](https:/
 
 The black circle is for [OBS](https://obsproject.com/). I use this for streaming.
 
+The rainbow-y circle that you may see some of the time is [ShareX](https://getsharex.com/). I use this for capturing screenshots, recording GIFs, etc.
+
 ## Are you standing? Why? What desk do you have?
 I *may* be standing! I try to stand for a few hours every day if I can. I find that I move more when I'm standing, so I thinks it's better for my posture. The desk that I have is from Costco, and the approximate link is [here](http://web.archive.org/web/20160222192938/http://www.costco.com/Uptown-30%22-x-60%22-Height-Adjustable-Table.product.100215828.html), (the link kept changing, so I'm now linking to the Wayback Machine).
 
