@@ -1,5 +1,19 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.47 (July 19th, 2017)
+In general: graphical improvements.
+* Melee now animates itself punching
+* Show different explosions for different actions
+  * Nukes show every time a bot/chip/CPU dies
+  * "Minor smoke" shows on Melee hits
+  * "Minor fire" shows on projectile hits
+  * "Major fire" shows on landmine hits
+* Slow down simulation speed. It used to be 700 ms per turn, now it's 1200. This makes it much easier at 1x replay speed to gauge what's happening in the Arena. It only gives more animation time for turns; it doesn't change gameplay at all and doesn't affect individual animations like explosions or hardware emblems.
+* Make shield/reflect more transparent.
+* Add hardware graphics to store/inventory for Cloaking, Regen, Teleport, Thrusters, Reflect, Shield, and Armor
+* Animate hardware emblems in the Arena for Cloaking, Teleport, Reflect, and Shield
+* Download assets while on Login screen. This is intended to improve the new-player experience; while users are registering for an account, we'll download game.webm and all of the Arena spritesheets, that way you save ~2 MB of download that would typically happen after logging in.
+
 # 0.1.46 (July 10th, 2017)
 In general: bug fixes.
 * Fix a bug with scripts where assigning a new script to a bot in a specific way would wipe out the new script's code
