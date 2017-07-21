@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.48 (July 21st, 2017)
+In general: polish login UI.
+* Polish "login" set of UIs: logging in, registering an account, changing your password, resetting your password, etc.
+
 # 0.1.47 (July 19th, 2017)
 In general: graphical improvements.
 * Melee now animates itself punching
