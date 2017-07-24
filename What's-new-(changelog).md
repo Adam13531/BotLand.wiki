@@ -1,5 +1,13 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.49 (July 24th, 2017)
+In general: miscellaneous improvements.
+* Use minelayer_empty graphic. Right after laying a landmine, the "full" graphic will change to an "empty" graphic and the "full" one will slowly fade back in.
+* Adjust Melee animation time. It's 60ms longer so that it's slightly more obvious what's happening.
+* Center landmines on their tiles.
+* Remove <form> tags from login-related pages. These were causing bugs where it would be impossible to log in or register because the "forms" were getting submitted as a "GET /".
+* Fix bug with disabled login button (it had required you to click the EULA checkbox even though it was no longer on the same page).
+
 # 0.1.48 (July 21st, 2017)
 In general: polish login UI.
 * Polish "login" set of UIs: logging in, registering an account, changing your password, resetting your password, etc.
