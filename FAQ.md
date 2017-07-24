@@ -87,7 +87,7 @@ The console that I use is ConEmu ([main page](http://conemu.github.io/)). I just
 
 The lock icon that you see in the taskbar is KeePass ([main page](http://keepass.info/)). I use it for creating and storing passwords.
 
-The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.org/)). I use this for machine emulation, that way I have access to a Linux box without having to pay monthly or use another physical machine.
+The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.org/)). I use this to run a Linux machine almost solely for the purpose of provisioning AWS VMs via Ansible (which only runs on Linux).
 
 For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise.
 
