@@ -13,7 +13,8 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!points` | `[username]` | Outputs the amount of points the specified user has collected over time. |
 | `!gift` | `<username> <amount>` | Transfers points to the specified person. |
 | `!pointshelp` | | Shows what you can spend your points on. |
-| `!lunchbrb` | | Uses 25 points to add your Twitch Username to Adam's BRB screen next time he takes a lunch break (even if it's not today). |
+| `!buylights` | | Spend 25 points on a light token to control Adam's lights. |
+| `!lunchbrb` | `<number of days>` | Uses 25*<num days> points to add your Twitch Username to Adam's BRB screen when he takes a lunch break (even if it's not today). |
 | `!time` | `[username]` | Outputs the amount of time the specified user has been watching the stream. |
 | `!followage` | `[username]` | Gives the time for which the user has been following the stream. |
 
@@ -41,18 +42,15 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!buydesk` | Want one of those awesome desks that can be changed in height? Here's where Adam got his. |
 | `!whybing` | Gives a brief explanation as to why Adam uses Bing as his main search engine. |
 | `!keyboard` | Yes, it's ergonomic. Yes, it's still a keyboard. Yes, you can buy it too. |
-| `!mic` | This tells you what microphone Adam uses - You know, that device that registers sound. |
 | `!adamslights` | Links to some information about Adam's disco set-up. |
 | `!plugins` | Gives some information on the plugins that Adam uses. |
 | `!specs` | List of specifications of Adam's PC. |
 | `!mouse` | Keyboard's equivalent but for the mouse. |
-| `!keepass` | That lock icon? Yeah, that's this. |
 | `!chair` | Remember that desk? Yeah, we needed a chair to fit it. |
 | `!conemu` | Conemu is what Adam uses sporadically when playing old games on a system too new. |
 | `!font` | Adam uses the hack font in Sublime. |
-| `!postman` | The REST client. |
 
-## Adam's related
+## Adam-related
 
 | Command | Description |
 | ------- | ----------- |
@@ -76,7 +74,6 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!botland` | Gives information about the game Adam is developing, Bot Land. |
 | `!infra` | Give more informations regarding Bot Land's infrastructure. |
 | `!howtoplay` | Links to the 'How to Play' wiki page, allowing the user to find out how to play, and how to get access to Bot Land. |
-| `!conceptart` | Links to the video(s) showing off the Concept Art shown so far. |
 | `!monetization` | Links to a webpage Adam made to explain the use of monetization in the final game. |
 | `!sloc` | Shows how many lines of code Bot Land is up to |
 
@@ -86,13 +83,7 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | ------- | ----------- |
 | `!today` | Gives the user a summary of Adam's plans for the stream going live the same day you're watching. |
 | `!uptime` | Let the user know for how long the stream has been running today. |
-
-## Partner
-
-| Command | Description |
-| ------- | ----------- |
-| `!whatarebits`| Links to the Twitch FAQ regarding bits. |
-| `!substatus`| Adam is officially a Twitch partner as of Tuesday, September 27th, 2016. His first stream as a partner was on the following day, and cheering was enabled on that Friday. |
+| `!faq` | Show frequently-asked questions. |
 
 ## Other
 
@@ -101,6 +92,4 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!boatland` | | Links to Boat Land.|
 | `!thisisfine` | | Links to a cartoon Adam is a bit too fond of.|
 | `!quote` | `[number]` | Random quote without argument. Otherwise, provides that particular quote.|
-| `!quoteadd` | `<quote>` | Adds a new quote.|
-| `!piano` | | Adam uses a [Yamaha P-155 Contemporary Digital](http://usa.yamaha.com/products/musical-instruments/keyboards/digitalpianos/p_series/p-155/). |
 | `!undertow` | | I composed a piece for piano and a few people expressed interest in [the sheet music](http://up.oenx.net/undertow.pdf). (if you want to hear my terrible performance, check out [this video](https://www.youtube.com/watch?v=GiQpYf0DRv8)) |
