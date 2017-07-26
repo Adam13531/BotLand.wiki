@@ -1,5 +1,8 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.50 (July 26th, 2017)
+In general: improve News-page UI.
+
 # 0.1.49 (July 24th, 2017)
 In general: miscellaneous improvements.
 * Use minelayer_empty graphic. Right after laying a landmine, the "full" graphic will change to an "empty" graphic and the "full" one will slowly fade back in.
