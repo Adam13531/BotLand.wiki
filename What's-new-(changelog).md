@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.51 (July 28th, 2017)
+In general: improve UI.
+* The header now shows in the Arena and can be hidden (note that this setting isn't persisted right now)
+* Improved how the battle log looks
+
 # 0.1.50 (July 26th, 2017)
 In general: improve News-page UI.
 
