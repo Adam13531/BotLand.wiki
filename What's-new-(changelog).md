@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.52 (August 15, 2017)
+In general: many UI improvements.
+* Overhauled many pages: Edit Blueprint, Avatar, part of the Store, and most of the Arena.
+* In the Arena, switching between bots and chips is now much more obvious.
+* Got rid of the floating panels in the Arena for showing information on blueprints or entities. There is now a context bar anchored to the bottom that shows the same information. You can even click hardware slots in this bar to see more information.
+* Added proper color pickers to the Edit Avatar page. There used to just be "randomize [primary|secondary] color" buttons.
+* Allow for filtering inventory using a string, e.g. typing "wasp" to find all wasp parts.
+* Fix text-spike problem - there used to be spikes on "pointy" text in the game like the letters 'M' or 'W'. That's finally fixed because I learned what miterLimit is.
+
 # 0.1.51 (July 28th, 2017)
 In general: improve UI.
 * The header now shows in the Arena and can be hidden (note that this setting isn't persisted right now)
