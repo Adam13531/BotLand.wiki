@@ -1,6 +1,25 @@
 This page details what's new in each version of Bot Land.
 
-# 0.1.52 (August 15, 2017)
+# 0.1.53 (August 16th, 2017)
+In general: UI work and bug fixes.
+* Center context bar description text.
+* Set visibility to hidden on life bar in the context bar so that selecting an entity and then a blueprint doesn't cause elements to jump around.
+* Give proper cursor to context bar close button.
+* Fix Arena context bar bug where closing the context bar and then clicking another entity of
+the same type would not re-show the bar. Now it does.
+* Clean up hardware preview in inventory.
+  * There is now a set height, so as you select different pieces of hardware, you won't see the UI jump around.
+  * When you don't have anything selected, the text indicating that you can select an item will be centered.
+* Fix battle log being too tall in Firefox.
+* Fix Firefox Arena layout. The header and footer div was pushing everything else down since it had position: relative. I changed that.
+* Fix scroll spies. Scroll spies didn't render correctly in Safari. I don't know if this fix actually worked, so I'll need someone to test it.
+* Fix color-picker pop-up closing behavior. Previously, clicking the button to show the color picker when it was already showing would close and then reopen it. Now it just closes it.
+* Add a little triangular div to "attach" color pickers to where they open from.
+* Clicking any part of a color picker will open it. Previously, you had to click the paint brush button.
+* Show current colors in Avatar inventory. When you choose colors in the color pickers on the Avatar Page, the cosmetic items in the inventory on the right side will reflect the new colors.
+* Prevent dragging scroll spy anchor links/images.
+
+# 0.1.52 (August 15th, 2017)
 In general: many UI improvements.
 * Overhauled many pages: Edit Blueprint, Avatar, part of the Store, and most of the Arena.
 * In the Arena, switching between bots and chips is now much more obvious.
