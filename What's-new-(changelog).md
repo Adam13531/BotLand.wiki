@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.54 (August 17th, 2017)
+In general: style the Store page.
+* Style store items correctly.
+* Style store preview (on the right side) correctly for hardware and cosmetic items (not chips yet). When selecting a cosmetic item, the entire family of bot parts will be displayed on the right.
+
 # 0.1.53 (August 16th, 2017)
 In general: UI work and bug fixes.
 * Center context bar description text.
