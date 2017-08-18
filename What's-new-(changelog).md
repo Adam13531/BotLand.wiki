@@ -1,5 +1,13 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.55 (August 18th, 2017)
+In general: fix Store preview and bot names.
+* Styled the footer correctly on all pages
+    * Clicking anywhere in the green-ish section will now go back to the last page instead of having to click the tiny back arrow.
+* Fixed the ridiculously large Attack button on the "Attack Choice" page and gave some padding to the missions.
+* Allow for editing bot names again.
+* Render chip previews correctly in the store.
+
 # 0.1.54 (August 17th, 2017)
 In general: style the Store page.
 * Style store items correctly.
