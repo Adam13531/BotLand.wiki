@@ -1,5 +1,16 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.56 (August 23rd, 2017)
+In general: UI polish
+* Style the BlueprintSelector.
+    * Objects in the BlueprintSelector now have relatively clear indications as to what originated from where. For example, if you select a blueprint in the left bar, you'll see a yellow highlight around bots of that blueprint in the Arena. Likewise, if you select an entity of yours in the Arena, you'll see a yellow border in the BlueprintSelector around the object corresponding to that entity.
+* Style the Arena footer.
+* Show context bar when selecting a chip in the BlueprintSelector (i.e. the bar on the left in the Arena).
+* Render selection around all entities. When you select a chip or a CPU, you'll see the selection square behind it just like you would for bots.
+* Add filter to the Store so that you can find particular items.
+* Fix scrollspies on Firefox (which means I fixed the inventories and Store on Firefox).
+* Hide Arena header by default.
+
 # 0.1.55 (August 18th, 2017)
 In general: fix Store preview and bot names.
 * Styled the footer correctly on all pages
