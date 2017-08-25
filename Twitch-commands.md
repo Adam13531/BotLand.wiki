@@ -42,6 +42,10 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!buydesk` | Want one of those awesome desks that can be changed in height? Here's where Adam got his. |
 | `!whybing` | Gives a brief explanation as to why Adam uses Bing as his main search engine. |
 | `!keyboard` | Yes, it's ergonomic. Yes, it's still a keyboard. Yes, you can buy it too. |
+| `!keyboardthatmakesmusic` | Long yet simple command telling you about the keyboard Adam uses for creating the Bot Land soundtrack. |
+| `!keyboardthatcontrolsmusic` | All you needed to know about Adam's MIDI controller. |
+| `!ergodox` | Thought !keyboard showed you an ergonomic keyboard? Guess again. |
+| `!headphones` | It's a Sennheiser HD 280 Pro, and it's super uncomfortable. |
 | `!adamslights` | Links to some information about Adam's disco set-up. |
 | `!plugins` | Gives some information on the plugins that Adam uses. |
 | `!specs` | List of specifications of Adam's PC. |
