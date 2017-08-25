@@ -1,5 +1,15 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.57 (August 25th, 2017)
+In general: UI polish
+* Fix bug where the tutorial wouldn't scroll the hardware inventory when you had to make a specific blueprint.
+* Styled the tutorial UI a bit. It's still terrible, but it looks slightly better than it did before.
+* Style mission log slightly better. You can no longer select missions. Instead, in order to abandon a mission, you can click the "refresh" icon to the right of the progress bar. If a mission is complete, it will show a checkmark instead of a refresh icon.
+* Style radio buttons slightly better, e.g. when picking who to attack and when picking Blockly vs. code.
+* When selecting a different hardware item on the EditBlueprint page, we'll now scroll the description field to the top.
+* Clicking a selected store item will deselect it.
+* Clicking buy/sell in the Store selects an item.
+
 # 0.1.56 (August 23rd, 2017)
 In general: UI polish
 * Style the BlueprintSelector.
