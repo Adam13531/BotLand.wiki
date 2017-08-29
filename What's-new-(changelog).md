@@ -1,5 +1,18 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.58 (August 29th, 2017)
+In general: UI and graphic updates.
+* Update on-fire graphics. There is now a properly animated sprite specifically for this art style of Bot Land as opposed to my using the prototype sprite that looked pixelated.
+* Add hardware graphics for EMP and Area Repair.
+* Style ScriptEditFooter buttons; they used to just be basic <button> elements.
+* Style Store a bit better.
+    * Only show Buy or Sell buttons on an item when that particular action is possible.
+    * When only showing one of the Buy/Sell buttons, make it half-size and center it.
+    * When you can't buy or sell an item, change the price-tag color.
+* Allow for selecting cosmetic items. Note that this does nothing functional; some people like to idly click things and I wanted there to be some feedback for that.
+* Style indicated blueprint differently (yellow + solid ==> white + dotted).
+* Fix bug where some sounds played slightly before their corresponding actions, e.g. a laser firing would make a sound as the gun was being pulled out, not as the projectile was produced.
+
 # 0.1.57 (August 25th, 2017)
 In general: UI polish
 * Fix bug where the tutorial wouldn't scroll the hardware inventory when you had to make a specific blueprint.
