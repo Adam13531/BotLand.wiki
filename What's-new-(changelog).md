@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.59 (August 30th, 2017)
+In general: music!
+* Music now plays on the landing page (after logging in), when editing a blueprint, and when playing out a battle. Note that some of this music still needs to be polished, and there's an entire track missing still. Also, one last note is that music is off default and has to be enabled in the settings.
+* Fixed the new-replay indicator so that it shows on top of the Replay button again in the battle log for new replays.
+
 # 0.1.58 (August 29th, 2017)
 In general: UI and graphic updates.
 * Update on-fire graphics. There is now a properly animated sprite specifically for this art style of Bot Land as opposed to my using the prototype sprite that looked pixelated.
