@@ -58,7 +58,7 @@ I'm coding all of Bot Land in JavaScript. This includes the clients, the servers
 
 ## Why aren't you using a game engine like Unity or Unreal?
 
-Originally, I wanted to learn NodeJS, so when I set out to write the prototype for Bot Land, I had to use JavaScript. After 7 months of working on a prototype, I had a decent codebase that I wanted to be able to reuse. I also wanted the client and server to be written in the same language so that I could share classes. Finally, it's important that people are able to play the game without having to download/trust anything (i.e. just by going to a URL on http://bot.land/)
+Originally, I wanted to learn NodeJS, so when I set out to write the prototype for Bot Land, I had to use JavaScript. After 7 months of working on a prototype, I had a decent codebase that I wanted to be able to reuse. I also wanted the client and server to be written in the same language so that I could share classes. Finally, it's important that people are able to play the game without having to download/trust anything (i.e. just by going to a URL on https://bot.land/)
 
 I do think that developing the client in a game engine would have made a lot of things easier (e.g. rendering, audio, publishing to multiple platforms), but there are some parts that would be much harder (code reuse, user-defined-code execution, testing).
 
