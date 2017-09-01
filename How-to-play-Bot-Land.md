@@ -1,6 +1,6 @@
 ### URL
 
-[http://play.bot.land](http://play.bot.land)
+[https://play.bot.land](https://play.bot.land)
 
 As of June 2017, a tutorial is now directly built in to the game, so all you have to do is register for an account to get started.
 
