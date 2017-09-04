@@ -1,5 +1,13 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.60 - 0.1.61 (September 1st, 2017)
+In general: SSL and bug fixes
+* Incorporated TLS certificates so that Bot Land can be played over HTTPS. This means that "http://play.bot.land" is now "https://play.bot.land".
+* Restyle buttons in the bottom bar. I got rid of the special icon styling, so the colors are all gone. Also, I got rid of the old blocky style of buttons (which were never intended to stay around).
+* Fix bug around ScriptLibraryDropdown. When you were at the maximum number of allowed scripts, it wasn't possible to edit the currently assigned script or select an existing script.
+* Fix landmine bug where they weren't being deleted on the client despite no longer existing.
+* Fix bug around A*-pathing with landmines. If a landmine existed, A* would treat it as an obstacle even if it was friendly, so you would end up pathing around your own landmines.
+
 # 0.1.59 (August 30th, 2017)
 In general: music!
 * Music now plays on the landing page (after logging in), when editing a blueprint, and when playing out a battle. Note that some of this music still needs to be polished, and there's an entire track missing still. Also, one last note is that music is off default and has to be enabled in the settings.
