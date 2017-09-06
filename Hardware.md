@@ -1,6 +1,6 @@
 * The slot cost is always equal to the tier (for now)
 * All stats are subject to change
-* Artillery has a maximum range of 12, however, it is limited by the bot's view distance (5 tiles, or 7 tiles with sensors activated).
+* Artillery has a maximum range of 7, however, it is limited by the bot's view distance (5 tiles, or 7 tiles with sensors activated).
 
 Table of Contents
 =================
@@ -41,9 +41,9 @@ Table of Contents
 
 | Tier | Min Range | Max Range | Impact Damage | Splash Damage |
 | --- |  --- |  --- |  --- |  --- |
-| 1 | 5 | 12 | 250 | 10 |
-| 2 | 5 | 12 | 400 | 20 |
-| 3 | 5 | 12 | 500 | 30 |
+| 1 | 5 | 7 | 250 | 10 |
+| 2 | 5 | 7 | 400 | 20 |
+| 3 | 5 | 7 | 500 | 30 |
 
 ## Cloaking
 > Temporarily makes your machine invisible. All damage dealt while cloaked is decreased.
