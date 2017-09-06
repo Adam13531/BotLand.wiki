@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.62 (September 6th, 2017)
+In general: add public-attacks feature.
+* Added a feature called [Public Attacks](https://goo.gl/eP8xjh). Enabling this feature provides a shareable link that allows players to attack you directly in an unranked match. Find out more [here](https://goo.gl/eP8xjh).
+* Prevent error on closing tab. If you closed the tab without ever viewing the Arena then the 'beforeunload' handler would choke.
+
 # 0.1.60 - 0.1.61 (September 1st, 2017)
 In general: SSL and bug fixes
 * Incorporated TLS certificates so that Bot Land can be played over HTTPS. This means that "http://play.bot.land" is now "https://play.bot.land".
