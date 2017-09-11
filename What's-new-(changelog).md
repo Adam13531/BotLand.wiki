@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.63 (September 11th, 2017)
+In general: fix bugs.
+* Fix bugs where you couldn't watch replays of particular phases due to errors around IS_EXPLOSION or DISPLAY_FIRE components.
+* Change Artillery max range from 12 to 7. Artillery was never USABLE at a range of 12 because your vision range is capped at 7, so this should alleviate some confusion.
+
 # 0.1.62 (September 6th, 2017)
 In general: add public-attacks feature.
 * Added a feature called [Public Attacks](https://goo.gl/eP8xjh). Enabling this feature provides a shareable link that allows players to attack you directly in an unranked match. Find out more [here](https://goo.gl/eP8xjh).
