@@ -1,5 +1,16 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.64 (September 12th, 2017)
+In general: UI styling and bug fixes.
+* Improve styling of Arena page. The header is just a settings button and the footer was overhauled.
+* Improve styling of Arena footer.
+* Remove "back" button from the green part of the footer of almost all pages. People were slightly confused that the generic footer had a back button followed by the title of the page. To some users, it seemed like you were going back to the page that you were already on. Now, there's a consistent set of cancel/confirm buttons instead of having that back button in the title section.
+* Fixed bugs
+    * Fixed a bug where you could still edit or create blueprints after a match finished as an attacker. Previously, if you tried doing this, it wouldn't ever allow you to save them, so now it just prevents it altogether.
+    * Fix bugs around showing skill levels
+        * Fixed a bug where your skill level was shown as though it was your opponent's skill level.
+        * Fixed a bug where your skill level wouldn't necessarily be updated at the end of a match, so you may show stale data in the next match.
+
 # 0.1.63 (September 11th, 2017)
 In general: fix bugs.
 * Fix bugs where you couldn't watch replays of particular phases due to errors around IS_EXPLOSION or DISPLAY_FIRE components.
