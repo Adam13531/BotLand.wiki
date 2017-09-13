@@ -1,5 +1,15 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.65 (September 13th, 2017)
+In general: UI styling.
+* Change styling of headers
+    * Moved purchase controls to the right
+    * Darkened the background
+* Improve Arena footer styling
+    * Minor aesthetic changes
+    * Replay speed controls are now shown before attacking. Previously, the only way to modify replay speed as an attacker was to either be playing out a replay at the time or to use the keyboard keys. Now, speed controls always show on the current phase even if the attack isn't currently playing out, that way you can change them before the phase commences.
+* Fix tutorial roadblocks. There were some impassable steps before.
+
 # 0.1.64 (September 12th, 2017)
 In general: UI styling and bug fixes.
 * Improve styling of Arena page. The header is just a settings button and the footer was overhauled.
