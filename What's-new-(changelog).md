@@ -1,5 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.66 (September 15th, 2017)
+In general: minor fixes.
+* [Fix issue where scripts didn't have updated code](/Adam13531/BotLand/issues/88).
+* Style header buttons. These aren't totally finished, but they're 90% of the way there. I'm waiting until I've finished changing the Store and related pages to popups before I finish the styling on these buttons.
+* Remove faint line from title section. A box-shadow on a pseudo element was bleeding through the "real" element.
+* Improve attack-choice radio buttons colors on the attack-choice page. This is temporary and is just to improve readability for now.
+
 # 0.1.65 (September 13th, 2017)
 In general: UI styling.
 * Change styling of headers
