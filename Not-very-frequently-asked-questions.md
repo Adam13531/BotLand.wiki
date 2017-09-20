@@ -48,7 +48,7 @@ I'm using [the Glicko 2 rating system](http://www.glicko.net/glicko/glicko2.pdf)
 
 Let's say your rating is 1100 and your deviation is 200. This means that your CRE would be 300. When you lose a match, your rating will drop. However, your deviation may also drop, meaning we're more certain that you're at a lower skill range than you were. Suppose your rating fell to 1050 and your deviation fell to 185. Your CRE would be 1050 - 4 * 185, which is 310, so it appears as though your overall rating went up by 10.
 
-To address this, I either can't show you your rating estimate, or I have to come up with a better way of estimating it.
+To address this, I either can't show you your rating estimate, or I have to come up with a better way of estimating it (e.g. not letting it drop when you win).
 
 # How do sensors work in Bot Land? What does "activating them" mean?
 
