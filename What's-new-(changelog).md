@@ -1,6 +1,6 @@
 This page details what's new in each version of Bot Land.
 
-# 0.1.68 (September 22th, 2017)
+# 0.1.67 - 0.1.68 (September 22th, 2017)
 In general: UI changes and bug fixes.
 * Store improvements
     * Style Store tab buttons as tabs instead of radio buttons.
