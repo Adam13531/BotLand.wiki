@@ -1,5 +1,17 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.68 (September 22th, 2017)
+In general: UI changes and bug fixes.
+* Store improvements
+    * Style Store tab buttons as tabs instead of radio buttons.
+    * The Store is now a pop-up instead of a page. It can be closed with the 'X' or by clicking outside of it.
+* Address the problem discussed [here](https://goo.gl/atw1zP) by only considering defenders to be valid matches for attackers if they've logged in during the last week. Previously, this was set to 30 days. This means that you should get more replays in your battle log as a defender than you would have before this change.
+* Switch color pickers. There are now 40 choices (30 "colors" and 10 grayscale). This is probably not the final set of colors.
+* Remove purchase control from store preview. The only way to purchase an item now is to use the green "buy" button that shows when you've hovered over or selected a store item on the left side.
+* Lay out structure of ScriptEdit page. I still have to refactor a bit, add in some functionality, and style everything, but the general structure is there for now (i.e. header- related contents are actually in the header and likewise with the footer).
+* Fix bug around dragging BlueprintSelectorIcons. Previously, there was no width for the icons, so you couldn't see what you were dragging. Also, dragging took place from the upper left of the icon whereas now it's in the center.
+* Fix bug where you could only search for items by using lowercase strings.
+
 # 0.1.66 (September 15th, 2017)
 In general: minor fixes.
 * [Fix issue where scripts didn't have updated code](/Adam13531/BotLand/issues/88).
