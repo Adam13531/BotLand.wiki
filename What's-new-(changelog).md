@@ -1,5 +1,15 @@
 This page details what's new in each version of Bot Land.
 
+# 0.1.69 (September 27th, 2017)
+In general: improve Edit Script page and fix bugs.
+* Improve Edit Script page.
+    * Implemented both Duplicate and Create script in the header.
+    * The JavaScript editor now has a light theme.
+    * Removed a purple border that was inexplicably in the codebase for almost two years.
+    * Improved styling.
+    * Fix several bugs around populating details correctly. These were probably not common enough to list the details here.
+* [Fix Store z-index issue](/Adam13531/BotLand/issues/94).
+
 # 0.1.67 - 0.1.68 (September 22nd, 2017)
 In general: UI changes and bug fixes.
 * Store improvements
