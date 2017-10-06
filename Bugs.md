@@ -27,7 +27,7 @@ Before submitting a new issue, **please search [the existing issues] [issues] to
 **Operating system**: all operating systems that I tested
 
 ## Where to submit an issue
-Click [here to submit a new issue] [issue]
+Click [here to submit a new issue][issue]
 
 ## Screenshot / video
 If a screenshot or video is helpful to describe the problem, please include one directly in the issue.
