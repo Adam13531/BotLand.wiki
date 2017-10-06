@@ -1,5 +1,11 @@
 This page details what's new in each version of Bot Land.
 
+# Matchmaker version 1.0.25 (October 6th, 2017)
+In general: [huge Matchmaker improvements](https://goo.gl/yCKKv8).
+* Matchmaker matches are now much closer in rating than they used to be, meaning matches are higher quality.
+* Players are now removed from the Matchmaker after 7 days of not attacking, that way active players are the only players who are considered for matches.
+* If two matches of identical rating are possible, the one that was chosen less recently will be used. That means that having 1000 players with rating=700 will still allow each player to be selected fairly.
+
 # 0.1.69 (September 27th, 2017)
 In general: improve Edit Script page and fix bugs.
 * Improve Edit Script page.
