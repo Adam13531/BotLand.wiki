@@ -166,6 +166,8 @@ I live in the Greater Seattle Area.
 ## Would you have been more productive overall if you hadn't streamed the development of the game?
 On a day-to-day basis, I would probably be more productive if I weren't responding to chat. However, overall, I've benefited so much from having suggestions, bug-fixes, etc. from chat that I would probably have taken at least another year on this project. For example, sometimes I set out to do something in a sub-optimal way, but before I can really get started, someone in chat suggests a better way.
 
+Also, another big reason why I'm streaming is for marketing; there are now many more people than there would have been who've heard of Bot Land.
+
 ## Will there eventually be a mobile app / phone version of the game?
 (keywords: phone, tablet, mobile, app)
 
