@@ -26,6 +26,7 @@
  - [Why do you use Windows?](#why-do-you-use-windows)
  - [I hacked your lights to give me more time! Do you know about this?](#i-hacked-your-lights-to-give-me-more-time-do-you-know-about-this)
  - [Where do you live?](#where-do-you-live)
+ - [Would you have been more productive overall if you hadn't streamed the development of the game?](#would-you-have-been-more-productive-overall-if-you-hadnt-streamed-the-development-of-the-game)
  - [Will there eventually be a mobile app / phone version of the game?](#will-there-eventually-be-a-mobile-app--phone-version-of-the-game)
 
 ## What are you doing on-stream?
@@ -161,6 +162,9 @@ Also, the lights stay however you left them even after your time is up. If no on
 
 ## Where do you live?
 I live in the Greater Seattle Area.
+
+## Would you have been more productive overall if you hadn't streamed the development of the game?
+On a day-to-day basis, I would probably be more productive if I weren't responding to chat. However, overall, I've benefited so much from having suggestions, bug-fixes, etc. from chat that I would probably have taken at least another year on this project. For example, sometimes I set out to do something in a sub-optimal way, but before I can really get started, someone in chat suggests a better way.
 
 ## Will there eventually be a mobile app / phone version of the game?
 (keywords: phone, tablet, mobile, app)
