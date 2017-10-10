@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# Matchmaker version 1.0.28 (October 10th, 2017)
+In general: fix critical bugs.
+* Fixed an issue where you would be removed from the Matchmaker every time you tried finding a match. I never uploaded version 1.0.26 or 1.0.27 which would have made this a HUGE issue, so this was just a *big* issue.
+* Fixed a problem where players who had many large scripts in their defenses could not be attacked due to a JSON-parsing issue. I think only one player had such a defense, so anyone who tried attacking that person would infinitely see HTTP 500 errors.
+
 # Matchmaker version 1.0.25 (October 6th, 2017)
 In general: [huge Matchmaker improvements](https://goo.gl/yCKKv8).
 * Matchmaker matches are now much closer in rating than they used to be, meaning matches are higher quality.
