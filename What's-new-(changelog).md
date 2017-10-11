@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# Matchmaker version 1.0.30 (October 11th, 2017)
+In general: fix bug.
+* Fixed an issue where a player's expiration time in the Matchmaker was based on when they were added to the Matchmaker, not when they last logged in. This meant that you would be considered a valid defender for longer than you should have been, which meant active players would be attacked less since there would be a larger pool of defenders.
+
 # Matchmaker version 1.0.28 (October 10th, 2017)
 In general: fix critical bugs.
 * Fixed an issue where you would be removed from the Matchmaker every time you tried finding a match. I never uploaded version 1.0.26 or 1.0.27 which would have made this a HUGE issue, so this was just a *big* issue.
