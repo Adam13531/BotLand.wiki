@@ -1,5 +1,18 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.1.70 (October 16th, 2017)
+* In general: Beta prep (UI/balance changes).
+* Style pre-attack screen. This isn't totally done, but it probably won't be changed for Beta. Eventually, your missions should show here.
+* Enable sounds and music by default. Lowered default levels of Master and Game volume sliders so that it hopefully isn't too overpowering.
+* Update descriptions for hardware so that you shouldn't see "TODO: add description" any longer.
+* Gave all cosmetics families flavor text.
+* Nerfed shields.
+    * All levels' cooldowns up from 6 to 8, meaning it can't be used as
+      frequently.
+    * Level 1 absorption down from 300 to 150
+    * Level 2 absorption down from 400 to 300
+    * Level 3 absorption down from 500 to 400
+
 # Matchmaker version 1.0.30 (October 11th, 2017)
 In general: fix bug.
 * Fixed an issue where a player's expiration time in the Matchmaker was based on when they were added to the Matchmaker, not when they last logged in. This meant that you would be considered a valid defender for longer than you should have been, which meant active players would be attacked less since there would be a larger pool of defenders.
