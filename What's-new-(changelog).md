@@ -1,7 +1,17 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.1.71 (October 18th, 2017)
+In general: change itemization and allow selling items.
+* Changed cosmetic-item requirements (read more at proposal 2 [here](https://docs.google.com/document/d/12uACKPq0ToZF3Vru1JXMDXcK_KcOowP6Prj3D9J1wVI/edit?usp=sharing)). Summary: you used to need one cosmetic item per blueprint. Now you just need one cosmetic item total for any number of blueprints/bots.
+* Selling items has been re-enabled.
+  * You are warned before selling an item that's in use by either your avatar or any blueprints that you have. Selling the item anyway will remove that item from anywhere it's in use.
+* Style MatchResults page.
+* Modal dialogs are now queued rather than rejected, meaning if two errors occur in a row, you'll see them both.
+* Fix bug around Blockly variable-name collisions. There was a problem with Bot-Land-specific APIs where using a reserved word as a parameter would not be changed so that there was no collision. For example, "pursue(CPU)" should have been changed to "pursue(CPU2)".
+* Update Zapper description. It used to say "enemies at close range", now it says "adjacent enemies".
+
 # Client version 0.1.70 (October 16th, 2017)
-* In general: Beta prep (UI/balance changes).
+In general: Beta prep (UI/balance changes).
 * Style pre-attack screen. This isn't totally done, but it probably won't be changed for Beta. Eventually, your missions should show here.
 * Enable sounds and music by default. Lowered default levels of Master and Game volume sliders so that it hopefully isn't too overpowering.
 * Update descriptions for hardware so that you shouldn't see "TODO: add description" any longer.
