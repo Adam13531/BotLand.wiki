@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.1.72 (October 20th, 2017)
+In general: UI styling.
+* Style Settings page (huge overhaul)
+* Style modal dialogs
+
 # Client version 0.1.71 (October 18th, 2017)
 In general: change itemization and allow selling items.
 * Changed cosmetic-item requirements (read more at proposal 2 [here](https://docs.google.com/document/d/12uACKPq0ToZF3Vru1JXMDXcK_KcOowP6Prj3D9J1wVI/edit?usp=sharing)). Summary: you used to need one cosmetic item per blueprint. Now you just need one cosmetic item total for any number of blueprints/bots.
