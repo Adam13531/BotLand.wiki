@@ -1,6 +1,6 @@
 This page details what's new in each version of Bot Land.
 
-# Client version 0.1.73 (October 23rd, 
+# Client version 0.1.73 (October 23rd, 2017)
 In general: UI styling.
 * Improve Arena styling. Improved the styling of lifebars and text components. Text components now only show up if you either have that entity selected or if you have the blueprint of a bot selected. Also, it always shows for chips so that you can differentiate them.
 * Style tutorial dialogs. I also fixed how the arrow points to the wrong part of buttons.
