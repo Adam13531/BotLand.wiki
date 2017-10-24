@@ -1,5 +1,17 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.1.74 (October 24th, 2017)
+In general: fixed bugs.
+
+* [Fix issue around Blockly scripts not having the right code](/Adam13531/BotLand/issues/103)
+* Fix perf bug around testing defense. Every time you would test your defense, another requestAnimationFrame call would get kicked off, and eventually performance would just become terrible.
+* [Fixed how volume sliders can be grayed out despite being enabled](/Adam13531/BotLand/issues/107)
+* Show proper errors in certain cases where the messaging was either missing or lacking:
+  * When the Matchmaker is offline
+  * When there are no other valid defenders in Bot Land
+* Fix client-side bug around bot names. You used to be able to name a bot " " on the client, but the server never allowed that, so the server would generate a random name for you without telling you, so the client would have the wrong name set. This wasn't a major issue, but it wasn't that hard to fix. Note that there's still a display issue around this in HTML; multiple consecutive spaces will show as just one space.
+* Fix bug around math_change Blockly block; it used to be unusable due to the code it would produce.
+
 # Client version 0.1.73 (October 23rd, 2017)
 In general: UI styling.
 * Improve Arena styling. Improved the styling of lifebars and text components. Text components now only show up if you either have that entity selected or if you have the blueprint of a bot selected. Also, it always shows for chips so that you can differentiate them.
