@@ -10,7 +10,7 @@ In general: fixed bugs.
   * When the Matchmaker is offline
   * When there are no other valid defenders in Bot Land
 * Fix client-side bug around bot names. You used to be able to name a bot " " on the client, but the server never allowed that, so the server would generate a random name for you without telling you, so the client would have the wrong name set. This wasn't a major issue, but it wasn't that hard to fix. Note that there's still a display issue around this in HTML; multiple consecutive spaces will show as just one space.
-* Fix bug around math_change Blockly block; it used to be unusable due to the code it would produce.
+* Fix bug around math_change Blockly block; it used to be unusable due to the code it would produce. I'm referring to this block: ![Math-change block](https://i.imgur.com/GT4YDPr.png)
 
 # Client version 0.1.73 (October 23rd, 2017)
 In general: UI styling.
