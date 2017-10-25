@@ -52,7 +52,7 @@ You may optionally define a top-level `init` function which will only be called 
 
 ### Directions
 
-When the API requires a `direction`, the possible directions are : `up`, `right`, `down` and `left`.
+When the API requires a `direction`, the possible directions are : `up`, `right`, `down`, `left`, `forward`, and `backward`. `forward` and `backward` are different based on whether you're an attacker or a defender. At the time of writing this, `forward` is the same as `right` for an attacker and `left` for a defender.
 
 ### Hardware categories
 
@@ -135,7 +135,7 @@ If an entity is specified, this will attempt to fire the laser at that entity.
 
 ---
 
-##### `fireMissiles(direction | entity | undefined)`
+##### `fireMissiles(entity | undefined)`
 
 If an entity is specified, this will try to fire a missile at that entity. Otherwise, it finds the closest enemy bot and shoots at them.
 
