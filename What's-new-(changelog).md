@@ -1,5 +1,16 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.1.75 (October 25th, 2017)
+In general: fixed bugs.
+* [Remove unnecessary table from cosmetics/chips in the store](/Adam13531/BotLand/issues/98)
+* Fix small bug on email address input. It was disabled instead of being marked as readonly, so the text color was different on Safari.
+* Change mission log abandon button from a "refresh" symbol to an "X".
+* [Fix the settings dialog's volume sliders in Firefox](/Adam13531/BotLand/issues/102)
+* Allow for emojis in blueprint/script names. This change won't actually take effect until I wipe out the database, and once it DOES take effect, you'll only see it for your own bots/scripts, not others'.
+* Fix bug around getEntityAt. If you specified coordinates that were out-of-bounds, it would throw an error as opposed to just returning null, so the rest of your code wouldn't work.
+* Adjust lifebar styling: improved contrast and lowered lifebars so that they look a little less like platforms.
+* Use two columns of blueprints for attackers instead of one.
+
 # Client version 0.1.74 (October 24th, 2017)
 In general: fixed bugs.
 
