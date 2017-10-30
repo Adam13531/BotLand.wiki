@@ -35,9 +35,9 @@ I'm making Bot Land! Check out the answer to [this question](#what-is-bot-land-a
 More specifically, you can type the "!today" command to find out what I'm up to at the moment.
 
 ## What is Bot Land all about?
-[This video](https://www.youtube.com/watch?v=ZH2zoDOjIwE) (4m31s) sums up the overall gameplay of Bot Land. It's relatively dated now, but it should still give you a good idea about the game. If you'd rather read about it, then carry on:
+[This video](https://youtu.be/BLk683YK-tM) (2m50s) sums up the overall gameplay of Bot Land. If you'd rather read about it, then carry on:
 
-Bot Land is an online, multiplayer strategy game with automation at its core. First, you create bots with hardware like Missiles, Cloaking, Artillery, Shields, etc. After that, you write scripts for them, which is essentially AI. If you don't want to write scripts, that's fine too—there is a library of premade scripts, and the default AI for a bot is pretty well fleshed-out, so you never have to delve into code. This is _not_ a game just for programmers!
+Bot Land is an online, multiplayer strategy game with automation at its core. First, you create bots with hardware like Missiles, Cloaking, Shields, etc. After that, you write scripts for them, which is essentially AI. If you don't want to write scripts, that's fine too—there is a library of premade scripts, and the default AI for a bot is pretty well fleshed-out, so you never have to delve into code. This is _not_ a game just for programmers!
 
 ## Where do I play Bot Land?
 
