@@ -73,7 +73,7 @@ I started out as a hobbyist a long time ago. I don't share exactly when because 
 
 ## How can _I_ get started on programming?
 
-I wrote a bunch of notes and put them [here](http://bot.land/share_with_others/learncoding.pdf). There aren't many specifics in there, but I find that it's good information for any new programmer to read through.
+I wrote a bunch of notes and put them [here](https://share.bot.land/learncoding.pdf). There aren't many specifics in there, but I find that it's good information for any new programmer to read through.
 
 ## What is that keyboard? Why are you using it?
 I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/accessories/en-us/products/keyboards/natural-ergonomic-keyboard-4000/b2m-00012). It's curved like that so that your wrists are positioned more naturally which should cause less strain.
@@ -117,7 +117,7 @@ Either way, I'd _like_ to still stream, but I can't promise anything. If Bot Lan
 I had some savings from past professional jobs going into this, so that's paying for Bot Land. My wife has a paying job and that pays for our day-to-day expenses.
 
 ## Do you plan on making money with Bot Land? How?
-Yes. Bot Land will be a free-to-play (but not pay-to-win) game. You can find out more about this [here](http://bot.land/share_with_others/monetization.html).
+Yes. Bot Land will be a free-to-play (but not pay-to-win) game. You can find out more about this [here](https://share.bot.land/monetization.html).
 
 ## How did you get the idea for Bot Land?
 In 2010, I was playing Diablo II and I was blown away by how many bots there were on the ladder. Diablo II is not a game designed to be played by bots, so by having one, a player could gain an incredible advantage in experience points and wealth (and even sell items for real money!). Seeing how the game had changed from the Diablo II that I knew, I began to wonder, "what if there was a game where everyone was expected to bot?"
@@ -141,7 +141,7 @@ You can spend your points on "!lunchbrb" (25 pts - this puts your name into Adam
 You get points by sticking around in chat (1 point every 10 minutes).
 
 ## What's the TODO list plug-in for Sublime?
-The TODO list plug-in is called [PlainTasks](https://packagecontrol.io/packages/PlainTasks). The commenting plug-in is [DocBlockr](https://packagecontrol.io/packages/DocBlockr). I wrote a blog post on Sublime plug-ins [here](http://bot.land/blog/2015/10/my-sublime-environment/).
+The TODO list plug-in is called [PlainTasks](https://packagecontrol.io/packages/PlainTasks). The commenting plug-in is [DocBlockr](https://packagecontrol.io/packages/DocBlockr). I wrote a blog post on Sublime plug-ins [here](https://blog.bot.land/2015/10/my-sublime-environment/).
 
 ## How do your lights work?
 To find out how my lights work, [read this](http://pastebin.com/WAMfhk5r).
