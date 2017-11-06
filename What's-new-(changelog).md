@@ -1,5 +1,43 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.1.77 (November 6th, 2017)
+In general: Beta preparation.
+* Email addresses are now being used and proper links are sent as emails to those players.
+* Style BlueprintSelectorIcons. Most importantly, you can now quick-edit the script or blueprint without first having to select the blueprint icon since the buttons show on hover now.
+* Tutorial changes
+    * Hide back button in tutorial. It was a bit confusing to some people to have a button that they were SUPPOSED to click and also the back button present, so they would reflexively click the back button even though that's not what they wanted. I don't think the back button was providing much value anyway, so now it's gone.
+    * Minor styling changes.
+    * Show settings gear on the tutorial dialog so that players can lower the volume of sound/music without having to wait until they're in a particular part of the tutorial.
+* Allow pasting attack links in the settings dialog. Previously, the only way to attack another player was to have the link in the URL bar. While that still works, there's now a way to access it in-game as well.
+* Sound/music changes
+    * Add "dozed_slowed" music track that plays on the News page. "Dozing", which used to play there, now plays in the Arena and has been polished more.
+    * Non-battle music fades in over the course of 1 second rather than replaying it with no fade.
+    * Normalize music files so that they're roughly the same volumes.
+    * Adjust volume of sounds based on their rate. When sounds play back too quickly in a row (because the replay speed is high), it is seemingly louder than normal, so this attenuates the volume to make it less cacophonous.
+* Scripting
+    * Added "forward" and "backward" as directions. These affect move(), fireLasers(), melee(), and the corresponding conditionals (like "canMove", "canFireLasers") and are available in Blockly as well.
+    * Blockly-specific changes
+        * Added round, ceil, and floor blocks under "math"
+        * Added isAttacker built-in variable
+        * Removed UltraKiller and Artie Artillery premade scripts
+        * Added "figure it out" as a premade script.
+* You are no longer limited to how 25 Botcoin/day as an attacker. You're only limited by how many ranked matches you can play.
+* Move CPU to the right side of the Arena. I also moved the defender's BlueprintSelector to the right side.
+* Add Beta banner to News page and Login pages. Clicking it will bring you to a document describing expectations around the Beta.
+* Salvage UI changes
+    * Show proper player colors instead of always having purple.
+    * Show the composed bot on-screen rather than clipping it.
+* Replace Android icon with a bot icon in the defense UI.
+* Add Botcoin symbol instead of using a "$" everywhere.
+* Add video tutorial for script editor. This shows up when you enter the script UI for the first time (well, the conditions are more complex than that, but that's essentially when it shows).
+* Lower max username length from 25 to 15.
+* Center camera on CPU when editing defense.
+* Bug fixes
+    * [Fix bug around CodeMirror on Firefox](/Adam13531/BotLand/issues/18)
+    * Fix bug around CodeMirror not wrapping long lines.
+* Blacklist certain names like "Adam", "Adam13531", "admin", etc.
+* Disable certain keyboard shortcuts as a temporary measure to fix another bug. They were stomping on other, more important keyboard shortcuts. For example, if you tried copying a link using "ctrl+C" from the Settings dialog while you were in the Arena, the keyboard handler for the 'C'character would get hit and eject you from the Arena. I've disabled these for now since Beta is so close and I don't want to spend the time doing the "proper" fix.
+
 # Client version 0.1.75 (October 25th, 2017)
 In general: fixed bugs.
 * [Remove unnecessary table from cosmetics/chips in the store](/Adam13531/BotLand/issues/98)
