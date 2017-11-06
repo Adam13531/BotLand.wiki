@@ -1,5 +1,8 @@
 This page details what's new in each version of Bot Land.
 
+<details>
+  <summary>Show pre-Beta Changelog (LARGE) (this is from October 2016 to November 2017)</summary>
+
 # Client version 0.1.77 (November 6th, 2017)
 In general: Beta preparation.
 * Email addresses are now being used and proper links are sent as emails to those players.
@@ -955,3 +958,5 @@ In general: fixed a bunch of bugs.
 # 0.0.35 (first uploaded October 31st, 2016)
  - Defenders and attackers are now limited as to how many bots they can place.
  - Everyone starts with a computer level of 4. This means that defenders can have 10 bots and attackers can have 11 bots (in groups of up to 4 per phase).
+
+</details>
