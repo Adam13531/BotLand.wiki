@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.0 (November 7th, 2017)
+In general: LAUNCH BETA!
+* Improve look of tutorial settings button. I no longer "pin" it to the tutorial dialog, rather I elevate the existing settings gear on the page to show through the tutorial's overlay.
+* Fix crazy bug where replays would seemingly randomly get deleted.
+* Fix directions in figureItOut premade script. The defenders and attackers were trying to go to the wrong side of the Arena.
+* Fix broken EULA/TOS link. 
+* Fix bug around avatar "update" button. It used to be disabled if you didn't have at least 10 Botcoin regardless of whether you were actually changing your colors (which is the only thing that costs money on that page).
+
+# Pre-beta changes
 <details>
   <summary>Show pre-Beta Changelog (LARGE) (this is from October 2016 to November 2017)</summary>
 
