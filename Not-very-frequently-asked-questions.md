@@ -1,3 +1,8 @@
+# Will you ever add fog of war to Bot Land?
+The reason I don't want fog of war in Bot Land is because it hides information from attackers, meaning phase 1 of every game would end up being exactly the same for all players. I don't want to cut through the strategy of having to inspect enemy bots first.
+
+The one thing I would consider as a sort of compromise is a chip that may do something similar to fog of war, that way the defender has to use one of their limited chip slots for that specific advantage.
+
 # Will there be mods for Bot Land?
 First of all, there are a few different kinds of mods for games: gameplay mods, graphical mods (e.g. skinning the game), and UI mods. UI mods will probably eventually be possible in Bot Land, although they're not currently planned. Graphical mods and gameplay mods will not be in Bot Land.
 
