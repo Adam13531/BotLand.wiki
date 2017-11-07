@@ -41,11 +41,7 @@ Bot Land is an online, multiplayer strategy game with automation at its core. Fi
 
 ## Where do I play Bot Land?
 
-Check out the ["How to play Bot Land" guide here](https://github.com/Adam13531/BotLand/wiki/How-to-play-Bot-Land).
-
-For now, the game is only online while I'm streaming. This is the case because:
- - First impressions are everything. When people find the game through the stream, they can talk to me directly. When they find the game through a site like reddit, they could think that it's a complete game that's just in bad shape.
- - It costs money for every hour that I keep the infrastructure online.
+https://play.bot.land/
 
 ## Are there any rules that I have to follow in chat?
 
@@ -90,7 +86,7 @@ The lock icon that you see in the taskbar is KeePass ([main page](http://keepass
 
 The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.org/)). I use this to run a Linux machine almost solely for the purpose of provisioning AWS VMs via Ansible (which only runs on Linux).
 
-For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise.
+For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise. Note (11/6/17): I have to use [WinMerge](http://winmerge.org/) for diffs thanks to a Windows update slowing down TortoiseGitMerge. ☹️
 
 The black circle is for [OBS](https://obsproject.com/). I use this for streaming.
 
@@ -128,7 +124,7 @@ From there, I went on to try to make several iterations of Bot Land (an RPG, ano
 I founded Xtonomous LLC with Ian, who was originally working as a game designer for Bot Land. He's since left the company due to time constraints. I've hired several contractors to work on art, UI, and sound design. I am the only developer.
 
 ## When will the game be out?
-Alpha was launched on January 30th, 2017. Beta should be released in September 2017. Read more in [the Schedule section in the Beta document here](https://docs.google.com/document/d/1LeDtG1UpGdEbTErtJu4uPzXNB9thLMxUkA1GldCghog/edit?usp=sharing).
+Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in late 2018.
 
 ## How is Bot Land different from other automation games like Screeps?
 I've always tried to make Bot Land as accessible as possible, meaning the game focuses on automation but isn't necessarily targeted at coders. The game has a relatively simple API and uses Blockly to make visual coding possible. Finally, there's no need to even write scripts at first, so new players should be able to dive in quickly and focus on learning the rest of the game and having fun!
@@ -171,4 +167,4 @@ Also, another big reason why I'm streaming is for marketing; there are now many 
 ## Will there eventually be a mobile app / phone version of the game?
 (keywords: phone, tablet, mobile, app)
 
-Yes, the plan is to eventually have apps that are likely just webview wrappers around play.bot.land. Beta will only launch with the web version available though (which _could_ work on mobile but won't be guaranteed).
+Yes, the plan is to eventually have apps that are likely just webview wrappers around play.bot.land.
