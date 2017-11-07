@@ -14,8 +14,6 @@
 
 **[Bugs](/Adam13531/BotLand/wiki/Bugs)**
 
-**[How to play Bot Land](/Adam13531/BotLand/wiki/How-to-play-Bot-Land)**
-
 **[Not very frequently asked questions](/Adam13531/BotLand/wiki/Not-very-frequently-asked-questions)**
 
 ---
