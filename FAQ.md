@@ -28,6 +28,7 @@
  - [Where do you live?](#where-do-you-live)
  - [Would you have been more productive overall if you hadn't streamed the development of the game?](#would-you-have-been-more-productive-overall-if-you-hadnt-streamed-the-development-of-the-game)
  - [Will there eventually be a mobile app / phone version of the game?](#will-there-eventually-be-a-mobile-app--phone-version-of-the-game)
+ - [How is it fair that defenders have so many more bots than attackers?](#how-is-it-fair-that-defenders-have-so-many-more-bots-than-attackers)
 
 ## What are you doing on-stream?
 I'm making Bot Land! Check out the answer to [this question](#what-is-bot-land-all-about) to find out more.
@@ -168,3 +169,8 @@ Also, another big reason why I'm streaming is for marketing; there are now many 
 (keywords: phone, tablet, mobile, app)
 
 Yes, the plan is to eventually have apps that are likely just webview wrappers around play.bot.land.
+
+## How is it fair that defenders have so many more bots than attackers?
+There are a few things to consider here:
+ * Defenders generally have an advantage in numbers, but attackers have the advantage of *knowledge* since they can inspect enemy bots by clicking them. By doing that, they can react to what a defender has done since the attacker is the only active player in the game. This means that it's much easier to exploit defense AI than it is to exploit attack AI.
+ * Attackers get a total of three phases to try to win, and damage persists between phases, so the *total* number of bots that an attacker gets isn't usually *too far* away from the number that defenders get.
