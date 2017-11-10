@@ -8,7 +8,7 @@ Anything you don't see in this list (e.g. music, programming, current game desig
 Ian Smith
 
 ### User experience designer and art director
-[Jason Robinson](https://Beautymark.DesignStud.io)
+[Jason Robinson](https://Beautymark.DesignStud.io) - by day, Jason works as Sr. Product and UX Designer at Northern Arizona University. By night, he does design and consulting work as [Beautymark.DesignStud.io](https://Beautymark.DesignStud.io).
 
 ### Principal artists
  * [Kendra Hinojosa](http://KendraHinojosa.com)
