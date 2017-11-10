@@ -1,0 +1,24 @@
+[Adam](twitch.tv/Adam13531) founded Xtonomous LLC with Ian Smith, who was originally working as a game designer for Bot Land until August 2016. He left the company due to time constraints.
+
+Listed below are the contractors to work on Bot Land over the years. Please reach out to them if you're in need of their services!
+
+Anything you don't see in this list (e.g. music, programming, current game design) was done by Adam.
+
+### Original game design
+Ian Smith
+
+### User experience designer and art director
+[Jason Robinson](https://Beautymark.DesignStud.io)
+
+### Principal artists
+ * [Kendra Hinojosa](www.KendraHinojosa.com)
+ * [Alec Kozak](https://kozmanaut.deviantart.com)
+ * [Ryanne Levin](www.RyanneLevin.com)
+
+### Additional artists
+ * Brooklyn Holland
+ * [Mike Malbrough](https://MikeMalbrough.com)
+ * [Alex Pelayre](www.AlexPelayre.com)
+
+### Sound design and sound effects
+Logan Hayes, of [Dynamix Audio](https://www.dnmxaudio.com/) (and here's his [SoundCloud](https://soundcloud.com/logan-hayes-1))
