@@ -11,14 +11,14 @@ Ian Smith
 [Jason Robinson](https://Beautymark.DesignStud.io)
 
 ### Principal artists
- * [Kendra Hinojosa](www.KendraHinojosa.com)
+ * [Kendra Hinojosa](http://KendraHinojosa.com)
  * [Alec Kozak](https://kozmanaut.deviantart.com)
- * [Ryanne Levin](www.RyanneLevin.com)
+ * [Ryanne Levin](http://RyanneLevin.com)
 
 ### Additional artists
  * Brooklyn Holland
  * [Mike Malbrough](https://MikeMalbrough.com)
- * [Alex Pelayre](www.AlexPelayre.com)
+ * [Alex Pelayre](http://AlexPelayre.com)
 
 ### Sound design and sound effects
 Logan Hayes, of [Dynamix Audio](https://www.dnmxaudio.com/) (and here's his [SoundCloud](https://soundcloud.com/logan-hayes-1))
