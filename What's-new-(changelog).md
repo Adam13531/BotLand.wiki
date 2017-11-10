@@ -1,5 +1,24 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.1 (November 10th, 2017)
+In general: improvements for newcomers to the game.
+* Add one more attacker bot when the defender is level 1 (which is the level you will be at right after the tutorial). This should improve new attackers' win ratios and incentivize upgrading your defense beyond level 1.
+* Add rankings page to news log. This is still just a stopgap for when they show in a much cleaner way in the UI. Also, increased number of returned rankings from 100 to 500.
+* Improve Blockly for beginners
+    * There is now an "Advanced" category with everything other than
+      snippets and premade scripts. This is so that beginners don't try to
+      manually piece together difficult Blockly scripts.
+    * Added four premade scripts:
+      * "Teleport and Melee"
+      * "Move to other side of Arena"
+      * "Reflect first, then figure it out"
+      * "Basically Artillery script (no movement)"
+    * Added a section for snippets called "Logic" that focuses on 'if'
+      statements.
+    * Added a snippet for "compareNumbers" under the new "Logic" category.
+    * Added a comment for the activateSensors snippet.
+* [Fix script-deletion issue](/Adam13531/BotLand/issues/129)
+
 # Client version 0.2.0 (November 7th, 2017)
 In general: LAUNCH BETA!
 * Improve look of tutorial settings button. I no longer "pin" it to the tutorial dialog, rather I elevate the existing settings gear on the page to show through the tutorial's overlay.
