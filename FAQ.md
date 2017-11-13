@@ -50,6 +50,8 @@ There are two rules for chat:
 1. Don't be a jerk
 2. Don't post personal information of anybody (including me)
 
+Also, to cut down on the amount of repetition, please take a look at [this blog post](https://blog.bot.land/2017/11/growing-pains/), even if you're just going to read the summary at the top.
+
 ## What language are you coding in?
 
 I'm coding all of Bot Land in JavaScript. This includes the clients, the servers, and the automated tests.
