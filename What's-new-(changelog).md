@@ -1,5 +1,21 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.2 (November 13th, 2017)
+In general: handle general Beta feedback.
+* Change figureItOut scripts.
+    * Removed "figure it out (defense version)" from Blockly. If you already had this in your Blockly script, then it's still fine, but it doesn't do anything different from the regular "figureItOut".
+    * Changed figureItOut for defenders so that it moves randomly if it can't do anything else rather than moving left across the Arena.
+    * Changed the premade script "figure it out (expanded)" to reflect the change to figureItOut's movement.
+    * Note that this only affects players who either had no script or explicitly put the *helper function* "figureItOut" (as opposed to the premade script).
+* Zoom "at the mouse" rather than stupidly. I think I was trying to approximate some kind of zooming behavior before, but it definitely didn't feel natural. This is the right math for zooming, but it's still not as convincing as it could be if your browser is able to fit an entire dimension (width or height) of the Arena in the viewport. Once zoomed in such that neither dimension is fully visible though, the zooming feels natural.
+* Increase number of attack blueprints allowed. Increased the max from 10 to 14. The number of defense blueprints allowed is still 10.
+* Change <input> to type='email' for registration. I also styled it according to the built-in validation that the browser has, so when it's invalid, it'll show up red, but it won't actually stop you from registering.
+* Add comments to the premade/expanded Blockly figureItOut script.
+* Modify Blockly snippets
+    * Rename "Logic" snippets to "Advanced"
+    * Add snippet for an "init" function
+* Clarify in tutorial that you can click enemy bots since a bunch of people didn't know you could do this.
+
 # Client version 0.2.1 (November 10th, 2017)
 In general: improvements for newcomers to the game.
 * Add one more attacker bot when the defender is level 1 (which is the level you will be at right after the tutorial). This should improve new attackers' win ratios and incentivize upgrading your defense beyond level 1.
