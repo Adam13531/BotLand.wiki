@@ -1,5 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.3 (November 27th, 2017)
+In general: news items and back-end improvements.
+* Add capability for dynamic news items. Previously, I'd hard-coded these directly on the client, but now the client fetches these from the server every 45 seconds.
+* Added the capability for urgent news items. These pop up a dialog on the client as soon as they're fetched. I only plan on using these for planned server outages for now (e.g. "The servers are going to shut down in 5 minutes for an upgrade!").
+* A check is now performed to make sure the client is on the right version. Previously, some players were getting a cached version of the game, so they wouldn't be able to play, but they wouldn't know that they couldn't play until it was "too late" (e.g. they'd made changes to save). Also, I hopefully addressed what was causing this version mismatch, so this message hopfully won't show up at all.
+* Addressed some long-standing stabilization features that mostly affect the back-end but that should make it easier for me to deploy changes in the future. For example, one of these changes is that I now have the ability to stop traffic to the servers while I'm upgrading them, that way you don't end up with random errors about certain servers being down.
+
 # Client version 0.2.2 (November 13th, 2017)
 In general: handle general Beta feedback.
 * Change figureItOut scripts.
