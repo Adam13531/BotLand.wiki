@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.7 (December 4th, 2017)
+In general: asset loading and back-end improvements.
+* Greatly improved how assets get cached. Previously, every time I published a new version of Bot Land, you would have to download every single asset as though it were new. Starting with this version, any assets that are unchanged should get cached by your browser, meaning load times for new versions should be much better. For a frame of reference, about 5 MB get downloaded while you're on the login page and another ~2 MB after logging in. I estimate that this should be down to about 1 MB while on the login page in most cases.
+* [This isn't a client change] Allow game servers to scale properly. Previously, there could only be one game server in the back-end given how I was setting up DNS internally. Now, I can scale as needed. Note that there hasn't been a need during  Beta so far.
+
 # Client version 0.2.3 (November 27th, 2017)
 In general: news items and back-end improvements.
 * Add capability for dynamic news items. Previously, I'd hard-coded these directly on the client, but now the client fetches these from the server every 45 seconds.
