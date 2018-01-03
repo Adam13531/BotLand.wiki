@@ -1,6 +1,6 @@
 This page details what's new in each version of Bot Land.
 
-# Client version 0.2.8 (January 3rd, 2018)
+# Client version 0.2.9 (January 3rd, 2018)
 In general: bug fix.
 * Fixed a bug where you couldn't resume a match in which you'd already played out phase 1.
 
