@@ -26,6 +26,7 @@
  - [Why do you use Windows?](#why-do-you-use-windows)
  - [I hacked your lights to give me more time! Do you know about this?](#i-hacked-your-lights-to-give-me-more-time-do-you-know-about-this)
  - [Where do you live?](#where-do-you-live)
+ - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
  - [Would you have been more productive overall if you hadn't streamed the development of the game?](#would-you-have-been-more-productive-overall-if-you-hadnt-streamed-the-development-of-the-game)
  - [Will there eventually be a mobile app / phone version of the game?](#will-there-eventually-be-a-mobile-app--phone-version-of-the-game)
  - [How is it fair that defenders have so many more bots than attackers?](#how-is-it-fair-that-defenders-have-so-many-more-bots-than-attackers)
@@ -161,6 +162,11 @@ Also, the lights stay however you left them even after your time is up. If no on
 
 ## Where do you live?
 I live in the Greater Seattle Area.
+
+## Why don't you use TypeScript or Docker?
+For TypeScript, it's mostly just that I've never used it before and didn't want to add to my build process. I recognize the benefits that I would get from it if I were to start. I also know that I can do things incrementally and add types just where I feel like it.
+
+For Docker, I think the original reason was probably not great (something about saving money or needing the images to always be available (this was before AWS had ECS)). Now, the reason I'm not using it is that I don't want to put in the time just yet. Perhaps some day, if Bot Land is successful, it will be powered by Docker, but until then I'm going to stick with Ansible for provisioning.
 
 ## Would you have been more productive overall if you hadn't streamed the development of the game?
 On a day-to-day basis, I would probably be more productive if I weren't responding to chat. However, overall, I've benefited so much from having suggestions, bug-fixes, etc. from chat that I would probably have taken at least another year on this project. For example, sometimes I set out to do something in a sub-optimal way, but before I can really get started, someone in chat suggests a better way.
