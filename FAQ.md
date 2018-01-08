@@ -98,6 +98,8 @@ The rainbow-y circle that you may see some of the time is [ShareX](https://getsh
 
 The keyboard shortcuts that show up on the bottom of the stream are from [Carnac](http://carnackeys.com/). I tried to make these as subtle as possible, so I had to build my own custom version of it.
 
+The purple "N" icon that you see belongs to [OneNote](https://www.onenote.com/). It's what I use for taking formatted notes so that they synchronize between all of my devices.
+
 ## Are you standing? Why? What desk do you have?
 I *may* be standing! I try to stand for a few hours every day if I can. I find that I move more when I'm standing, so I thinks it's better for my posture. The desk that I have is from Costco, and the approximate link is [here](http://web.archive.org/web/20160222192938/http://www.costco.com/Uptown-30%22-x-60%22-Height-Adjustable-Table.product.100215828.html), (the link kept changing, so I'm now linking to the Wayback Machine).
 
