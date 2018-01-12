@@ -1,5 +1,13 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.10 (January 12th, 2018)
+In general: improve performance.
+
+* Greatly improve performance. This is most noticeable on phones/tablets even though the UI still doesn't make the game totally playable there. On my iPad Air, the FPS went from ~15 to about ~50 even with a lot of bots on-screen.
+* Enable shaders based on your device type. If you're on a phone or tablet, shaders will be off with no way to turn
+them on. If you're not on such a device, shaders will be on with a debug option to disable them if performance is bad.
+* Only render lifebars when you've taken damage. This makes the Arena less busy, especially outside of battles.
+
 # Client version 0.2.9 (January 3rd, 2018)
 In general: bug fix.
 * Fixed a bug where you couldn't resume a match in which you'd already played out phase 1.
