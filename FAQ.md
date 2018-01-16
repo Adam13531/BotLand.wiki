@@ -12,6 +12,7 @@
  - [What program are you using for ____? (i.e. "what's that in the taskbar?")](#what-program-are-you-using-for-____-ie-whats-that-in-the-taskbar)
  - [Are you standing? Why? What desk do you have?](#are-you-standing-why-what-desk-do-you-have)
  - [Is Bot Land your full-time job?](#is-bot-land-your-full-time-job)
+ - [How long have you been working on Bot Land?](#how-long-have-you-been-working-on-bot-land)
  - [When Bot Land is done, what will you do?](#when-bot-land-is-done-what-will-you-do)
  - [How are you affording to work on Bot Land?](#how-are-you-affording-to-work-on-bot-land)
  - [Do you plan on making money with Bot Land? How?](#do-you-plan-on-making-money-with-bot-land-how)
@@ -104,7 +105,10 @@ The purple "N" icon that you see belongs to [OneNote](https://www.onenote.com/).
 I *may* be standing! I try to stand for a few hours every day if I can. I find that I move more when I'm standing, so I thinks it's better for my posture. The desk that I have is from Costco, and the approximate link is [here](http://web.archive.org/web/20160222192938/http://www.costco.com/Uptown-30%22-x-60%22-Height-Adjustable-Table.product.100215828.html), (the link kept changing, so I'm now linking to the Wayback Machine).
 
 ## Is Bot Land your full-time job?
-Yes, it is. I stream for about 32 hours a week. I started on September 8th, 2015. The first stream I conducted as a Twitch partner was on September 28th, 2016.
+Yes, it is. I stream for about 32 hours a week.
+
+## How long have you been working on Bot Land?
+I started on September 8th, 2015. The first stream I conducted as a Twitch partner was on September 28th, 2016.
 
 ## When Bot Land is done, what will you do?
 First of all, Bot Land is probably going to take well into 2018 before it could even be considered "done"; after I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
