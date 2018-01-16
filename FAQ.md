@@ -178,7 +178,7 @@ Also, another big reason why I'm streaming is for marketing; there are now many 
 ## Will there eventually be a mobile app / phone version of the game?
 (keywords: phone, tablet, mobile, app)
 
-Yes, the plan is to eventually have apps that are likely just webview wrappers around play.bot.land.
+Yes, the plan is to have these ready by the end of 2018. More details about this plan (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104).
 
 ## How is it fair that defenders have so many more bots than attackers?
 There are a few things to consider here:
