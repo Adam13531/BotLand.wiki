@@ -1,5 +1,19 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.13 (January 19th, 2018)
+In general: X-ray Mode and keyboard shortcuts.
+* Implement X-ray Mode. This shows up as an "I" in a circle over the Arena:
+
+![X-Ray Mode icon](https://imgur.com/y9m8ohA.png)
+
+When enabled, it will show you the hardware that bots are using without having to click them. X-rays are hidden while in a battle. The UI is not completely finished for this yet, so ignore the colors and border radius. :)
+* [Fix issue where keyboard shortcuts went to the wrong dialog](/Adam13531/BotLand/issues/127)
+* Allow for WASD again for camera movement
+* Allow for pressing 'H' to toggle X-ray Mode
+* Allow for pressing 'T' to show tile grid again
+* Allow for pressing 'X' to save your defense again
+* Allow for pressing 'C' to cancel out of whichever Arena screen you're on
+
 # Client version 0.2.10 (January 12th, 2018)
 In general: improve performance.
 
