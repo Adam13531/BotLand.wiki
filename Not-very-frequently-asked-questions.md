@@ -116,3 +116,15 @@ adam.sayName(); // My name is Adam
 ```
 
 In the above code, we only see `this` on two lines: setting the name of a particular person and saying that person's name. It doesn't refer to _every_ Person object, it just refers to the instance that we called `sayName` on. In JavaScript, `this` can be changed using "advanced" ways of invoking a method like `call` or `bind`.
+
+# Why do you use trailing commas?
+First, an example of what I mean by trailing commas:
+```js
+const colors = [
+    red,
+    blue,
+    green, // this is a trailing comma since there is not an item that follows that would necessitate having this comma
+];
+```
+
+My reasons for using them are covered by [this blog post](https://medium.com/@nikgraf/why-you-should-enforce-dangling-commas-for-multiline-statements-d034c98e36f8) (not mine).
