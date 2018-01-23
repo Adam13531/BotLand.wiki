@@ -128,3 +128,10 @@ const colors = [
 ```
 
 My reasons for using them are covered by [this blog post](https://medium.com/@nikgraf/why-you-should-enforce-dangling-commas-for-multiline-statements-d034c98e36f8) (not mine).
+
+# Have you ever considered doing more tutorial/educational content?
+I end up answering a bunch of questions on-stream and people ask for more formal content, e.g. YouTube videos talking about JavaScript or certain coding/design/organizational techniques. I'm generally opposed to doing this for several reasons:
+1. I would want to bring something to the table that hasn't already been done. For example, there are probably tons of React tutorials out there, so I would need to make sure my tutorials would be different. This involves a lot of legwork on my part to do "market research".
+2. It takes time. Most video content that I do has a ratio of something like 1 hour of input for 1 minute of output. It also takes time to maintain and update the tutorials, e.g. if React produces a new version that invalidates something that I'd said.
+3. I don't really do anything for money right now, but I don't feel like I'd be getting enough "bang for my buck" here. I don't plan on marketing any videos like this, so I may get 100-500 views at best. That may only include a handful of people who are actually helped by what I had to offer, and going back to point #1, who's to say that they couldn't have just found an existing tutorial?
+4. I don't naturally have an interest to do this myself. Every once in a while, I'll do something that's more "educational" than my normal content, e.g. [this blog post](https://blog.bot.land/2017/12/organizing-your-notes-with-onenote/), but that's because I *wanted* to do it.
