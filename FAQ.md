@@ -66,11 +66,11 @@ I do think that developing the client in a game engine would have made a lot of 
 
 ## How old are you?
 
-Sorry, this is one of those questions that I don't share the answer to. This started as an experiment at one of my last jobs, and now I'm doing it because I don't place a lot of importance on my age (but apparently enough importance not to tell you what it is!). :P
+You're not going to like [this answer](http://share.bot.land/age/)!
 
 ## How long have you been coding for? How did you get started with programming?
 
-I started out as a hobbyist a long time ago. I don't share exactly when because I also don't share my age (sorry, I just consider it to be too personal). After coding as a hobby for a while, I started taking classes, went to college, got some professional jobs, then quit to work full-time on Bot Land.
+I started out as a hobbyist probably around the age of 13. After coding as a hobby for a while, I started taking classes, went to college, got some professional jobs, then quit to work full-time on Bot Land.
 
 ## How can _I_ get started on programming?
 
