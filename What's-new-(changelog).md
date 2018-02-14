@@ -1,5 +1,11 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.14 (February 13th, 2018)
+In general: minor improvements.
+* Lower most default volume levels (a few people had complained about the initial volumes being too high).
+* Fixed various error-related scenarios, e.g. around password length or when multiple dialogs would show up for the same error.
+* Stop showing FPS by default.
+
 # Client version 0.2.13 (January 19th, 2018)
 In general: X-ray Mode and keyboard shortcuts.
 * Implement X-ray Mode. This shows up as an "I" in a circle over the Arena:
