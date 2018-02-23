@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.16 (February 23rd, 2018)
+In general: made the login and news pages responsive (meaning they will work on mobile devices).
+* Styled the login and news pages for mobile devices.
+* Show an error message when you type the wrong credentials at login.
+
 # Client version 0.2.14 (February 13th, 2018)
 In general: minor improvements.
 * Lower most default volume levels (a few people had complained about the initial volumes being too high).
