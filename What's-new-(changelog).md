@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.17 (February 27th, 2018)
+In general: categorize scripts as either attack or defense.
+* Previously, scripts could be shared between attack and defense blueprints. Now, they're categorized as one or the other, meaning they can no longer be shared. I ran an automated process to categorize all existing scripts based on where they were being used. 26 of the 710 scripts in Bot Land were shared between attack/defense blueprints. In those cases, I categorized the script as an attack script and unassigned the script from any defense blueprints using it.
+
 # Client version 0.2.16 (February 23rd, 2018)
 In general: made the login and news pages responsive (meaning they will work on mobile devices).
 * Styled the login and news pages for mobile devices.
