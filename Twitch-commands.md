@@ -58,6 +58,7 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 
 | Command | Description |
 | ------- | ----------- |
+| `!adamtime` | Gives the current local time where Adam lives |
 | `!languages` | Gives the programming languages that Adam knows how to code in. |
 | `!ansible` | Gives Adam's opinion on Ansible & links to a meme representing EJ's opinion. |
 | `!wpm` | Links to Adam's words-per-minute. |
