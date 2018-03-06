@@ -1,5 +1,11 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.18 (March 6th, 2018)
+In general: get rid of attack-choice screen.
+* Get rid of attack-choice screen ([full write-up here](https://docs.google.com/document/d/1-bm7P2BaMNG2X1bRhu2s4Xni0F68X7D80zWOvLKG_zc/edit?usp=sharing)). This was the screen that would show up after clicking "Attack" that would let you choose between attacking another player and attacking your own defense. Now, to attack another player, you simply press the same "Attack" button and don't need to make a choice. To attack your own defense, you can choose "Full Test Mode" by editing your defense, clicking "Test", and then choosing "Full". This change allows you to test your defense in a "real" match *before* you've saved it, as opposed to before where you had to save your defense (thus making it attackable by the outside world).
+* Get rid of the tutorial. Unfortunately, due to the above change, the tutorial would have had to go through a big revision in order to work, so I just got rid of it for now. I don't think it was the most effective in its old state and I'd been planning on updating it anyway, but that will happen after the UI has settled. The completion rate of the tutorial was about 48% anyway (which is very low).
+* Fix several bugs of varying degrees of severity.
+
 # Client version 0.2.17 (February 27th, 2018)
 In general: categorize scripts as either attack or defense.
 * Previously, scripts could be shared between attack and defense blueprints. Now, they're categorized as one or the other, meaning they can no longer be shared. I ran an automated process to categorize all existing scripts based on where they were being used. 26 of the 710 scripts in Bot Land were shared between attack/defense blueprints. In those cases, I categorized the script as an attack script and unassigned the script from any defense blueprints using it.
