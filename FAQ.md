@@ -80,6 +80,7 @@ I wrote a bunch of notes and put them [here](https://share.bot.land/learncoding.
 I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/accessories/en-us/products/keyboards/natural-ergonomic-keyboard-4000/b2m-00012). It's curved like that so that your wrists are positioned more naturally which should cause less strain.
 
 ## What program are you using for ____? (i.e. "what's that in the taskbar?")
+(keywords: IDE)
 
 The text editor that I use is Sublime Text 3 ([main page](http://www.sublimetext.com/)).
 
