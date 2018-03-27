@@ -29,7 +29,7 @@
  - [Where do you live?](#where-do-you-live)
  - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
  - [Would you have been more productive overall if you hadn't streamed the development of the game?](#would-you-have-been-more-productive-overall-if-you-hadnt-streamed-the-development-of-the-game)
- - [Will there eventually be a mobile app / phone version of the game?](#will-there-eventually-be-a-mobile-app--phone-version-of-the-game)
+ - [Does the game work on mobile/phone/tablet? Is there an app?](#does-the-game-work-on-mobilephonetablet-is-there-an-app)
  - [How is it fair that defenders have so many more bots than attackers?](#how-is-it-fair-that-defenders-have-so-many-more-bots-than-attackers)
 
 ## What are you doing on-stream?
@@ -183,10 +183,10 @@ On a day-to-day basis, I would probably be more productive if I weren't respondi
 
 Also, another big reason why I'm streaming is for marketing; there are now many more people than there would have been who've heard of Bot Land.
 
-## Will there eventually be a mobile app / phone version of the game?
-(keywords: phone, tablet, mobile, app)
+## Does the game work on mobile/phone/tablet? Is there an app?
+At the time of writing (3/27/18), [the game](https://play.bot.land/) will _load_ on mobile, but many things will be rendered in such a way that they're unusable. The biggest goal from now until about June is getting all of the different screens to work well on devices with small screen sizes.
 
-Yes, the plan is to have these ready by the end of 2018. More details about this plan (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104).
+More details about this plan (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104).
 
 ## How is it fair that defenders have so many more bots than attackers?
 There are a few things to consider here:
