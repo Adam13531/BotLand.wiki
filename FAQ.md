@@ -131,6 +131,7 @@ In 2010, I was playing Diablo II and I was blown away by how many bots there wer
 From there, I went on to try to make several iterations of Bot Land (an RPG, another RPG, an RTS) before Ian asked me one day the same sort of question: "what if we made a game about programming?" I'd been thinking about Bot Land for a while, and we eventually steered the new game toward what you see me developing today.
 
 ## How many people are working on Bot Land?
+(keywords: "who did the artwork/music/UX/UI?")
 Check out the [credits](/Adam13531/BotLand/wiki/Bot-Land-credits) page.
 
 ## When will the game be out?
