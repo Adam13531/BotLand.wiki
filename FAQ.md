@@ -132,6 +132,7 @@ From there, I went on to try to make several iterations of Bot Land (an RPG, ano
 
 ## How many people are working on Bot Land?
 (keywords: "who did the artwork/music/UX/UI?")
+
 Check out the [credits](/Adam13531/BotLand/wiki/Bot-Land-credits) page.
 
 ## When will the game be out?
