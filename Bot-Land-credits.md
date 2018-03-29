@@ -24,4 +24,4 @@ Ian Smith
 Logan Hayes, of [Dynamix Audio](https://www.dnmxaudio.com/) (and here's his [SoundCloud](https://soundcloud.com/logan-hayes-1))
 
 ### Game trailer
-Lemondropped ([YouTube](https://www.youtube.com/channel/UCHyhZuOR_zE4pLjmVJkmhkA), [Twitch](https://www.twitch.tv/lemondropped))
+Lemondrop ([YouTube](https://www.youtube.com/channel/UCHyhZuOR_zE4pLjmVJkmhkA), [Twitch](https://www.twitch.tv/lemondropped))
