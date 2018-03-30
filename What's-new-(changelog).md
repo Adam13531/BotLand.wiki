@@ -1,5 +1,25 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.19 (March 30th, 2018)
+In general: attacking works on mobile, greatly improved the blueprint selector.
+
+* Improved styling of the pre- and post-attack screens.
+    * Post-attack screen works on mobile. The buttons are sort of strange on desktop still.
+    * Missions now show on the pre- and post-attack screens (and the bars animate on the post-attack screen when you make progress!).
+* Fix critical bug around upgrading your computer. If you had created any scripts or blueprints before upgrading your computer and before saving your defense, you would run into a bug that left you in a really bad state.
+* Greatly improve the blueprint selector.
+    * It used to just show icons of bots without you being able to discern their names, script names, or hardware equipped until you'd clicked an icon. That all shows without having to click now.
+    * The selector is an overlay now, meaning that if it doesn't cover the whole screen, you can see underneath it.
+    * You can minimize the blueprint selector entirely.
+    * On mobile, touching-and-dragging over the hardware that shows will give you tooltips about what the hardware does. With a mouse, just hover over the piece of hardware.
+* Greatly improve the context bar in the Arena. This used to be a full-width yellow bar, and now it's a much smaller bar that shows salient details in a nicer way (especially hardware, where tooltips now show).
+* Improve the look of phase controls (i.e. the things that indicate which phase you're on and how far into the phase you are). This isn't finalized yet.
+* Update manifest for pinning the app on mobile. The main change here is that it will force landscape orientation and remove the browser chrome, so you can play Bot Land in full-screen on your phone (or at least the parts that work!).
+* Stop rendering completed missions. The BattleLog used to show completed missions and I've just removed that functionality entirely. Eventually, a placeholder should show there saying something like "you have no missions".
+* Change default camera zoom on small screens. I zoom out by a factor of 2 when the screen width is less than 1024px.
+* Add button to the Arena that tries to "maximize" the space that the Arena fills in the browser.
+* Fix bug in the settings pop-up where it wouldn't vertically scroll if it was constrained.
+
 # Client version 0.2.18 (March 6th, 2018)
 In general: get rid of attack-choice screen.
 * Get rid of attack-choice screen ([full write-up here](https://docs.google.com/document/d/1-bm7P2BaMNG2X1bRhu2s4Xni0F68X7D80zWOvLKG_zc/edit?usp=sharing)). This was the screen that would show up after clicking "Attack" that would let you choose between attacking another player and attacking your own defense. Now, to attack another player, you simply press the same "Attack" button and don't need to make a choice. To attack your own defense, you can choose "Full Test Mode" by editing your defense, clicking "Test", and then choosing "Full". This change allows you to test your defense in a "real" match *before* you've saved it, as opposed to before where you had to save your defense (thus making it attackable by the outside world).
