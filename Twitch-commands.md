@@ -16,7 +16,6 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!buylights` | | Spend 25 points on a light token to control Adam's lights. |
 | `!lunchbrb` | `<number of days>` | Uses `(25*num days)` points to add your Twitch Username to Adam's BRB screen when he takes a lunch break (even if it's not today). |
 | `!time` | `[username]` | Outputs the amount of time the specified user has been watching the stream. |
-| `!followage` | `[username]` | Gives the time for which the user has been following the stream. |
 
 ## Subscribers restricted commands
 | Command | Parameters | Description |
