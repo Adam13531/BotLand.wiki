@@ -38,7 +38,7 @@ I'm making Bot Land! Check out the answer to [this question](#what-is-bot-land-a
 More specifically, you can type the "!today" command to find out what I'm up to at the moment.
 
 ## What is Bot Land all about?
-Here's the [official site](https://bot.land/), where you'll find [a video](https://youtu.be/BLk683YK-tM) (2m50s) that sums up overall gameplay in addition to having some *much* shorter videos as you scroll down the page. If you'd prefer a text introduction:
+[Here's the official site](https://bot.land/), where you'll find [a video](https://youtu.be/BLk683YK-tM) (2m50s) that sums up overall gameplay in addition to having some *much* shorter videos as you scroll down the page. If you'd prefer a text introduction:
 
 Bot Land is an online, multiplayer strategy game with automation at its core. First, you create bots with hardware like Missiles, Cloaking, Shields, etc. After that, you write scripts for them, which is essentially AI. If you don't want to write scripts, that's fine too—there is a library of premade scripts, and the default AI for a bot is pretty well fleshed-out, so you never have to delve into code. This is _not_ a game just for programmers!
 
@@ -46,21 +46,32 @@ Bot Land is an online, multiplayer strategy game with automation at its core. Fi
 
 https://play.bot.land/
 
+Please keep in mind that the game is in [Beta](https://docs.google.com/document/d/1ZzE0atmhZeC9XBy-IDFZgJ7JTNAGPnkLO6JhmImNDxw), which means you'll come across bugs, unfinished portions, a lack of content, etc.
+
 ## Are there any rules that I have to follow in chat?
 
 There are two rules for chat:
 1. Don't be a jerk
 2. Don't post personal information of anybody (including me)
 
-Also, to cut down on the amount of repetition, please take a look at [this blog post](https://blog.bot.land/2017/11/growing-pains/), even if you're just going to read the summary at the top.
+I've always said that I'm the arbiter of my own time, meaning you shouldn't have to worry about whether you're derailing me with a question. With that said, due to the growth of the stream, I won't be able to address everything in chat and still be productive. If you're interested, you can read more at [this blog post](https://blog.bot.land/2018/03/growing-pains-2/).
 
 ## What language are you coding in?
 
-I'm coding all of Bot Land in JavaScript. This includes the clients, the servers, and the automated tests.
+I'm coding all of Bot Land in JavaScript more specifically [ES6](http://es6-features.org/). This includes the clients, the servers, and the automated tests.
 
 ## Why aren't you using a game engine like Unity or Unreal?
 
-Originally, I wanted to learn NodeJS, so when I set out to write the prototype for Bot Land, I had to use JavaScript. After 7 months of working on a prototype, I had a decent codebase that I wanted to be able to reuse. I also wanted the client and server to be written in the same language so that I could share classes. Finally, it's important that people are able to play the game without having to download/trust anything (i.e. just by going to a URL on https://bot.land/)
+First, to be clear, Bot Land uses a mix of technologies that I did *not* make, but I wouldn't call any of them a game engine:
+
+* [NodeJS](https://nodejs.org/) for the server (with many associated libraries: Express, Babel, and so on)
+* [Redux](http://redux.js.org/)/[React](http://facebook.github.io/react/) for the DOM UI.
+* [PixiJS](http://www.pixijs.com/) for WebGL rendering.
+* [Esprima](http://esprima.org/) for validating user-defined code.
+* [Blockly](https://developers.google.com/blockly/) for visual coding.
+* Minor technologies (like [Lodash](https://lodash.com), a utility library) that aren't really worth listing
+
+As for *why* I'm not using a game engine: originally, I wanted to learn NodeJS, so when I set out to write the prototype for Bot Land, I had to use JavaScript. After 7 months of working on a prototype, I had a decent codebase that I wanted to be able to reuse. I also wanted the client and server to be written in the same language so that I could share classes. Finally, it's important that people are able to play the game without having to download/trust anything (i.e. just by going to https://bot.land/).
 
 I do think that developing the client in a game engine would have made a lot of things easier (e.g. rendering, audio, publishing to multiple platforms), but there are some parts that would be much harder (code reuse, user-defined-code execution, testing).
 
@@ -82,25 +93,16 @@ I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/ac
 ## What program are you using for ____? (i.e. "what's that in the taskbar?")
 (keywords: IDE)
 
-The text editor that I use is Sublime Text 3 ([main page](http://www.sublimetext.com/)).
-
-The orange icon is Postman ([main page](https://www.getpostman.com/)). It's an application used for testing REST services.
-
-The console that I use is ConEmu ([main page](http://conemu.github.io/)). I just wanted something that gave me tabbed console windows.
-
-The lock icon that you see in the taskbar is KeePass ([main page](http://keepass.info/)). I use it for creating and storing passwords.
-
-The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.org/)). I use this to run a Linux machine almost solely for the purpose of provisioning AWS VMs via Ansible (which only runs on Linux).
-
-For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise. Note (11/6/17): I have to use [WinMerge](http://winmerge.org/) for diffs thanks to a Windows update slowing down TortoiseGitMerge. ☹️
-
-The black circle is for [OBS](https://obsproject.com/). I use this for streaming.
-
-The rainbow-y circle that you may see some of the time is [ShareX](https://getsharex.com/). I use this for capturing screenshots, recording GIFs, picking colors, measuring pixels on the screen, etc.
-
-The keyboard shortcuts that show up on the bottom of the stream are from [Carnac](http://carnackeys.com/). I tried to make these as subtle as possible, so I had to build my own custom version of it.
-
-The purple "N" icon that you see belongs to [OneNote](https://www.onenote.com/). It's what I use for taking formatted notes so that they synchronize between all of my devices.
+* The text editor that I use is Sublime Text 3 ([main page](http://www.sublimetext.com/)).
+* The orange icon is Postman ([main page](https://www.getpostman.com/)). It's an application used for testing REST services.
+* The console that I use is ConEmu ([main page](http://conemu.github.io/)). I just wanted something that gave me tabbed console windows.
+* The lock icon that you see in the taskbar is KeePass ([main page](http://keepass.info/)). I use it for creating and storing passwords.
+* The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.org/)). I use this to run a Linux machine almost solely for the purpose of provisioning AWS VMs via Ansible (which only runs on Linux).
+* For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/) (this is *not* SVN). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise. Note (11/6/17): I have to use [WinMerge](http://winmerge.org/) for diffs thanks to a Windows update slowing down TortoiseGitMerge. ☹️
+* The black circle is for [OBS](https://obsproject.com/). I use this for streaming.
+* The rainbow-y circle that you may see some of the time is [ShareX](https://getsharex.com/). I use this for capturing screenshots, recording GIFs, picking colors, measuring pixels on the screen, etc.
+* The keyboard shortcuts that show up on the bottom of the stream are from [Carnac](http://carnackeys.com/). I tried to make these as subtle as possible, so I had to build my own custom version of it.
+* The purple "N" icon that you see belongs to [OneNote](https://www.onenote.com/). It's what I use for taking formatted notes so that they synchronize between all of my devices.
 
 ## Are you standing? Why? What desk do you have?
 I *may* be standing! I try to stand for a few hours every day if I can. I find that I move more when I'm standing, so I thinks it's better for my posture. The desk that I have is from Costco, and the approximate link is [here](http://web.archive.org/web/20160222192938/http://www.costco.com/Uptown-30%22-x-60%22-Height-Adjustable-Table.product.100215828.html), (the link kept changing, so I'm now linking to the Wayback Machine).
@@ -109,10 +111,10 @@ I *may* be standing! I try to stand for a few hours every day if I can. I find t
 Yes, it is. I stream for about 32 hours a week.
 
 ## How long have you been working on Bot Land?
-I started on September 8th, 2015. The first stream I conducted as a Twitch partner was on September 28th, 2016.
+I started both the stream and the development of the game on the same day: September 8th, 2015. The first stream I conducted as a Twitch partner was on September 28th, 2016.
 
 ## When Bot Land is done, what will you do?
-First of all, Bot Land is probably going to take well into 2018 before it could even be considered "done"; after I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
+First of all, Bot Land is going to take well into 2018 before it could even be considered "done"; after I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
 
 After that, if Bot Land is not successful, you'll likely see me fade away into a gray blob somewhere in corporate America. This is obviously not what I'm hoping for!
 
@@ -159,7 +161,7 @@ To find out how my lights work, [read this](http://pastebin.com/WAMfhk5r).
 Because it works well and Adam gets [Bing Rewards](http://www.bing.com/explore/rewards) for free money.
 
 ## Why do you use Windows?
-The main reason why I use Windows is because I've gotten used to it and I don't think I'm lacking much in terms of efficiency. The only thing I'd really like to improve about my Windows experience is the terminal.
+The main reason why I use Windows (or Sublime, or <insert program here>) is because I've gotten used to it and I don't think I'm lacking much in terms of efficiency. The only thing I'd really like to improve about my Windows experience is the terminal.
 
 Sometimes people ask me this question in a leading way, e.g. "why **don't** you use Linux?" My general response is "why do you think I should switch?"
 
@@ -182,7 +184,7 @@ For Docker, I think the original reason for not using it was probably not great 
 In general, these kinds of questions boil down to prioritization and cost vs. benefit, and I usually just haven't prioritized these things enough.
 
 ## Would you have been more productive overall if you hadn't streamed the development of the game?
-On a day-to-day basis, I would probably be more productive if I weren't responding to chat. However, overall, I've benefited so much from having suggestions, bug-fixes, etc. from chat that I would probably have taken at least another year on this project. For example, sometimes I set out to do something in a sub-optimal way, but before I can really get started, someone in chat suggests a better way.
+On a day-to-day basis, I would probably be more productive if I weren't responding to chat (much longer analysis of that [here](https://blog.bot.land/2018/03/growing-pains-2/)). However, overall, I've benefited so much from having suggestions, bug-fixes, etc. from chat that I would probably have taken at least another year on this project. For example, sometimes I set out to do something in a sub-optimal way, but before I can really get started, someone in chat suggests a better way.
 
 Also, another big reason why I'm streaming is for marketing; there are now many more people than there would have been who've heard of Bot Land.
 
