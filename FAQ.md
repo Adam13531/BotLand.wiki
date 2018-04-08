@@ -18,8 +18,8 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [What are you doing on-stream?](#what-are-you-doing-on-stream)
  - [Are there any rules that I have to follow in chat?](#are-there-any-rules-that-i-have-to-follow-in-chat)
  - [What are loyalty points for?](#what-are-loyalty-points-for)
- - [How do your lights work?](#how-do-your-lights-work)
  - [Are you standing? Why? What desk do you have?](#are-you-standing-why-what-desk-do-you-have)
+ - [How do your lights work?](#how-do-your-lights-work)
  - [I hacked your lights to give me more time! Do you know about this?](#i-hacked-your-lights-to-give-me-more-time-do-you-know-about-this)
  - [Would you have been more productive overall if you hadn't streamed the development of the game?](#would-you-have-been-more-productive-overall-if-you-hadnt-streamed-the-development-of-the-game)
 
@@ -41,11 +41,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
  - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
 
-
-## What are you doing on-stream?
-I'm making Bot Land! Check out the answer to [this question](#what-is-bot-land-all-about) to find out more.
-
-More specifically, you can type the "!today" command to find out what I'm up to at the moment.
+# Game answers
 
 ## What is Bot Land all about?
 [Here's the official site](https://bot.land/), where you'll find [a video](https://youtu.be/BLk683YK-tM) (2m50s) that sums up overall gameplay in addition to having some *much* shorter videos as you scroll down the page. If you'd prefer a text introduction:
@@ -57,14 +53,6 @@ Bot Land is an online, multiplayer strategy game with automation at its core. Fi
 https://play.bot.land/
 
 Please keep in mind that the game is in [Beta](https://docs.google.com/document/d/1ZzE0atmhZeC9XBy-IDFZgJ7JTNAGPnkLO6JhmImNDxw), which means you'll come across bugs, unfinished portions, a lack of content, etc.
-
-## Are there any rules that I have to follow in chat?
-
-There are two rules for chat:
-1. Don't be a jerk
-2. Don't post personal information of anybody (including me)
-
-I've always said that I'm the arbiter of my own time, meaning you shouldn't have to worry about whether you're derailing me with a question. With that said, due to the growth of the stream, I won't be able to address everything in chat and still be productive. If you're interested, you can read more at [this blog post](https://blog.bot.land/2018/03/growing-pains-2/).
 
 ## What language are you coding in?
 
@@ -85,63 +73,11 @@ As for *why* I'm not using a game engine: originally, I wanted to learn NodeJS, 
 
 I do think that developing the client in a game engine would have made a lot of things easier (e.g. rendering, audio, publishing to multiple platforms), but there are some parts that would be much harder (code reuse, user-defined-code execution, testing).
 
-## How old are you?
-
-You're not going to like [this answer](http://share.bot.land/age/)!
-
-## How long have you been coding for? How did you get started with programming?
-
-I started out as a hobbyist probably around the age of 13. After coding as a hobby for a while, I started taking classes, went to college, got some professional jobs, then quit to work full-time on Bot Land.
-
-## How can _I_ get started on programming?
-
-I wrote a bunch of notes and put them [here](https://share.bot.land/learncoding.pdf). There aren't many specifics in there, but I find that it's good information for any new programmer to read through.
-
-## What is that keyboard? Why are you using it?
-I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/accessories/en-us/products/keyboards/natural-ergonomic-keyboard-4000/b2m-00012). It's curved like that so that your wrists are positioned more naturally which should cause less strain.
-
-## What program are you using for ____? (i.e. "what's that in the taskbar?")
-(keywords: IDE)
-
-* The text editor that I use is Sublime Text 3 ([main page](http://www.sublimetext.com/)).
-* The orange icon is Postman ([main page](https://www.getpostman.com/)). It's an application used for testing REST services.
-* The console that I use is ConEmu ([main page](http://conemu.github.io/)). I just wanted something that gave me tabbed console windows.
-* The lock icon that you see in the taskbar is KeePass ([main page](http://keepass.info/)). I use it for creating and storing passwords.
-* The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.org/)). I use this to run a Linux machine almost solely for the purpose of provisioning AWS VMs via Ansible (which only runs on Linux).
-* For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/) (this is *not* SVN). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise. Note (11/6/17): I have to use [WinMerge](http://winmerge.org/) for diffs thanks to a Windows update slowing down TortoiseGitMerge. ☹️
-* The black circle is for [OBS](https://obsproject.com/). I use this for streaming.
-* The rainbow-y circle that you may see some of the time is [ShareX](https://getsharex.com/). I use this for capturing screenshots, recording GIFs, picking colors, measuring pixels on the screen, etc.
-* The keyboard shortcuts that show up on the bottom of the stream are from [Carnac](http://carnackeys.com/). I tried to make these as subtle as possible, so I had to build my own custom version of it.
-* The purple "N" icon that you see belongs to [OneNote](https://www.onenote.com/). It's what I use for taking formatted notes so that they synchronize between all of my devices.
-
-## Are you standing? Why? What desk do you have?
-I *may* be standing! I try to stand for a few hours every day if I can. I find that I move more when I'm standing, so I thinks it's better for my posture. The desk that I have is from Costco, and the approximate link is [here](http://web.archive.org/web/20160222192938/http://www.costco.com/Uptown-30%22-x-60%22-Height-Adjustable-Table.product.100215828.html), (the link kept changing, so I'm now linking to the Wayback Machine).
-
-## Is Bot Land your full-time job?
-Yes, it is. I stream for about 32 hours a week.
-
 ## How long have you been working on Bot Land?
 I started both the stream and the development of the game on the same day: September 8th, 2015. The first stream I conducted as a Twitch partner was on September 28th, 2016.
 
-## When Bot Land is done, what will you do?
-First of all, Bot Land is going to take well into 2018 before it could even be considered "done"; after I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
-
-After that, if Bot Land is not successful, you'll likely see me fade away into a gray blob somewhere in corporate America. This is obviously not what I'm hoping for!
-
-If Bot Land _is_ successful, then I plan on supporting it for up to five years. Depending on the level of success, this may mean things like hiring more developers, buying office space, etc., or it could just mean building new features for the game.
-
-Either way, I'd _like_ to still stream, but I can't promise anything. If Bot Land isn't successful, then I should really spend more time on other aspects in my life. If it's successful, then I may be too busy to stream or I may not even be a developer anymore for all I know. ¯\\\_(ツ)\_/¯
-
-## How are you affording to work on Bot Land?
-I had some savings from past professional jobs going into this, so that's paying for Bot Land. My wife has a paying job and that pays for our day-to-day expenses.
-
 ## Do you plan on making money with Bot Land? How?
 Yes. Bot Land will be a free-to-play (but not pay-to-win) game. You can find out more about this [here](https://share.bot.land/monetization.html).
-
-## How did you get the idea for Bot Land?
-In 2010, I was playing Diablo II and I was blown away by how many bots there were on the ladder. Diablo II is not a game designed to be played by bots, so by having one, a player could gain an incredible advantage in experience points and wealth (and even sell items for real money!). Seeing how the game had changed from the Diablo II that I knew, I began to wonder, "what if there was a game where everyone was expected to bot?"
-
-From there, I went on to try to make several iterations of Bot Land (an RPG, another RPG, an RTS) before Ian asked me one day the same sort of question: "what if we made a game about programming?" I'd been thinking about Bot Land for a while, and we eventually steered the new game toward what you see me developing today.
 
 ## How many people are working on Bot Land?
 (keywords: "who did the artwork/music/UX/UI?")
@@ -150,6 +86,11 @@ Check out the [credits](/Adam13531/BotLand/wiki/Bot-Land-credits) page.
 
 ## When will the game be out?
 Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in late 2018.
+
+## Does the game work on mobile/phone/tablet? Is there an app?
+At the time of writing (3/27/18), [the game](https://play.bot.land/) will _load_ on mobile, but many things will be rendered in such a way that they're unusable. The biggest goal from now until about June is getting all of the different screens to work well on devices with small screen sizes.
+
+More details about this plan (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104).
 
 ## What is your marketing plan?
 This may not be a satisfying answer, but I'll try to cover the basics. For some background:
@@ -166,16 +107,80 @@ I've always tried to make Bot Land as accessible as possible, meaning the game f
 
 Comparing it directly to Screeps: Bot Land is free-to-play and is in the strategy genre as opposed to the MMORTS genre.
 
+## How is it fair that defenders have so many more bots than attackers?
+There are a few things to consider here:
+ * Defenders generally have an advantage in numbers, but attackers have the advantage of *knowledge* since they can inspect enemy bots by clicking them. By doing that, they can react to what a defender has done since the attacker is the only active player in the game. This means that it's much easier to exploit defense AI than it is to exploit attack AI.
+ * Attackers get a total of three phases to try to win, and damage persists between phases, so the *total* number of bots that an attacker gets isn't usually *too far* away from the number that defenders get.
+
+# Stream answers
+
+## What are you doing on-stream?
+I'm making Bot Land! Check out the answer to [this question](#what-is-bot-land-all-about) to find out more.
+
+More specifically, you can type the "!today" command to find out what I'm up to at the moment.
+
+## Are there any rules that I have to follow in chat?
+
+There are two rules for chat:
+1. Don't be a jerk
+2. Don't post personal information of anybody (including me)
+
+I've always said that I'm the arbiter of my own time, meaning you shouldn't have to worry about whether you're derailing me with a question. With that said, due to the growth of the stream, I won't be able to address everything in chat and still be productive. If you're interested, you can read more at [this blog post](https://blog.bot.land/2018/03/growing-pains-2/).
+
 ## What are loyalty points for?
 You can spend your points on "!lunchbrb" (25 pts - this puts your name into Adam's "BRB" screen at lunch time for a single day) or on !buylights (25 pts - a single-use token to control Adam's lights that expires at the end of the stream).
 
 You get points by sticking around in chat (1 point every 10 minutes).
 
-## What's the TODO list plug-in for Sublime?
-The TODO list plug-in is called [PlainTasks](https://packagecontrol.io/packages/PlainTasks). The commenting plug-in is [DocBlockr](https://packagecontrol.io/packages/DocBlockr). I wrote a blog post on Sublime plug-ins [here](https://blog.bot.land/2015/10/my-sublime-environment/).
+## Are you standing? Why? What desk do you have?
+I *may* be standing! I try to stand for a few hours every day if I can. I find that I move more when I'm standing, so I thinks it's better for my posture. The desk that I have is from Costco, and the approximate link is [here](http://web.archive.org/web/20160222192938/http://www.costco.com/Uptown-30%22-x-60%22-Height-Adjustable-Table.product.100215828.html), (the link kept changing, so I'm now linking to the Wayback Machine).
 
 ## How do your lights work?
 To find out how my lights work, [read this](http://pastebin.com/WAMfhk5r).
+
+## I hacked your lights to give me more time! Do you know about this?
+
+By changing the URL or refreshing the light-control page, you can make it _seem_ like you have more time, but it's controlled by the server. You're welcome to test this out for yourself if you want, but it's just a client-side bug. :)
+
+Also, the lights stay however you left them even after your time is up. If no one else controls them within 5 minutes, then they'll reset to dim/white.
+
+## Would you have been more productive overall if you hadn't streamed the development of the game?
+On a day-to-day basis, I would probably be more productive if I weren't responding to chat (much longer analysis of that [here](https://blog.bot.land/2018/03/growing-pains-2/)). However, overall, I've benefited so much from having suggestions, bug-fixes, etc. from chat that I would probably have taken at least another year on this project. For example, sometimes I set out to do something in a sub-optimal way, but before I can really get started, someone in chat suggests a better way.
+
+Also, another big reason why I'm streaming is for marketing; there are now many more people than there would have been who've heard of Bot Land.
+
+# Personal answers
+
+## How old are you?
+
+You're not going to like [this answer](http://share.bot.land/age/)!
+
+## How long have you been coding for? How did you get started with programming?
+
+I started out as a hobbyist probably around the age of 13. After coding as a hobby for a while, I started taking classes, went to college, got some professional jobs, then quit to work full-time on Bot Land.
+
+## What is that keyboard? Why are you using it?
+I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/accessories/en-us/products/keyboards/natural-ergonomic-keyboard-4000/b2m-00012). It's curved like that so that your wrists are positioned more naturally which should cause less strain.
+
+## Is Bot Land your full-time job?
+Yes, it is. I stream for about 32 hours a week.
+
+## When Bot Land is done, what will you do?
+First of all, Bot Land is going to take well into 2018 before it could even be considered "done"; after I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
+
+After that, if Bot Land is not successful, you'll likely see me fade away into a gray blob somewhere in corporate America. This is obviously not what I'm hoping for!
+
+If Bot Land _is_ successful, then I plan on supporting it for up to five years. Depending on the level of success, this may mean things like hiring more developers, buying office space, etc., or it could just mean building new features for the game.
+
+Either way, I'd _like_ to still stream, but I can't promise anything. If Bot Land isn't successful, then I should really spend more time on other aspects in my life. If it's successful, then I may be too busy to stream or I may not even be a developer anymore for all I know. ¯\\\_(ツ)\_/¯
+
+## How are you affording to work on Bot Land?
+I had some savings from past professional jobs going into this, so that's paying for Bot Land. My wife has a paying job and that pays for our day-to-day expenses.
+
+## How did you get the idea for Bot Land?
+In 2010, I was playing Diablo II and I was blown away by how many bots there were on the ladder. Diablo II is not a game designed to be played by bots, so by having one, a player could gain an incredible advantage in experience points and wealth (and even sell items for real money!). Seeing how the game had changed from the Diablo II that I knew, I began to wonder, "what if there was a game where everyone was expected to bot?"
+
+From there, I went on to try to make several iterations of Bot Land (an RPG, another RPG, an RTS) before Ian asked me one day the same sort of question: "what if we made a game about programming?" I'd been thinking about Bot Land for a while, and we eventually steered the new game toward what you see me developing today.
 
 ## Why do you use Bing?
 Because it works well and Adam gets [Bing Rewards](http://www.bing.com/explore/rewards) for free money.
@@ -185,14 +190,36 @@ The main reason why I use Windows (or Sublime, or <insert program here>) is beca
 
 Sometimes people ask me this question in a leading way, e.g. "why **don't** you use Linux?" My general response is "why do you think I should switch?"
 
-## I hacked your lights to give me more time! Do you know about this?
-
-By changing the URL or refreshing the light-control page, you can make it _seem_ like you have more time, but it's controlled by the server. You're welcome to test this out for yourself if you want, but it's just a client-side bug. :)
-
-Also, the lights stay however you left them even after your time is up. If no one else controls them within 5 minutes, then they'll reset to dim/white.
-
 ## Where do you live?
 I live in the Greater Seattle Area.
+
+
+
+
+
+
+# Technical answers
+
+## What program are you using for ____? (i.e. "what's that in the taskbar?")
+(keywords: IDE)
+
+* The text editor that I use is Sublime Text 3 ([main page](http://www.sublimetext.com/)).
+* The orange icon is Postman ([main page](https://www.getpostman.com/)). It's an application used for testing REST services.
+* The console that I use is ConEmu ([main page](http://conemu.github.io/)). I just wanted something that gave me tabbed console windows.
+* The lock icon that you see in the taskbar is KeePass ([main page](http://keepass.info/)). I use it for creating and storing passwords.
+* The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.org/)). I use this to run a Linux machine almost solely for the purpose of provisioning AWS VMs via Ansible (which only runs on Linux).
+* For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/) (this is *not* SVN). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise. Note (11/6/17): I have to use [WinMerge](http://winmerge.org/) for diffs thanks to a Windows update slowing down TortoiseGitMerge. ☹️
+* The black circle is for [OBS](https://obsproject.com/). I use this for streaming.
+* The rainbow-y circle that you may see some of the time is [ShareX](https://getsharex.com/). I use this for capturing screenshots, recording GIFs, picking colors, measuring pixels on the screen, etc.
+* The keyboard shortcuts that show up on the bottom of the stream are from [Carnac](http://carnackeys.com/). I tried to make these as subtle as possible, so I had to build my own custom version of it.
+* The purple "N" icon that you see belongs to [OneNote](https://www.onenote.com/). It's what I use for taking formatted notes so that they synchronize between all of my devices.
+
+## How can _I_ get started on programming?
+
+I wrote a bunch of notes and put them [here](https://share.bot.land/learncoding.pdf). There aren't many specifics in there, but I find that it's good information for any new programmer to read through.
+
+## What's the TODO list plug-in for Sublime?
+The TODO list plug-in is called [PlainTasks](https://packagecontrol.io/packages/PlainTasks). The commenting plug-in is [DocBlockr](https://packagecontrol.io/packages/DocBlockr). I wrote a blog post on Sublime plug-ins [here](https://blog.bot.land/2015/10/my-sublime-environment/).
 
 ## Why don't you use TypeScript or Docker?
 (keywords: TS, Flow)
@@ -202,18 +229,3 @@ For TypeScript, it's mostly just that I've never used it before and didn't want 
 For Docker, I think the original reason for not using it was probably not great (something about saving money or needing the images to always be available (this was before AWS had ECS)). Now, the reason I'm not using it is that I don't want to put in the time just yet. Perhaps some day, if Bot Land is successful, it will be powered by Docker, but until then I'm going to stick with Ansible for provisioning.
 
 In general, these kinds of questions boil down to prioritization and cost vs. benefit, and I usually just haven't prioritized these things enough.
-
-## Would you have been more productive overall if you hadn't streamed the development of the game?
-On a day-to-day basis, I would probably be more productive if I weren't responding to chat (much longer analysis of that [here](https://blog.bot.land/2018/03/growing-pains-2/)). However, overall, I've benefited so much from having suggestions, bug-fixes, etc. from chat that I would probably have taken at least another year on this project. For example, sometimes I set out to do something in a sub-optimal way, but before I can really get started, someone in chat suggests a better way.
-
-Also, another big reason why I'm streaming is for marketing; there are now many more people than there would have been who've heard of Bot Land.
-
-## Does the game work on mobile/phone/tablet? Is there an app?
-At the time of writing (3/27/18), [the game](https://play.bot.land/) will _load_ on mobile, but many things will be rendered in such a way that they're unusable. The biggest goal from now until about June is getting all of the different screens to work well on devices with small screen sizes.
-
-More details about this plan (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104).
-
-## How is it fair that defenders have so many more bots than attackers?
-There are a few things to consider here:
- * Defenders generally have an advantage in numbers, but attackers have the advantage of *knowledge* since they can inspect enemy bots by clicking them. By doing that, they can react to what a defender has done since the attacker is the only active player in the game. This means that it's much easier to exploit defense AI than it is to exploit attack AI.
- * Attackers get a total of three phases to try to win, and damage persists between phases, so the *total* number of bots that an attacker gets isn't usually *too far* away from the number that defenders get.
