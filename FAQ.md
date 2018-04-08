@@ -1,37 +1,46 @@
-# FAQ (Adam13531 / Bot Land)
- - [What are you doing on-stream?](#what-are-you-doing-on-stream)
+This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#personal), and [Technical](#technical).
+
+# Game
  - [What is Bot Land all about?](#what-is-bot-land-all-about)
  - [Where do I play Bot Land?](#where-do-i-play-bot-land)
- - [Are there any rules that I have to follow in chat?](#are-there-any-rules-that-i-have-to-follow-in-chat)
  - [What language are you coding in?](#what-language-are-you-coding-in)
  - [Why aren’t you using a game engine like Unity or Unreal?](#why-arent-you-using-a-game-engine-like-unity-or-unreal)
- - [How old are you?](#how-old-are-you)
- - [How long have you been coding for? How did you get started with programming?](#how-long-have-you-been-coding-for-how-did-you-get-started-with-programming)
- - [How can _I_ get started on programming?](#how-can-i-get-started-on-programming)
- - [What is that keyboard? Why are you using it?](#what-is-that-keyboard-why-are-you-using-it)
- - [What program are you using for ____? (i.e. "what's that in the taskbar?")](#what-program-are-you-using-for-____-ie-whats-that-in-the-taskbar)
- - [Are you standing? Why? What desk do you have?](#are-you-standing-why-what-desk-do-you-have)
- - [Is Bot Land your full-time job?](#is-bot-land-your-full-time-job)
  - [How long have you been working on Bot Land?](#how-long-have-you-been-working-on-bot-land)
- - [When Bot Land is done, what will you do?](#when-bot-land-is-done-what-will-you-do)
- - [How are you affording to work on Bot Land?](#how-are-you-affording-to-work-on-bot-land)
  - [Do you plan on making money with Bot Land? How?](#do-you-plan-on-making-money-with-bot-land-how)
- - [How did you get the idea for Bot Land?](#how-did-you-get-the-idea-for-bot-land)
  - [How many people are working on Bot Land?](#how-many-people-are-working-on-bot-land)
  - [When will the game be out?](#when-will-the-game-be-out)
+ - [Does the game work on mobile/phone/tablet? Is there an app?](#does-the-game-work-on-mobilephonetablet-is-there-an-app)
  - [What is your marketing plan?](#what-is-your-marketing-plan)
  - [How is Bot Land different from other automation games like Screeps?](#how-is-bot-land-different-from-other-automation-games-like-screeps)
+ - [How is it fair that defenders have so many more bots than attackers?](#how-is-it-fair-that-defenders-have-so-many-more-bots-than-attackers)
+
+# Stream
+ - [What are you doing on-stream?](#what-are-you-doing-on-stream)
+ - [Are there any rules that I have to follow in chat?](#are-there-any-rules-that-i-have-to-follow-in-chat)
  - [What are loyalty points for?](#what-are-loyalty-points-for)
- - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
  - [How do your lights work?](#how-do-your-lights-work)
+ - [Are you standing? Why? What desk do you have?](#are-you-standing-why-what-desk-do-you-have)
+ - [I hacked your lights to give me more time! Do you know about this?](#i-hacked-your-lights-to-give-me-more-time-do-you-know-about-this)
+ - [Would you have been more productive overall if you hadn't streamed the development of the game?](#would-you-have-been-more-productive-overall-if-you-hadnt-streamed-the-development-of-the-game)
+
+# Personal
+ - [How old are you?](#how-old-are-you)
+ - [How long have you been coding for? How did you get started with programming?](#how-long-have-you-been-coding-for-how-did-you-get-started-with-programming)
+ - [What is that keyboard? Why are you using it?](#what-is-that-keyboard-why-are-you-using-it)
+ - [Is Bot Land your full-time job?](#is-bot-land-your-full-time-job)
+ - [When Bot Land is done, what will you do?](#when-bot-land-is-done-what-will-you-do)
+ - [How are you affording to work on Bot Land?](#how-are-you-affording-to-work-on-bot-land)
+ - [How did you get the idea for Bot Land?](#how-did-you-get-the-idea-for-bot-land)
  - [Why do you use Bing?](#why-do-you-use-bing)
  - [Why do you use Windows?](#why-do-you-use-windows)
- - [I hacked your lights to give me more time! Do you know about this?](#i-hacked-your-lights-to-give-me-more-time-do-you-know-about-this)
  - [Where do you live?](#where-do-you-live)
+
+# Technical
+ - [What program are you using for ____? (i.e. "what's that in the taskbar?")](#what-program-are-you-using-for-____-ie-whats-that-in-the-taskbar)
+ - [How can _I_ get started on programming?](#how-can-i-get-started-on-programming)
+ - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
  - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
- - [Would you have been more productive overall if you hadn't streamed the development of the game?](#would-you-have-been-more-productive-overall-if-you-hadnt-streamed-the-development-of-the-game)
- - [Does the game work on mobile/phone/tablet? Is there an app?](#does-the-game-work-on-mobilephonetablet-is-there-an-app)
- - [How is it fair that defenders have so many more bots than attackers?](#how-is-it-fair-that-defenders-have-so-many-more-bots-than-attackers)
+
 
 ## What are you doing on-stream?
 I'm making Bot Land! Check out the answer to [this question](#what-is-bot-land-all-about) to find out more.
