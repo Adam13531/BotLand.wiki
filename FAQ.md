@@ -19,6 +19,7 @@
  - [How did you get the idea for Bot Land?](#how-did-you-get-the-idea-for-bot-land)
  - [How many people are working on Bot Land?](#how-many-people-are-working-on-bot-land)
  - [When will the game be out?](#when-will-the-game-be-out)
+ - [What is your marketing plan?](#what-is-your-marketing-plan)
  - [How is Bot Land different from other automation games like Screeps?](#how-is-bot-land-different-from-other-automation-games-like-screeps)
  - [What are loyalty points for?](#what-are-loyalty-points-for)
  - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
@@ -140,6 +141,16 @@ Check out the [credits](/Adam13531/BotLand/wiki/Bot-Land-credits) page.
 
 ## When will the game be out?
 Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in late 2018.
+
+## What is your marketing plan?
+This may not be a satisfying answer, but I'll try to cover the basics. For some background:
+
+ - I've always treated this as a game first and a business second, so I wouldn't be totally crushed if I released the game and it didn't make any money. With that said, once the game is out and people are having fun, I'll likely shift my focus to the business side of things so that I can continue to work on the game aspect.
+ - I have essentially no marketing experience.
+
+Back to the original question: I plan on reaching out to Twitch streamers, YouTubers, gaming journalists, etc. to try to spread the word as much as possible. I also plan on asking my own Twitch viewers to tell their friends about it and post on social media.
+
+I haven't ever shared the budget for the game, but marketing was a very small slice of the budget, to the point where it may as well not exist. That means I won't be running an extensive ad campaign (which is usually at least $30K from what I hear) or getting a commercial in the Super Bowl.
 
 ## How is Bot Land different from other automation games like Screeps?
 I've always tried to make Bot Land as accessible as possible, meaning the game focuses on automation but isn't necessarily targeted at coders. The game has a relatively simple API and uses Blockly to make visual coding possible. Finally, there's no need to even write scripts at first, so new players should be able to dive in quickly and focus on learning the rest of the game and having fun!
