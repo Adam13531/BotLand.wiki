@@ -10,7 +10,7 @@ Graphical mods could bypass the monetization model of Bot Land where you can buy
 
 As for game mods, Bot Land is a game with centralized servers. There are very few games with centralized servers that allow you to mod the gameplay. Here are a few reasons why it doesn't make sense for Bot Land:
 
- * Mods split the playerbase. X% will want to play Vanilla Bot Land, Y% will want to play Mod Y, Z% will want to play Mod Z, etc. The fewer players there are 
+ * Mods split the playerbase. X% will want to play Vanilla Bot Land, Y% will want to play Mod Y, Z% will want to play Mod Z, etc.
  * Mods can change the canonical game experience for players. Perhaps there's a mod where only laser-based weapons are allowed. Maybe there's a player who doesn't like lasers in Bot Land and thinks the game isn't fun as a result.
  * Some mods can allow you to bypass the monetization of the game. For example, perhaps there would be a mod where all items are unlocked by default or that otherwise let you bypass having to progress normally.
  * It takes time coding the foundation for mods and then maintaining that foundation between releases. If there's no public API whatsoever, then I can be more agile between releases.
