@@ -12,6 +12,11 @@
 
 **[FAQ](/Adam13531/BotLand/wiki/FAQ)**
 
+ * *[Game](/Adam13531/BotLand/wiki/FAQ#game-answers)*
+ * *[Stream](/Adam13531/BotLand/wiki/FAQ#stream-answers)*
+ * *[Personal](/Adam13531/BotLand/wiki/FAQ#personal-answers)*
+ * *[Technical](/Adam13531/BotLand/wiki/FAQ#technical-answers)*
+
 **[Bugs](/Adam13531/BotLand/wiki/Bugs)**
 
 **[Not very frequently asked questions](/Adam13531/BotLand/wiki/Not-very-frequently-asked-questions)**
