@@ -23,6 +23,8 @@ No. I don't think this is interesting for an automated game. In a manually contr
 
 Also, for a while, I had planned on having pits and walls in the game (FYI: pits would stop movement of bots, walls would stop movement of bots AND projectiles). I scrapped the idea because I didn't think they'd affect your overall strategy as a defender too much, but also because anything that affects pathfinding is obnoxious as an attacker due to your bots' limited vision range.
 
+One compromise here is to have different *appearances* without having different *functionality* (i.e. skins/tilesets). This is a planned feature.
+
 # Why don't artillery shells land/explode at the end of a phase?
 Artillery shells are the only projectile in the game that take time to reach their targets. When you see them hanging in the air at the end of a match, it's because the match ended before they got a chance to land. You may wonder, "Why don't you delay the match's end until the shells land?" The reason is because if we waited for shells to land, then we should give bots a chance to run their code as well. However, by doing that, bots would get a chance to dodge, heal, shield themselves, etc., which would lead to this scenario:
 
@@ -36,10 +38,10 @@ Note: it may __seem__ like Lasers and Missiles also take time to reach their tar
 
 Bot Land is set up such that attackers can get an overview of a defender's strategy before choosing their own strategy. For example, if you see a defender whose only weaponry is Lasers, you can equip Reflect to counter them. Likewise, if you saw a defender using Reflect on all of their bots, you would not choose Lasers on your own bots knowing that they'd be countered.
 
-Because of this, hardware that requires you to react should not be given to attackers. The hardware that best exemplifies this is Infinite Shield, which is something I tried adding to the game a while ago. Infinite Shield absorbs very little damage for as long as the bot is alive and has no cooldown. For comparison, "Regular" Shield absorbs a good deal of damage for a certain number of turns and has a cooldown. You were meant to spam Infinite Shield in your "downtime" to build up an increasingly powerful shield, but it would take tens of turns to get the point where it surpasses Regular Shield. This worked fine for defenders because attackers could see that this strategy was being employed and kill the shielding bots. However, there was no downside to this as an attacker; you could sit in the corner for 200 turns and build up a super shield. Defenders can't "respond" to this without crippling their defense to all other strategies.
+Because of this, hardware that requires you to react should not be given to attackers. The hardware that best exemplifies this is Infinite Shield, which is something I tried adding to the game a while ago. Infinite Shield absorbs very little damage for as long as the bot is alive and has no cooldown. For comparison, "Regular" Shield absorbs a good deal of damage, but *only for a certain number of turns*. You were meant to spam Infinite Shield in your "downtime" to build up an increasingly powerful shield, but it would take tens of turns to get the point where it surpasses Regular Shield. This worked fine for defenders because attackers could see that this strategy was being employed and kill the shielding bots. However, there was no downside to this as an attacker; you could sit in the corner for 200 turns and build up a super shield. Defenders can't "respond" to this without crippling their defense to all other strategies.
 
 # What are unranked matches? Why am I only being entered into unranked matches?
-Note: this was written on February 22nd, 2017 and may have changed since then if enough time has passed.
+Note: this was written on February 22nd, 2017 and may have changed since then.
 
 In Bot Land, if you've beaten a player's defense, then you'll likely be able to beat it again the second time you play against it with exactly the same strategy. In order to prevent people from abusing that property of Bot Land, we give defenders 24 hours after losing a match to change their defense before they're able to be matched with the same attacker. Stated differently: this means that you can't attack the same person twice in 24 hours and have them both count as ranked matches.
 
@@ -73,7 +75,7 @@ There is a Blockly block that looks like this in Bot Land:
 
 ![Set attack priority Blockly block](http://i.imgur.com/3izmH0V.png)
 
-This *only* comes into play when you attempt to attack in a generic way and you have multiple possible targets. For example, if you have a target stored in the `enemy` variable and you call `fireLasers(enemy)`, attack priority would not be considered because you specified a particular target. However, in this situation:
+This *only* comes into play when you attempt to attack in a generic way and you have multiple possible targets. For example, if you have a target stored in the `enemy` variable and you call `fireLasers(enemy)`, attack priority would **not** be considered because you specified a particular target. However, in this situation:
 
 ![Bot, CPU, and chip close by](http://i.imgur.com/lKwZpFk.png)
 
@@ -88,7 +90,9 @@ Finally, the `find` functions like `findEntitiesInRange` are not affected by thi
 # Why isn't there a team-based game mode in Bot Land?
 (answer first written on February 3rd, 2017)
 
-Think of some popular team games: Overwatch, League of Legends, even real-world games like football. If you were to try to play any of those games by yourself against a team of players, there's no way you would win; they're all speed- and dexterity-based games. Bot Land has no speed or dexterity component. As is mentioned elsewhere on this page, copying and pasting strategies is trivially easy. If you were to play Bot Land as a 1v5 with no time limit, then you would actually stand a decent chance at winning the game. *With* a time limit the game becomes be more about speed-coding than strategizing. That's not a bad thing in general, but it would greatly change the target audience of Bot Land. Thus, the biggest reason why I don't think a team-based mode is worthwhile is because the game design doesn't benefit from having multiple players on the same team. Sure, there's a social aspect (assuming you don't just exploit the system and play on five separate accounts at once!), but I hope to eventually add that in Bot Land in a way that meshes better with the game design.
+Think of some popular team games: Overwatch, League of Legends, even real-world games like football. If you were to try to play any of those games by yourself against a team of players, there's no way you would win; they're all speed- and dexterity-based games.
+
+Bot Land has no speed or dexterity component. As is mentioned elsewhere on this page, copying and pasting strategies is trivially easy. If you were to play Bot Land as a 1v5 with no time limit, then you would actually stand a decent chance at winning the game. *With* a time limit, the game becomes be more about speed-coding than strategizing. That's not a bad thing in general, but it would greatly change the target audience of Bot Land. Thus, the biggest reason why I don't think a team-based mode is worthwhile is because the game design doesn't benefit from having multiple players on the same team. Sure, there's a social aspect (assuming you don't just exploit the system and play on five separate accounts at once!), but I hope to eventually add that in Bot Land in a way that meshes better with the game design.
 
 # Why can't you challenge arbitrary players in Bot Land?
 (answer first written on February 3rd, 2017)
