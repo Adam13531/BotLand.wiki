@@ -186,7 +186,7 @@ From there, I went on to try to make several iterations of Bot Land (an RPG, ano
 Because it works well and Adam gets [Bing Rewards](http://www.bing.com/explore/rewards) for free money.
 
 ## Why do you use Windows?
-The main reason why I use Windows (or Sublime, or <insert program here>) is because I've gotten used to it and I don't think I'm lacking much in terms of efficiency. The only thing I'd really like to improve about my Windows experience is the terminal.
+The main reason why I use Windows (or Sublime, or *insert program here*) is because I've gotten used to it and I don't think I'm lacking much in terms of efficiency. The only thing I'd really like to improve about my Windows experience is the terminal.
 
 Sometimes people ask me this question in a leading way, e.g. "why **don't** you use Linux?" My general response is "why do you think I should switch?"
 
