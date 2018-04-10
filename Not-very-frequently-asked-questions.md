@@ -1,3 +1,16 @@
+# Have you thought about adding a script market to Bot Land?
+(keywords: auction, buy, sell)
+
+To clarify: this would be an idea where you could buy/sell scripts in the game to other players.
+
+I will almost certainly not be adding this for a number of reasons:
+1. It doesn't provide any real benefit in my mind, i.e. it's not solving a "problem" in the current design. I imagine that the people proposing this system see some potential benefits, e.g. players have another avenue of gaining money (my response: not sure this is needed), or maybe buyers in this market would have access to scripts that they couldn't write themselves (my response: the "market" could just exist on reddit without involving in-game currency).
+2. If we show you the script's code before you buy, then you could copy/paste the script to everyone on the Internet and bypass the market entirely. If we don't show you the code, then the seller could do something as simple as "80% of the time, do the right thing. 20% of the time, idle and do nothing." You may suggest a ratings/reports to counter this, but that requires time investment from a human.
+3. A market takes time to code, design UI for, etc. As mentioned earlier, why not use something like [reddit](https://www.reddit.com/r/botlandscripts/)?
+4. By putting a market directly into the game, I'd be encouraging players to buy scripts, when I'd rather encourage them to come up with cool strategies on their own. If writing a script is a barrier, then that means that I'd rather spend time on making it more accessible to create them.
+5. A market implies that money is involved, which means people will try to exploit this just for their own gain rather than to share scripts, whereas on an external site like reddit, you only have to worry about exploiting it for upvotes (which provide no in-game value).
+6. If a new version of the game invalidates a script, then it means that it would have to be removed/updated on the market.
+
 # Will you ever add fog of war to Bot Land?
 The reason I don't want fog of war in Bot Land is because it hides information from attackers, meaning phase 1 of every game would end up being exactly the same for all players. I don't want to cut through the strategy of having to inspect enemy bots first.
 
