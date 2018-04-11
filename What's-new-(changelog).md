@@ -1,6 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.21 (April 11th, 2018)
+In general: fix major bug.
+* There was a bug where you would silently lose any defense blueprints or scripts that you made/altered when you toggled to Full Test Mode.
+
 # Client version 0.2.20 (April 2nd, 2018)
+In general: bug fixes.
+
 * Show correctly styled replay controls on desktop (sorry, these aren't on mobile yet). This consists of the speed-up, speed-down, and current speed controls in most bottom bars.
 * Fix a bunch of bugs that I never filed on GitHub. There were several minor ones, so I'll just list the critical ones here:
   * Fixed a bug where you could save progress correctly to the server, but then the client would be messed up until you refreshed the page.
