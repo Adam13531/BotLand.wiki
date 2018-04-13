@@ -13,6 +13,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [What is your marketing plan?](#what-is-your-marketing-plan)
  - [How is Bot Land different from other automation games like Screeps?](#how-is-bot-land-different-from-other-automation-games-like-screeps)
  - [How is it fair that defenders have so many more bots than attackers?](#how-is-it-fair-that-defenders-have-so-many-more-bots-than-attackers)
+ - [Have you thought about targeting the education sector with Bot Land?](#have-you-thought-about-targeting-the-education-sector-with-bot-land)
 
 # Stream
  - [What are you doing on-stream?](#what-are-you-doing-on-stream)
@@ -111,6 +112,12 @@ Comparing it directly to Screeps: Bot Land is free-to-play and is in the strateg
 There are a few things to consider here:
  * Defenders generally have an advantage in numbers, but attackers have the advantage of *knowledge* since they can inspect enemy bots by clicking them. By doing that, they can react to what a defender has done since the attacker is the only active player in the game. This means that it's much easier to exploit defense AI than it is to exploit attack AI.
  * Attackers get a total of three phases to try to win, and damage persists between phases, so the *total* number of bots that an attacker gets isn't usually *too far* away from the number that defenders get.
+
+## Have you thought about targeting the education sector with Bot Land?
+I've always wanted Bot Land to be enjoyed as a game first rather than for its potentially educational content. I see this in the same way that I see Minecraft; it was a game first that later had applications in education. For Bot Land to be primarily an educational product, I would need to spend a lot more time focusing on:
+ * Debugging code
+ * The teaching aspect
+ * Marketing toward educators/students
 
 # Stream answers
 
