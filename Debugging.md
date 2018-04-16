@@ -1,5 +1,3 @@
-# Debugging
-
 ## Table of Contents
 
 - [debugLog](#debuglog)
