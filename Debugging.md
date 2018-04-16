@@ -28,8 +28,8 @@ There are several caveats to using this function:
 * When concatenating strings, each string is capped to a maximum length of 50 characters. After 50 characters, you’ll see some kind of truncation message in the string itself if you log it. Example code below:
 
 ```js
-stringA = ‘This is a 35-character-long string.’;
-stringB = ‘This is a 35-character-long string.’;
+stringA = 'This is a 35-character-long string.';
+stringB = 'This is a 35-character-long string.';
 stringC = stringA + stringB;
 debugLog(stringC); // [debugLog] This is a 35-character-long string.This is a 35-ch(truncated: max length is 50 chars)
 ```
