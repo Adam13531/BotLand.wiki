@@ -27,6 +27,8 @@
 
 **[Hardware](/Adam13531/BotLand/wiki/Hardware)**
 
+**[Debugging](/Adam13531/BotLand/wiki/Debugging)**
+
 # Miscellaneous
 
 **[Adam13531's stream](https://www.twitch.tv/adam13531)**
