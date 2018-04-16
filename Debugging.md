@@ -2,7 +2,7 @@
 
 ## Table of Contents
 
-- [debugLog](#debugLog)
+- [debugLog](#debuglog)
 
 ## debugLog
 
