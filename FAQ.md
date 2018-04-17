@@ -220,6 +220,7 @@ I live in the Greater Seattle Area.
 * The rainbow-y circle that you may see some of the time is [ShareX](https://getsharex.com/). I use this for capturing screenshots, recording GIFs, picking colors, measuring pixels on the screen, etc.
 * The keyboard shortcuts that show up on the bottom of the stream are from [Carnac](http://carnackeys.com/). I tried to make these as subtle as possible, so I had to build my own custom version of it.
 * The purple "N" icon that you see belongs to [OneNote](https://www.onenote.com/). It's what I use for taking formatted notes so that they synchronize between all of my devices.
+* The plain white icon that you see is from [TC](https://gettc.xyz/), a chat program for Twitch. I started using this because I wanted a certain feature set out of regular Twitch chat, but the new pop-out doesn't allow for some of the things I expect (moderation tools, seeing account age, etc.).
 
 ## How can _I_ get started on programming?
 
