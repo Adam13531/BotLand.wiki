@@ -8,7 +8,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [How long have you been working on Bot Land?](#how-long-have-you-been-working-on-bot-land)
  - [Do you plan on making money with Bot Land? How?](#do-you-plan-on-making-money-with-bot-land-how)
  - [How many people are working on Bot Land?](#how-many-people-are-working-on-bot-land)
- - [When will the game be out?](#when-will-the-game-be-out)
+ - [When will the game be released?](#when-will-the-game-be-released)
  - [Does the game work on mobile/phone/tablet? Is there an app?](#does-the-game-work-on-mobilephonetablet-is-there-an-app)
  - [What is your marketing plan?](#what-is-your-marketing-plan)
  - [How is Bot Land different from other automation games like Screeps?](#how-is-bot-land-different-from-other-automation-games-like-screeps)
@@ -85,8 +85,8 @@ Yes. Bot Land will be a free-to-play (but not pay-to-win) game. You can find out
 
 Check out the [credits](/Adam13531/BotLand/wiki/Bot-Land-credits) page.
 
-## When will the game be out?
-Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in late 2018.
+## When will the game be released?
+Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in late 2018 or very early 2019.
 
 ## Does the game work on mobile/phone/tablet? Is there an app?
 At the time of writing (3/27/18), [the game](https://play.bot.land/) will _load_ on mobile, but many things will be rendered in such a way that they're unusable. The biggest goal from now until about June is getting all of the different screens to work well on devices with small screen sizes.
