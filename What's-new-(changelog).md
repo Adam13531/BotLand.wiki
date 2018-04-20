@@ -1,5 +1,26 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.22 (April 20th, 2018)
+In general: make Blueprint Editor slightly more mobile-friendly and fix lots of bugs.
+
+* The Blueprint Editor's bot/script tabs at the bottom left now work! Note that the Blueprint Editor itself is not totally functional on mobile yet even though it's probably about 80-90% of the way there.
+* Add the debugLog function that users have access to. This is both a Blockly block (find it in Snippets → Advanced → Debug log) and a JavaScript API. This simply logs to your browser's console when in Test Mode. Find out more [here](https://goo.gl/dUWJdG).
+* Add a "script placeholder" page that shows up when a bot has no script assigned. On this screen, you can choose an existing script or create a new one.
+* Change how you pick hardware levels. Previously, the drop targets would always appear in the last empty slot of your loadout. Now, they appear as an overlay so that the levels are always in the same locations. The styling is not final.
+* Finally fix Edge issues where you couldn't log in at all on Edge.
+* Fix sound bug. There was a bug where you could hear blips of sound or music right around the time you'd log in even though you had them set to mute.
+* Finally warn viewers that switching from Blockly to JavaScript can be destructive.
+* [Fix "too many requests" bug](/Adam13531/BotLand/issues/184)
+* [Fix a bug where clicking in the Match Results background would start another match](/Adam13531/BotLand/issues/178)
+* [The JavaScript editor no longer has a white background](/Adam13531/BotLand/issues/93)
+* Fix bug in BlueprintSelector where clicking it would sometimes enter Edit Mode even when that should have been impossible.
+* Remove some unnecessary logging that was clogging the console.
+* Fix bug around changing scripts. If you made a new blueprint and then tried doing basically anything with the script (e.g. selecting/making a new one), it would prompt you to see if you have unsaved changes.
+* Switch to Script view on certain actions. Creating a new script or duplicating a script will put you into the Script view since you most likely will want to modify the script after you've done those actions.
+* Polish TextEdit a bit. I now highlight all of its contents when you click it, and I changed the highlight color to make it more visible.
+* Style Edit Blueprint background. It now looks like a circuitboard instead of a solid color.
+* Color WebGL background according to the Arena. I hard-coded a mint-green color as opposed to a gray color for now. Eventually, this would change based on the Arena tileset.
+
 # Client version 0.2.21 (April 11th, 2018)
 In general: fix major bug.
 * There was a bug where you would silently lose any defense blueprints or scripts that you made/altered when you toggled to Full Test Mode.
