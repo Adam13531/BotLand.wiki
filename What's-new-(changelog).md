@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.23 (April 23rd, 2018)
+In general: fix a bug and add minor UI.
+* Fix bug around debugLog. When in Full Test Mode, debugLog wouldn't print anything.
+* When in the Blueprint Editor on mobile, the blueprint name and the script now show. Tapping the script will bring you into editing it.
+
 # Client version 0.2.22 (April 20th, 2018)
 In general: make Blueprint Editor slightly more mobile-friendly and fix lots of bugs.
 
