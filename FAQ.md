@@ -41,6 +41,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [How can _I_ get started on programming?](#how-can-i-get-started-on-programming)
  - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
  - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
+ - [If you could start making Bot Land again from scratch, what changes would you make to your stack?](#if-you-could-start-making-bot-land-again-from-scratch-what-changes-would-you-make-to-your-stack)
 
 # Game answers
 
@@ -238,3 +239,16 @@ For TypeScript, it's mostly just that I've never used it before and didn't want 
 For Docker, I think the original reason for not using it was probably not great (something about saving money or needing the images to always be available (this was before AWS had ECS)). Now, the reason I'm not using it is that I don't want to put in the time just yet. Perhaps some day, if Bot Land is successful, it will be powered by Docker, but until then I'm going to stick with Ansible for provisioning.
 
 In general, these kinds of questions boil down to prioritization and cost vs. benefit, and I usually just haven't prioritized these things enough.
+
+## If you could start making Bot Land again from scratch, what changes would you make to your stack?
+
+I think I would give the following things a shot:
+* TypeScript.
+* No Gulp whatsoever.
+* I may have tried Visual Studio Code as my main editor.
+* I may also have given [PhaserJS](http://phaser.io/) another shot.
+* I may have tried using a game engine; there are certainly pros/cons here.
+* Continuous integration and deploy from an earlier point in development.
+* More automated tests.
+
+In general, it's not that I'm unhappy with the stack that I've chosen, and I haven't exactly painted myself into a corner, but certain decisions are easier to apply after you've already made a bunch of progress. For example, [the design of Bot Land changed](https://www.youtube.com/watch?v=HesjCjbWzMo) enough over the course of development where I had to throw out large chunks of code (and test code), so it made me less inclined to write more test code in case I threw that out too.
