@@ -1,5 +1,22 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.24 (May 1st, 2018)
+In general: get Edit Defense working on mobile and fix a bunch of bugs.
+* Get Edit Defense and Test Defense working on mobile.
+* Improve cosmetics inventory styling on mobile. 
+  * All three buttons (back, randomize location, equip all) are in the "main" content area instead of being in three different locations.
+  * The equip all button equips based on which item is selected. Previously, it showed on each equipped item.
+  * You can now remove cosmetic items on mobile by tapping the red "remove" button that appears on any equipped item.
+* Add button to show/hide Blockly toolbox. There's a bug around this right now where the button itself sometimes gets hidden.
+* Add a way to rename scripts on mobile. This has to use window.prompt instead of a TextEdit because of space constraints.
+* Add "no script assigned" option to dropdown. The only way you could ever go from having a script to not having a script before this change was to delete the script that you were using.
+* [Fix bug around converting Blockly to JavaScript](/Adam13531/BotLand/issues/202).
+* [Fix bug around surviving bots not being removed in Full Test Mode](/Adam13531/BotLand/issues/201).
+* Fix a weird bug around "ghost clicks" where you would sometimes tap the "edit blueprint" button on mobile and it would go directly into editing your hardware for that blueprint.
+* Autofocus JavaScript code input.
+* Add an internal way to track code timeouts for bots (just letting players know that I'm keeping an eye on things).
+* Set JavaScript code input cursor to the top of the page rather than the bottom.
+
 # Client version 0.2.23 (April 23rd, 2018)
 In general: fix a bug and add minor UI.
 * Fix bug around debugLog. When in Full Test Mode, debugLog wouldn't print anything.
