@@ -1,5 +1,13 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.25 (May 4th, 2018)
+In general: fix bugs.
+* Finally updated Node to 8.11.1. Hopefully this reduces the frequency of CODE_TIMEOUT_HIT messages that you see when attacking *other* players (not when attacking yourself).
+* Started working on the Edit Avatar page on mobile. It's not finished, and as a result, the desktop version is unpolished (e.g. no margins).
+* Fix bug around hidden close button. The close button for the mobile hardware inventory on the Edit Blueprint page was positioned incorrectly.
+* Fix bug where you couldn't exit a view on mobile. In the script-placeholder page (where you don't have a script assigned), there was no way on mobile to exit the screen because the overlay was covering the button.
+* Fix bug around Blockly toolbox visibility button. There was a problem where the button would be hidden when you opened a category, but nothing would show it again when you chose a block from that category.
+
 # Client version 0.2.24 (May 1st, 2018)
 In general: get Edit Defense working on mobile and fix a bunch of bugs.
 * Get Edit Defense and Test Defense working on mobile.
