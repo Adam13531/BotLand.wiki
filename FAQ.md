@@ -39,6 +39,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
 # Technical
  - [What program are you using for ____? (i.e. "what's that in the taskbar?")](#what-program-are-you-using-for-____-ie-whats-that-in-the-taskbar)
  - [How can _I_ get started on programming?](#how-can-i-get-started-on-programming)
+ - [How can _I_ get faster at typing or using shortcuts?](#how-can-i-get-faster-at-typing-or-using-shortcuts)
  - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
  - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
  - [If you could start making Bot Land again from scratch, what changes would you make to your stack?](#if-you-could-start-making-bot-land-again-from-scratch-what-changes-would-you-make-to-your-stack)
@@ -227,6 +228,14 @@ I live in the Greater Seattle Area.
 ## How can _I_ get started on programming?
 
 I wrote a bunch of notes and put them [here](https://share.bot.land/learncoding.pdf). There aren't many specifics in there, but I find that it's good information for any new programmer to read through.
+
+## How can _I_ get faster at typing or using shortcuts?
+
+For _typing_ advice specifically, I wrote my advice [here](https://github.com/Adam13531/StreamResources/wiki/FAQ#how-do-i-learn-how-to-type-faster).
+
+For learning shortcuts/hotkeys, there are two things that I advise:
+ * **Discovering** which hotkeys exist: it's difficult to use something if you don't know it even exists! I suggest hunting through menus or keybindings files/settings to figure out which commands are even available to you. I've found some interesting ones from time to time here, e.g. in Sublime, you can select a bunch of lines and prune out duplicate values using Edit → Permute Lines → Unique. I wouldn't have known _that_ I could even use that unless I was searching through menus for it. Something like [CheatSheet](https://cheatsheetapp.com/CheatSheet/) may help for this, although I haven't used it.
+ * **Incorporating** them into your workflow: now that you know something like Permute Lines exists, you need to figure out when to use it. There are a couple of ways to help you with this. One is to try to analyze where you're spending most of your time. For example, if you find yourself duplicating lines by copy/pasting them, perhaps you could write in a note somewhere "find a hotkey for duplicating lines". The second technique is to just stop using the mouse completely for a day (or at least drastically reduce usage). This will force you to find a keyboard-based solution for what you're trying to accomplish.
 
 ## What's the TODO list plug-in for Sublime?
 The TODO list plug-in is called [PlainTasks](https://packagecontrol.io/packages/PlainTasks). The commenting plug-in is [DocBlockr](https://packagecontrol.io/packages/DocBlockr). I wrote a blog post on Sublime plug-ins [here](https://blog.bot.land/2015/10/my-sublime-environment/).
