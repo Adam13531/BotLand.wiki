@@ -1,5 +1,24 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.26 (May 11th, 2018)
+In general: bug fixes, balance changes, and minor UI improvements.
+* Increase power of attackers at defender levels 3 and 4. Each level now gives attackers one more possible bot to place.
+* Add entry to battle log when you can upgrade. The entry will always appear at the top of the log, that way it's obvious when you can upgrade without having to edit your defense.
+* Improve cosmetics-related functionality/looks. There is now a randomize-all button for cosmetics on both Avatar and Edit Blueprint pages for mobile and desktop. There are individual randomize buttons.
+* Allow equipping by clicking on desktop. This is for cosmetics inventories so that it matches how you can equip an item on mobile.
+* I finally have a way to ban (and unban) you, so don't be unruly!
+* Tighten rate limits on all requests. Previously, you could send 10 requests per second and burst up to 15. I think this was too high, so I'm setting it to 5 r/s with a burst to 10. If you see any problems as a result of this, please let me know.
+* Hide context bar when starting match. Note that I only hide it specifically when you had a blueprint selected. If you had an entity selected (e.g. a bot, chip, or CPU), it will still show; the thought process behind this is that you had to specifically click for it show on an entity.
+* Fix bug around Full Test Mode and upgrading. When you upgrade, your computer can get bigger (and the CPU can move), but Full Test Mode was using the un-upgraded computer for the sake of placement, so you would get an error if you tried commencing a Full Test after placing bots according to the new dimensions.
+* Show placeholder Twitch status on Login page to indicate whether Adam13531 is live.
+* Change the "kill 10 enemies using charge with Melee" mission. I converted it into just "charge 50 times with Melee" to make it easier. Thus, anyone who already had this mission will have progress toward the new mission when this change takes place.
+* Change Twitch link to Twitter link when the Account Servers are offline.
+* Embed newbie scripting video instead of having it always open in a new window.
+* Style Blockly toggle-toolbox button correctly. It used to be a floating round button whereas now it's "attached" to the toolbox.
+* Show script name on desktop Edit Blueprint page. Originally, we used to show the EditScript header even when looking at the "bot" half of the page, so we didn't need this.
+* Change how clicking PhaseProgress works. Previously, if you had finished a game in fewer than three phases and you clicked a phase that didn't have data, it would take you back to "placement mode" even though the match was already done. Now, it will toggle the visibility of the match results.
+* Include client version in bug reports.
+
 # Client version 0.2.25 (May 4th, 2018)
 In general: fix bugs.
 * Finally updated Node to 8.11.1. Hopefully this reduces the frequency of CODE_TIMEOUT_HIT messages that you see when attacking *other* players (not when attacking yourself).
