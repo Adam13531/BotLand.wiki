@@ -1,4 +1,4 @@
-[Adam](twitch.tv/Adam13531) founded Xtonomous LLC with Ian Smith, who was originally working as a game designer for Bot Land until August 2016. He left the company due to time constraints.
+[Adam](https://twitch.tv/Adam13531) founded Xtonomous LLC with Ian Smith, who was originally working as a game designer for Bot Land until August 2016. He left the company due to time constraints.
 
 Listed below are the contractors to work on Bot Land over the years. Please reach out to them if you're in need of their services!
 
