@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.27 (May 18th, 2018)
+In general: improve error handling and Avatar page.
+* Code timeouts now kill bots. There's no real indication that this is why they're dying unless you open the console. I increased the time it takes for this to happen from 15ms to 25ms, so they should be less frequent than before (which was already happening only once every 80 simulations or so).
+* Finish Avatar page for mobile/desktop styling. There shouldn't be any major changes here, just some minor final stuff.
+* Error handling on the client got much better. Many actions that produce errors should now be clearer and only spawn an error dialog once. This fixes bugs [131](/Adam13531/BotLand/issues/131) and [177](/Adam13531/BotLand/issues/177).
+* Show the email-verification dialog as a warning before the 3-day limit on verification. If you log in before the 2-day mark, it will pop up at exactly the 2-day mark. Any time between 2 and 3 days will spawn as soon as you login.
+* [Fix issue where volume levels weren't being respected](/Adam13531/BotLand/issues/217)
+* Hide email addresses by default in the email-verification dialog that shows up (and allow users to press a button to show it). This feature is intended for streamers.
+
 # Client version 0.2.26 (May 11th, 2018)
 In general: bug fixes, balance changes, and minor UI improvements.
 * Increase power of attackers at defender levels 3 and 4. Each level now gives attackers one more possible bot to place.
