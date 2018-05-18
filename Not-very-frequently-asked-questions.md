@@ -1,3 +1,19 @@
+# How does "blind firing" work against cloaked units?
+"Blind firing" is a property of directional attacks that allows you to hit a cloaked target even if you can't see that target. For example, if you are just above a cloaked bot and you call `fireLasers('down');`, your Lasers will indeed hit that cloaked bot. Likewise, calling `melee('down');` would also hit that bot.
+
+Neither case will *decloak* the target though. The only way to decloak an enemy is to try moving into it. Lighting it on fire will only make it visible (while it's on fire) rather than decloaking the enemy.
+
+For a very unusual edge-case scenario, suppose you have this situation:
+
+![Cloaked bot before CPU](https://i.imgur.com/01XVFUb.png)
+
+Here, we see the bot on the left is punching a cloaked bot even though it called `melee()` with no specific direction provided. What's *really* happening is this:
+
+1. The bot on the left sees the CPU two tiles away from it.
+2. Having Melee grants the Charge ability, which lets you move and punch at the same time if the target is two tiles away from you in a single direction. This means that the bot does have a valid target for Melee.
+3. When you call the `melee` API, it will resolve to `melee('right');` since it can see the CPU even though it can't see the bot between the two of you.
+4. Calling `melee('right');` is blind-firing Melee and will hit whatever is to your right, which in this case is the cloaked bot.
+
 # Have you thought about adding a script market to Bot Land?
 (keywords: auction, buy, sell)
 
