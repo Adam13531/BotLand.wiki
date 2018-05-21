@@ -1,3 +1,20 @@
+# How do Thrusters work in Bot Land?
+
+There's been a lot of confusion around how Thrusters work in the game since their in-game description is "Passively lowers post-movement cooldown". Here's an example of how it works: 
+
+- Imagine that every bot runs its code once every 100 ms (this isn't how it works, but just imagine it).
+- That means Bot A gets a turn at time 0 ms, then again at 100 ms, again at 200 ms, etc.
+- If Bot A equips Thrusters and does anything *other than* move, it'll still follow that timeline.
+- If Bot A equips Thrusters and moves, the next cooldown will be X% faster.
+
+Here's a sample timeline following the above rules and showing how Thrusters affect your cooldown:
+
+- Time 0: fire lasers
+- Time 100: move right
+- Time 160: fire lasers
+- Time 260: move left
+- Time 320: fire missiles
+
 # How does "blind firing" work against cloaked units?
 "Blind firing" is a property of directional attacks that allows you to hit a cloaked target even if you can't see that target. For example, if you are just above a cloaked bot and you call `fireLasers('down');`, your Lasers will indeed hit that cloaked bot. Likewise, calling `melee('down');` would also hit that bot.
 
