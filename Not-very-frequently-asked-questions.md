@@ -7,7 +7,7 @@ The reason why you don't win as an attacker as soon as you destroy all enemy bot
 * Running out of execution time on the underlying server
 * Bad AI - you killed their bots, but then you never make it to the CPU
 
-I consider those scenarios to be wins for the defender because the defender *did* successfully protect their CPU!
+I consider those scenarios to be wins for the defender because the defender *did* successfully protect their CPU! In general, if you manage to kill all of the defender's bots, you *should* win, but it's not a guarantee.
 
 # How do Thrusters work in Bot Land?
 
