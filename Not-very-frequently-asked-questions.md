@@ -1,3 +1,14 @@
+# Why doesn't the attacker win by destroying all defender bots (instead of being forced to take down the CPU)?
+The reason why you don't win as an attacker as soon as you destroy all enemy bots is because there are still ways for you to *lose*, e.g.:
+
+* Being on fire and dying to the fire damage
+* Moving into a landmine and blowing up
+* Having artillery that's still in the air that was shot by a defender bot that's now dead
+* Running out of execution time on the underlying server
+* Bad AI - you killed their bots, but then you never make it to the CPU
+
+I consider those scenarios to be wins for the defender because the defender *did* successfully protect their CPU!
+
 # How do Thrusters work in Bot Land?
 
 There's been a lot of confusion around how Thrusters work in the game since their in-game description is "Passively lowers post-movement cooldown". Here's an example of how it works: 
