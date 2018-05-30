@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.29 (May 30th, 2018) (skipped 0.2.28)
+In general: improve experience (these 5 items are all over the place).
+* Completely change how code timeouts work. Having a single bot execute code for too long is not grounds for killing them any longer. Instead, your player as a whole gets 40 ms per bot to execute, and if you exceed that value by too much, all of your bots will stop executing code. These limits are set high enough that no player should ever run into these unless they're trying to hit them or they accidentally coded an infinite loop or something.
+* Improve the store items and preview. They're not finished, but they look better than they used to (text shouldn't be overlapping like crazy).
+* Buff AccelerationMissiles. Decreased their initial cooldown from 2.0 to 1.7. This means that instead of firing 10 missiles in 10.6 turns, it now fires 10 missiles in 8.6 turns. This is as opposed to regular Missiles that fire 10 missiles in 10 turns.
+* Hopefully sped up logging in. There used to be 10 calls to the server, and now there are only 3.
+* Players are now added to the Matchmaker just by logging in, rather than having to attack another player (this takes up to 5 minutes after you've logged in to work).
+
+
 # Client version 0.2.27 (May 18th, 2018)
 In general: improve error handling and Avatar page.
 * Code timeouts now kill bots. There's no real indication that this is why they're dying unless you open the console. I increased the time it takes for this to happen from 15ms to 25ms, so they should be less frequent than before (which was already happening only once every 80 simulations or so).
