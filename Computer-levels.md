@@ -1,8 +1,6 @@
-# Computer levels
-
 You can find more informations regarding computer levels, upgrading a computer, incentive to upgrade, etc. in the [Bot Land Indirect PvP Design document](https://docs.google.com/document/d/1mrd49PH4w2mRt_v87N1sUZL5_RFzcI31H_Qn44ypQHk/edit#heading=h.bm58ryal8309).
 
-## Hardware
+# Hardware
 
 __*Please note that these values may be incorrect or outdated due to balance changes in Bot Land.*__
 
