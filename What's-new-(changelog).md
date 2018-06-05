@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.30 (June 4th, 2018)
+In general: fixed two major bugs.
+* [Fix bug around Glicko scores](/Adam13531/BotLand/issues/154). This was the painful Glicko bug that I just never addressed for the longest time. The solution I decided on is this: if a match would cause your Glicko rating to change in an unexpected way (e.g. you win, but your displayed rating still drops), I instead freeze your displayed rating and adjust your deviation so that the numbers still work out.
+* Fix hard-timeout exploit. If you attacked a defender in such a way that you let them burn through their time, you could trivially easily defeat them. Now, defenders minimally get 990 ms of execution time before fizzling out, meaning that on average, they should be able to simulate all 3000 turns allowed in a game by themselves.
+
 # Client version 0.2.29 (May 30th, 2018) (skipped 0.2.28)
 In general: improve experience (these 5 items are all over the place).
 * Completely change how code timeouts work. Having a single bot execute code for too long is not grounds for killing them any longer. Instead, your player as a whole gets 40 ms per bot to execute, and if you exceed that value by too much, all of your bots will stop executing code. These limits are set high enough that no player should ever run into these unless they're trying to hit them or they accidentally coded an infinite loop or something.
