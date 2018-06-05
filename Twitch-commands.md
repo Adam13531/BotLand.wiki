@@ -65,7 +65,6 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!hacker` | Links to a dank meme. |
 | `!adamscodejourney` | Gives the user a quick summary of how Adam came to the point he is at today. |
 | `!ophog` | Links to Adam's previous game. |
-| `!learnpython` | Adam's note about Python. |
 | `!adamart` | Links to [the vod](https://www.twitch.tv/adam13531/v/62661220) of the creation of AdamArt. |
 | `!learnnode` | Adam's note about Node.js. |
 | `!unity` | Read up on Adam's Unity notes - Because no life is complete without having read these. |
