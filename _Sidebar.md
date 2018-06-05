@@ -2,7 +2,7 @@
 
 **[Home](/Adam13531/BotLand/wiki)**
 
-**[What is Bot Land?](https://www.youtube.com/watch?v=ZH2zoDOjIwE)**
+**[What is Bot Land?](https://www.youtube.com/watch?v=BLk683YK-tM)**
 
 # Bot Land
 
