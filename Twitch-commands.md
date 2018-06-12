@@ -95,4 +95,4 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!boatland` | | Links to Boat Land.|
 | `!thisisfine` | | Links to a cartoon Adam is a bit too fond of.|
 | `!quote` | `[number]` | Random quote without argument. Otherwise, provides that particular quote.|
-| `!undertow` | | I composed a piece for piano and a few people expressed interest in [the sheet music](http://up.oenx.net/undertow.pdf). (if you want to hear my terrible performance, check out [this video](https://www.youtube.com/watch?v=GiQpYf0DRv8)) |
+| `!undertow` | | I composed a piece for piano and a few people expressed interest in [the sheet music](https://share.bot.land/undertow.pdf). (if you want to hear my terrible performance, check out [this video](https://www.youtube.com/watch?v=GiQpYf0DRv8)) |
