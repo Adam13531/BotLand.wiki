@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.35 (June 17th, 2018) (skipped some versions)
+In general: 😡🤜⌨
+* Fix gaping security flaw.
+
 # Client version 0.2.30 (June 4th, 2018)
 In general: fixed two major bugs.
 * [Fix bug around Glicko scores](/Adam13531/BotLand/issues/154). This was the painful Glicko bug that I just never addressed for the longest time. The solution I decided on is this: if a match would cause your Glicko rating to change in an unexpected way (e.g. you win, but your displayed rating still drops), I instead freeze your displayed rating and adjust your deviation so that the numbers still work out.
