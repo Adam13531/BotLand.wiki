@@ -2,7 +2,7 @@ This page details what's new in each version of Bot Land.
 
 # Client version 0.2.35 (June 17th, 2018) (skipped some versions)
 In general: 😡🤜⌨
-* Fix gaping security flaw.
+* Fix gaping security flaw. Note: this flaw, if leveraged, would have allowed people to ban arbitrary users or delete ongoing games. It would not have allowed users to get access to personal information (of which I really only have your email address anyway). As far as I know, this flaw was never exploited.
 
 # Client version 0.2.30 (June 4th, 2018)
 In general: fixed two major bugs.
