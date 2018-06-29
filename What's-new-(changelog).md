@@ -1,6 +1,6 @@
 This page details what's new in each version of Bot Land.
 
-# Client version 0.2.40 (June 29th, 2018) (skipped some versions)
+# Client version 0.2.39 (June 29th, 2018) (skipped some versions)
 In general: RANKINGS AND LEAGUES!
 * [Rankings and leagues](https://goo.gl/FZiSXJ) are now done! The high level description of this is as follows:
   * A season automatically starts every month.
