@@ -1,5 +1,18 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.40 (June 29th, 2018) (skipped some versions)
+In general: RANKINGS AND LEAGUES!
+* [Rankings and leagues](https://goo.gl/FZiSXJ) are now done! The high level description of this is as follows:
+  * A season automatically starts every month.
+  * You have to play 10 placement matches to get a rating/league assigned to you. These are split into attack/defense matches, so it's possible to just get a league as an attacker, for example.
+  * If you're in the top 200 players, you'll see your absolute rank directly in the game.
+  * You can see your rating/league information by clicking or tapping the red/blue flags on the landing page (right after logging in).
+* Buff Regen and Landmines
+  * Landmines are buffed from 500 to 600 damage.
+  * Regen is buffed from 5/15/30 to 10/25/50.
+* Styled the landing page a little differently to accommodate the rating bars.
+* Increase minimum defender hard timeout from 990ms to 1170ms. This should fix defenses that are very "turtly" (e.g. Nomad's defense) so that they don't get stuck in a 1v9 scenario where they can't move.
+
 # Client version 0.2.35 (June 17th, 2018) (skipped some versions)
 In general: 😡🤜⌨
 * Fix gaping security flaw. Note: this flaw, if leveraged, would have allowed people to ban arbitrary users or delete ongoing games. It would not have allowed users to get access to personal information (of which I really only have your email address anyway). As far as I know, this flaw was never exploited.
