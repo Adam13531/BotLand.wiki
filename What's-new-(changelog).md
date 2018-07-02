@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.41 (July 2nd, 2018)
+In general: fix a bug.
+* Fixed a bug where your lowest and highest ratings ever achieved during a season were not being tracked correctly. This information is never shown to the player as of now, but maybe some day it will be, so I'd like it to be accurate.
+
 # Client version 0.2.39 (June 29th, 2018) (skipped some versions)
 In general: RANKINGS AND LEAGUES!
 * [Rankings and leagues](https://goo.gl/FZiSXJ) are now done! The high level description of this is as follows:
