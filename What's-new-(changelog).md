@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.42 (July 3rd, 2018)
+In general: fix another bug.
+* Fixed a bug where Full Test Mode wouldn't allow the match results to show.
+
 # Client version 0.2.41 (July 2nd, 2018)
 In general: fix a bug.
 * Fixed a bug where your lowest and highest ratings ever achieved during a season were not being tracked correctly. This information is never shown to the player as of now, but maybe some day it will be, so I'd like it to be accurate.
