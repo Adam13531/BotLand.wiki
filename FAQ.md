@@ -167,7 +167,7 @@ You're not going to like [this answer](http://share.bot.land/age/)!
 
 ## How long have you been coding for? How did you get started with programming?
 
-I started out as a hobbyist probably around the age of 13. After coding as a hobby for a while, I started taking classes, went to college, got some professional jobs, then quit to work full-time on Bot Land.
+I started out as a hobbyist probably around the age of 13. After coding as a hobby for a while, I started taking classes, went to college (got a bachelor's degree), got some professional jobs, then quit to work full-time on Bot Land.
 
 ## What is that keyboard? Why are you using it?
 I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/accessories/en-us/products/keyboards/natural-ergonomic-keyboard-4000/b2m-00012). It's curved like that so that your wrists are positioned more naturally which should cause less strain.
