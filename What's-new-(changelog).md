@@ -1,5 +1,8 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.44 (August 1st, 2018)
+In general: fix tremendous server instability.
+
 # Client version 0.2.43 (August 1st, 2018)
 In general: fix bug preventing seasons from resetting.
 * The game is very temperamental right now, so you'll probably get a lot of errors.
