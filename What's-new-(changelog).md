@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.43 (August 1st, 2018)
+In general: fix bug preventing seasons from resetting.
+* The game is very temperamental right now, so you'll probably get a lot of errors.
+
 # Client version 0.2.42 (July 3rd, 2018)
 In general: fix another bug.
 * Fixed a bug where Full Test Mode wouldn't allow the match results to show.
