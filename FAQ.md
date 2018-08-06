@@ -251,6 +251,7 @@ I think I would give the following things a shot:
 * TypeScript.
 * No Gulp whatsoever.
 * I may have tried Visual Studio Code as my main editor.
+* I would probably have used a proper ORM.
 * I may also have given [PhaserJS](http://phaser.io/) another shot.
 * I may have tried using a game engine; there are certainly pros/cons here.
 * Continuous integration and deploy from an earlier point in development.
