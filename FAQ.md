@@ -220,6 +220,7 @@ I live in the Greater Seattle Area.
 * The keyboard shortcuts that show up on the bottom of the stream are from [Carnac](http://carnackeys.com/). I tried to make these as subtle as possible, so I had to build my own custom version of it.
 * The purple "N" icon that you see belongs to [OneNote](https://www.onenote.com/). It's what I use for taking formatted notes so that they synchronize between all of my devices.
 * Adam uses [YaTA](https://yata.now.sh/) for Twitch chat, which is hosted in a Chrome window usually. YaTA was made by our very own [HiDeoo](https://github.com/HiDeoo).
+* The orange-ish pepper that you see is from [FruityLoops](https://www.image-line.com/flstudio/). I rarely use this program, but when I do it's for music creation.
 
 ## How can _I_ get started on programming?
 
