@@ -214,7 +214,7 @@ I live in the Greater Seattle Area.
   * The MySQL command line that I use is [mycli](https://github.com/dbcli/mycli).
 * The lock icon that you see in the taskbar is KeePass ([main page](http://keepass.info/)). I use it for creating and storing passwords.
 * The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.org/)). I use this to run a Linux machine almost solely for the purpose of provisioning AWS VMs via Ansible (which only runs on Linux).
-* For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/) (this is *not* SVN). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise. Note (11/6/17): I have to use [WinMerge](http://winmerge.org/) for diffs thanks to a Windows update slowing down TortoiseGitMerge. ☹️
+* For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/) (this is *not* SVN). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise.
 * The black circle is for [OBS](https://obsproject.com/). I use this for streaming.
 * The rainbow-y circle that you may see some of the time is [ShareX](https://getsharex.com/). I use this for capturing screenshots, recording GIFs, picking colors, measuring pixels on the screen, etc.
 * The keyboard shortcuts that show up on the bottom of the stream are from [Carnac](http://carnackeys.com/). I tried to make these as subtle as possible, so I had to build my own custom version of it.
