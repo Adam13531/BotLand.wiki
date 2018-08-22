@@ -89,6 +89,8 @@ If there is a cloaked enemy to your right and you call `canMove('right')`, it wi
 
 ## Terminators
 
+_To find out_ what _terminators are, read [this](#terminology)._
+
 ### Movement
 
 ---
