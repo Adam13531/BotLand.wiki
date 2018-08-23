@@ -1,5 +1,31 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.47 (August 23rd, 2018)
+In general: UI improvements / GDPR / QoL fixes.
+
+* Big changes
+  * Overhaul the process of equipping hardware. Previously, you would drag hardware from your inventory onto static level selectors, and if possible, the hardware would get added to your loadout. This made it difficult to replace hardware, and it was unclear that you could change levels. Now, most scenarios (adding/removing/replacing) should take one action from the user. There's also a new feature when you try over-equipping hardware where you can choose which slots to remove.
+  * Add GDPR stuff
+    * You can now change your username once every 60 days.
+    * You can change your email address.
+    * You can delete your account.
+    * Updated privacy policy and EULA.
+  * The browser back/forward buttons now work!
+* Quality-of-life changes
+  * Exiting Full Test Mode no longer puts you in Quick Test Mode; it takes you back to editing your defense.
+  * Saving your defense will bring you back to the News screen on success rather than popping up a dialog and then leaving you on the Edit Defense page.
+  * Allow saving from the "unsaved changes" dialog. Previously, the only options were "discard" and "cancel". Now, there's a "save" option.
+  * You can now edit/create blueprints from Quick Test Mode.
+  * Increase scripting limits
+    * JavaScript maximum increased from 10k chars to 15k.
+    * Blockly maximum increased from 30k to 45k.
+  * Move the "change password" dialog from Login to Settings.
+* Remove Google Analytics (even in production). I did this because I was too lazy to properly inform users about the implications in the Privacy Policy, so it's just gone for now.
+* Bug fixes
+  * Fix bug where you couldn't activate your account if you had reset your password prior to verifying your email address.
+  * Fix bug around matchmaking between seasons. Previously, when in between seasons, the Matchmaker would always return the same player since it was trying to find the closest ranked match. However, the resulting match would be unranked because we were between seasons, so it would continually return that player over and over. This is fixed by telling the Matchmaker to force a random match when in between seasons.
+
+
 # Client version 0.2.45 (August 1st, 2018)
 In general: fix tremendous server instability.
 
