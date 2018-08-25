@@ -207,7 +207,7 @@ I live in the Greater Seattle Area.
 # Technical answers
 
 ## What program are you using for ____? (i.e. "what's that in the taskbar?")
-(keywords: IDE)
+(keywords: IDE, programs)
 
 * The text editor that I use is Sublime Text 3 ([main page](http://www.sublimetext.com/)).
 * The orange icon is Postman ([main page](https://www.getpostman.com/)). It's an application used for testing REST services.
@@ -220,8 +220,9 @@ I live in the Greater Seattle Area.
 * The rainbow-y circle that you may see some of the time is [ShareX](https://getsharex.com/). I use this for capturing screenshots, recording GIFs, picking colors, measuring pixels on the screen, etc.
 * The keyboard shortcuts that show up on the bottom of the stream are from [Carnac](http://carnackeys.com/). I tried to make these as subtle as possible, so I had to build my own custom version of it.
 * The purple "N" icon that you see belongs to [OneNote](https://www.onenote.com/). It's what I use for taking formatted notes so that they synchronize between all of my devices.
-* Adam uses [YaTA](https://yata.now.sh/) for Twitch chat, which is hosted in a Chrome window usually. YaTA was made by our very own [HiDeoo](https://github.com/HiDeoo).
+* I use [YaTA](https://yata.now.sh/) for Twitch chat, which is hosted in a Chrome window usually. YaTA was made by our very own [HiDeoo](https://github.com/HiDeoo).
 * The orange-ish pepper that you see is from [FruityLoops](https://www.image-line.com/flstudio/). I rarely use this program, but when I do it's for music creation.
+* You probably won't see an icon for this, but I use [AutoHotkey](https://www.autohotkey.com/) to automate Windows. Examples include: popping up the TortoiseGit commit dialog, resizing windows to fit next to the webcam, typing out "hot strings" (e.g. typing "`r" will turn into "→"). I'm happy to share most of these scripts with you!
 
 ## How can _I_ get started on programming?
 
