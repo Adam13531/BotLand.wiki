@@ -481,6 +481,7 @@ Returns the largest between multiple numbers.
 | `y` | The Bot's coordinate on the Y-Axis. | `integer` |
 | `arenaWidth` | The width of the Arena. | `integer` |
 | `arenaHeight` | The height of the Arena. | `integer` |
+| `array1`, `array2` | Special variables that can mutate arrays | `Array` |
 
 ## Built-in Aliases
 
