@@ -84,7 +84,7 @@ I started both the stream and the development of the game on the same day: Septe
 Yes. Bot Land will be a free-to-play (but not pay-to-win) game. You can find out more about this [here](https://share.bot.land/monetization.html).
 
 ## How many people are working on Bot Land?
-(keywords: "who did the artwork/music/UX/UI?")
+(keywords: "who did the artwork/music/UX/UI?", "are you working on this alone?")
 
 Check out the [credits](/Adam13531/BotLand/wiki/Bot-Land-credits) page.
 
