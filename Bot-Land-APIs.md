@@ -351,12 +351,6 @@ This returns an `entity` representing the closest enemy bot, or `null` if you ca
 
 ---
 
-##### `findClosestResource()`
-
-This returns an `entity` representing the closest resource, or `null` if you cannot sense one.
-
----
-
 ##### `canSense(entity)` or `canSenseEntity(entity)`
 
 Returns `true` if you can sense the target entity (meaning they’re within vision range and they’re not cloaked).
