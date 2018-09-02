@@ -2,7 +2,10 @@
 
 Listed below are the contractors to work on Bot Land over the years. Please reach out to them if you're in need of their services!
 
-Anything you don't see in this list (e.g. music, programming, current game design) was done by Adam.
+Adam's major areas of work include:
+ * Programming
+ * Game design
+ * Music
 
 ### Original game design
 Ian Smith
@@ -25,3 +28,6 @@ Logan Hayes, of [Dynamix Audio](https://www.dnmxaudio.com/) (and here's his [Sou
 
 ### [Game trailer](https://www.youtube.com/watch?v=ZoIeQp79LhY)
 Lemondrop ([YouTube](https://www.youtube.com/channel/UCHyhZuOR_zE4pLjmVJkmhkA), [Twitch](https://www.twitch.tv/lemondropped))
+
+### Code
+[HiDeoo](https://github.com/HiDeoo/)
