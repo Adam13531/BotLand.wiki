@@ -88,6 +88,15 @@ Yes. Bot Land will be a free-to-play (but not pay-to-win) game. You can find out
 
 Check out the [credits](/Adam13531/BotLand/wiki/Bot-Land-credits) page.
 
+Notes about HiDeoo's involvement specifically (since you'll often see HiDeoo in the stream!)
+  - Please don't treat HiDeoo as a point of contact for Bot Land. If you have bug reports, feedback, etc., HiDeoo *might* comment on them, but you should still post them either here on [GitHub](https://github.com/Adam13531/BotLand/issues) or on [Discord](https://discord.gg/botland).
+  - He will probably not stream (mostly because he wasn't streaming already, not because he's not allowed to stream Bot Land work)
+  - He will probably not join my stream as more than a viewer/chatter; I think conversations or collaborative work would be more efficient without being distracted by chat.
+  - I will not be discussing details about pay. I already have this policy for other contractors and the budget in general.
+  - HiDeoo will be working on various areas of the codebase. It will likely start with DevOps and front-end. Nothing is really "off-limits" though.
+  - We're not sure how long HiDeoo will be working on Bot Land (neither in terms of number of hours nor in total duration).
+  - This work started in early September, 2018. The codebase was ~72K lines of code (and ~22K lines of comments).
+
 ## When will the game be released?
 Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in late 2018 or very early 2019.
 
