@@ -1,5 +1,15 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.48 (September 5th, 2018)
+In general: the tutorial is back and better than ever!
+* Tutorial is back in! There's a basic chain of tutorials that you can complete. They're repeatable, skippable, and short. Also, the whole experience is probably a little rough around the edges right now, so please be patient!
+* Fix crucial bug around resetting seasons where it wouldn't happen at the right time (the 1st of the month).
+* Fix bug where you couldn't choose certain presets in Quick Test Mode.
+* Fix floating script-name text on the mobile Blueprint Editor.
+* Fix bug around dragging hardware on mobile. It should be more reliable and hopefully faster.
+* Remove unnecessary calls to render. This may improve performance in some cases.
+* Fix bug around detecting a new client version. It should happen within 45 seconds when I deploy.
+
 # Client version 0.2.47 (August 23rd, 2018)
 In general: UI improvements / GDPR / QoL fixes.
 
