@@ -1,7 +1,16 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.49 (September 7th, 2018)
+In general: improve tutorial and fix bugs.
+
+* Add mute button to the very first tutorial dialogs asking if you want guidance at all.
+* Fixed lots of bugs (most have to do with iOS/Safari): [224](/Adam13531/BotLand/issues/224), [179](/Adam13531/BotLand/issues/179), [248](/Adam13531/BotLand/issues/248), [193](/Adam13531/BotLand/issues/193), [108](/Adam13531/BotLand/issues/108), [255](/Adam13531/BotLand/issues/255), [249](/Adam13531/BotLand/issues/249), [257](/Adam13531/BotLand/issues/257), [223](/Adam13531/BotLand/issues/223), [120](/Adam13531/BotLand/issues/120), [195](/Adam13531/BotLand/issues/195), [120](/Adam13531/BotLand/issues/120)
+* Various tutorial improvements for clarity.
+* Change border styles while equipping hardware. This will hopefully make things slightly clearer to new users about how to use the UI.
+
 # Client version 0.2.48 (September 5th, 2018)
 In general: the tutorial is back and better than ever!
+
 * Tutorial is back in! There's a basic chain of tutorials that you can complete. They're repeatable, skippable, and short. Also, the whole experience is probably a little rough around the edges right now, so please be patient!
 * Fix crucial bug around resetting seasons where it wouldn't happen at the right time (the 1st of the month).
 * Fix bug where you couldn't choose certain presets in Quick Test Mode.
