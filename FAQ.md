@@ -40,9 +40,10 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [What program are you using for ____? (i.e. "what's that in the taskbar?")](#what-program-are-you-using-for-____-ie-whats-that-in-the-taskbar)
  - [How can _I_ get started on programming?](#how-can-i-get-started-on-programming)
  - [How can _I_ get faster at typing or using shortcuts?](#how-can-i-get-faster-at-typing-or-using-shortcuts)
- - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
+ - [What's the TODO list plug-in for Visual Studio Code?](#whats-the-todo-list-plug-in-for-visual-studio-code)
  - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
  - [If you could start making Bot Land again from scratch, what changes would you make to your stack?](#if-you-could-start-making-bot-land-again-from-scratch-what-changes-would-you-make-to-your-stack)
+ - [Why did you stop using Sublime?](#why-did-you-stop-using-sublime)
  - [Why did you stop using TortoiseGit?](#why-did-you-stop-using-tortoisegit)
 
 # Game answers
@@ -210,7 +211,7 @@ From there, I went on to try to make several iterations of Bot Land (an RPG, ano
 Because it works well and Adam gets [Bing Rewards](http://www.bing.com/explore/rewards) for free money.
 
 ## Why do you use Windows?
-The main reason why I use Windows (or Sublime, or *insert program here*) is because I've gotten used to it and I don't think I'm lacking much in terms of efficiency. The only thing I'd really like to improve about my Windows experience is the terminal.
+The main reason why I use Windows (or Visual Studio Code, or *insert program here*) is because I've gotten used to it and I don't think I'm lacking much in terms of efficiency. The only thing I'd really like to improve about my Windows experience is the terminal.
 
 Sometimes people ask me this question in a leading way, e.g. "why **don't** you use Linux?" My general response is "why do you think I should switch?"
 
@@ -222,7 +223,7 @@ I live in the Greater Seattle Area.
 ## What program are you using for ____? (i.e. "what's that in the taskbar?")
 (keywords: IDE, programs)
 
-* The text editor that I use is Sublime Text 3 ([main page](http://www.sublimetext.com/)).
+* The text editor that I use is [Visual Studio Code](https://code.visualstudio.com/).
 * The orange icon is Postman ([main page](https://www.getpostman.com/)). It's an application used for testing REST services.
 * The console that I use is ConEmu ([main page](http://conemu.github.io/)). I just wanted something that gave me tabbed console windows.
   * The MySQL command line that I use is [mycli](https://github.com/dbcli/mycli).
@@ -249,8 +250,10 @@ For learning shortcuts/hotkeys, there are two things that I advise:
  * **Discovering** which hotkeys exist: it's difficult to use something if you don't know it even exists! I suggest hunting through menus or keybindings files/settings to figure out which commands are even available to you. I've found some interesting ones from time to time here, e.g. in Sublime, you can select a bunch of lines and prune out duplicate values using Edit → Permute Lines → Unique. I wouldn't have known _that_ I could even use that unless I was searching through menus for it. Something like [CheatSheet](https://cheatsheetapp.com/CheatSheet/) may help for this, although I haven't used it.
  * **Incorporating** them into your workflow: now that you know something like Permute Lines exists, you need to figure out when to use it. There are a couple of ways to help you with this. One is to try to analyze where you're spending most of your time. For example, if you find yourself duplicating lines by copy/pasting them, perhaps you could write in a note somewhere "find a hotkey for duplicating lines". The second technique is to just stop using the mouse completely for a day (or at least drastically reduce usage). This will force you to find a keyboard-based solution for what you're trying to accomplish.
 
-## What's the TODO list plug-in for Sublime?
-The TODO list plug-in is called [PlainTasks](https://packagecontrol.io/packages/PlainTasks). The commenting plug-in is [DocBlockr](https://packagecontrol.io/packages/DocBlockr). I wrote a blog post on Sublime plug-ins [here](https://blog.bot.land/2015/10/my-sublime-environment/).
+## What's the TODO list plug-in for Visual Studio Code?
+The TODO list plug-in is called [Todo+](https://marketplace.visualstudio.com/items?itemName=fabiospampinato.vscode-todo-plus).
+
+The plug-in that I used to use for Sublime was called [PlainTasks](https://packagecontrol.io/packages/PlainTasks). I wrote a blog post on Sublime plug-ins [here](https://blog.bot.land/2015/10/my-sublime-environment/).
 
 ## Why don't you use TypeScript or Docker?
 (keywords: TS, Flow)
@@ -283,3 +286,20 @@ I was using [TortoiseGit](https://tortoisegit.org/) for many years and was prett
   * The merge UI is confusing.
   * The diff tool obscures underscores with a solid border. This once led to me deleting underscores from variable names (and breaking my program) because I didn't realize they were even there.
 * It's another thing to maintain. For example, I write lots of notes, but I don't think many people in the stream use TortoiseGit, so I feel like I'm writing them for no one other than myself.
+
+## Why did you stop using Sublime?
+
+First of all, I'm writing this on September 13th, 2018, and I'm still in the process of migrating, so I'll write things down as though I've already finished migrating and update this as I progress. I plan on uploading my migration notes, my configuration, etc. at some point and including a link here.
+
+I'm the kind of person who really customizes the editor that they're using. Because of that, migrating from Sublime to Visual Studio Code took about 8 hours of stream time. My reasons for switching are as follows:
+* VSC is open source. At the very least, this means that if there are any core problems with the program, I could modify it myself instead of having to wait for another person to do it.
+* VSC is more actively maintained than Sublime.
+* VSC is completely free, i.e. not even nagware. I'd already purchased Sublime a long time ago, so the reason this matters to me is not actually due to the price itself, but because I like being able to suggest my toolset to other people, and a free tool is much easier to convince someone to use than a [potentially] paid tool.
+* VSC seems to be more customizable than Sublime.
+
+As a result of being more actively maintained and more customizable, VSC ends up being more powerful than Sublime in practice. I haven't had to struggle as much with extensions, e.g. not being able to type `=>` in Sublime for a while due to a bug in the JavaScript syntax highlighter, or not being able to load the correct ESLint configuration (which resulted in my code always being flagged as an error). These sorts of things really cut into development time.
+
+There are also small improvements over Sublime that I appreciate, e.g.
+* Customizing keyboard shortcuts has a nicer interface
+* Every possible command is accessible through the Quick Open Bar
+* Git integration is nicer out of the box
