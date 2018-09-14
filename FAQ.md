@@ -43,8 +43,8 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [What's the TODO list plug-in for Visual Studio Code?](#whats-the-todo-list-plug-in-for-visual-studio-code)
  - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
  - [If you could start making Bot Land again from scratch, what changes would you make to your stack?](#if-you-could-start-making-bot-land-again-from-scratch-what-changes-would-you-make-to-your-stack)
- - [Why did you stop using Sublime?](#why-did-you-stop-using-sublime)
  - [Why did you stop using TortoiseGit?](#why-did-you-stop-using-tortoisegit)
+ - [Why did you stop using Sublime?](#why-did-you-stop-using-sublime)
 
 # Game answers
 
