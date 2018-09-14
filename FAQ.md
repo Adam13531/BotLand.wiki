@@ -44,6 +44,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
  - [If you could start making Bot Land again from scratch, what changes would you make to your stack?](#if-you-could-start-making-bot-land-again-from-scratch-what-changes-would-you-make-to-your-stack)
  - [Why did you stop using TortoiseGit?](#why-did-you-stop-using-tortoisegit)
+ - [Why did you stop using Bitbucket?](#why-did-you-stop-using-bitbucket)
  - [Why did you stop using Sublime?](#why-did-you-stop-using-sublime)
 
 # Game answers
@@ -286,6 +287,12 @@ I was using [TortoiseGit](https://tortoisegit.org/) for many years and was prett
   * The merge UI is confusing.
   * The diff tool obscures underscores with a solid border. This once led to me deleting underscores from variable names (and breaking my program) because I didn't realize they were even there.
 * It's another thing to maintain. For example, I write lots of notes, but I don't think many people in the stream use TortoiseGit, so I feel like I'm writing them for no one other than myself.
+
+## Why did you stop using Bitbucket?
+
+I was using Bitbucket initially because it had free private repositories. That's the only reason. It worked great when I was the only one interacting with the code, and I would never have to go to Bitbucket's site at all. Then, HiDeoo started working on Bot Land in September 2018 and we had to interact with the interface more. Due to a combination of unfamiliarity, UI sluggishness, lack of supported features (e.g. running third-party continuous integration on pull requests), and at least one outright bug that prevented commits from showing up in the UI, we decided to switch to GitHub.
+
+With all of that said, Bitbucket has *amazing* support. We were only actively using its UI/features for about a week, but in that time, I submitted two tickets and got responses within ~2-3 hours (well, *business* hours, but that's still impressive to me). I would still recommend Bitbucket in general. Furthermore, the issues we ran into could have been mitigated by giving HiDeoo write access to the repository (which HiDeoo wasn't comfortable with) and using first-party CI (which would have cost more money).
 
 ## Why did you stop using Sublime?
 
