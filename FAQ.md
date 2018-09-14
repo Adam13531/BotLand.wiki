@@ -43,6 +43,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [What's the TODO list plug-in for Sublime?](#whats-the-todo-list-plug-in-for-sublime)
  - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
  - [If you could start making Bot Land again from scratch, what changes would you make to your stack?](#if-you-could-start-making-bot-land-again-from-scratch-what-changes-would-you-make-to-your-stack)
+ - [Why did you stop using TortoiseGit?](#why-did-you-stop-using-tortoisegit)
 
 # Game answers
 
@@ -227,7 +228,7 @@ I live in the Greater Seattle Area.
   * The MySQL command line that I use is [mycli](https://github.com/dbcli/mycli).
 * The lock icon that you see in the taskbar is KeePass ([main page](http://keepass.info/)). I use it for creating and storing passwords.
 * The blue cube you see belongs to VirtualBox ([main page](https://www.virtualbox.org/)). I use this to run a Linux machine almost solely for the purpose of provisioning AWS VMs via Ansible (which only runs on Linux).
-* For source control, I use Git. My repositories are backed by [BitBucket](https://bitbucket.org/) because they have free private repos. As an interface to Git, I use [TortoiseGit](https://tortoisegit.org/) (this is *not* SVN). I've tried SourceTree before on a Mac but I didn't like it as much as Tortoise.
+* For source control, I use Git with a private GitHub repo to host it.
 * The black circle is for [OBS](https://obsproject.com/). I use this for streaming.
 * The rainbow-y circle that you may see some of the time is [ShareX](https://getsharex.com/). I use this for capturing screenshots, recording GIFs, picking colors, measuring pixels on the screen, etc.
 * The keyboard shortcuts that show up on the bottom of the stream are from [Carnac](http://carnackeys.com/). I tried to make these as subtle as possible, so I had to build my own custom version of it.
@@ -265,7 +266,6 @@ In general, these kinds of questions boil down to prioritization and cost vs. be
 I think I would give the following things a shot:
 * TypeScript.
 * No Gulp whatsoever.
-* I may have tried Visual Studio Code as my main editor.
 * I would probably have used a proper ORM.
 * I may also have given [PhaserJS](http://phaser.io/) another shot.
 * I may have tried using a game engine; there are certainly pros/cons here.
@@ -273,3 +273,13 @@ I think I would give the following things a shot:
 * More automated tests.
 
 In general, it's not that I'm unhappy with the stack that I've chosen, and I haven't exactly painted myself into a corner, but certain decisions are easier to apply after you've already made a bunch of progress. For example, [the design of Bot Land changed](https://www.youtube.com/watch?v=HesjCjbWzMo) enough over the course of development where I had to throw out large chunks of code (and test code), so it made me less inclined to write more test code in case I threw that out too.
+
+## Why did you stop using TortoiseGit?
+
+I was using [TortoiseGit](https://tortoisegit.org/) for many years and was pretty happy with it. There were several small reasons to switch to a mixture of Visual Studio Code and the command line:
+* Different syntax highlighting/rendering from my main editor - I had to craft a special dark theme that never looked very good. Having consistent syntax highlighting isn't incredibly important, but I think it can make it easier to understand what you're looking at since you don't have to understand new colors.
+* There were lots of usability concerns:
+  * There was a bug for a while where performance was so bad that I had to switch programs temporarily.
+  * The merge UI is confusing.
+  * The diff tool obscures underscores with a solid border. This once led to me deleting underscores from variable names (and breaking my program) because I didn't realize they were even there.
+* It's another thing to maintain. For example, I write lots of notes, but I don't think many people in the stream use TortoiseGit, so I feel like I'm writing them for no one other than myself.
