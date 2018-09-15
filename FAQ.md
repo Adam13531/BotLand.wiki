@@ -308,5 +308,4 @@ As a result of being more actively maintained and more customizable, VSC ends up
 
 There are also small improvements over Sublime that I appreciate, e.g.
 * Customizing keyboard shortcuts has a nicer interface
-* Every possible command is accessible through the Quick Open Bar
 * Git integration is nicer out of the box
