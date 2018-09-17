@@ -104,7 +104,7 @@ Notes about HiDeoo's involvement specifically (since you'll often see HiDeoo in 
 Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in late 2018 or very early 2019.
 
 ## Does the game work on mobile/phone/tablet? Is there an app?
-At the time of writing (3/27/18), [the game](https://play.bot.land/) will _load_ on mobile, but many things will be rendered in such a way that they're unusable. The biggest goal from now until about June is getting all of the different screens to work well on devices with small screen sizes.
+At the time of writing (9/17/18), [the game](https://play.bot.land/) should run on any mobile browser. Keep in mind that the URL bar will show in your browser unless you pin the site to your home screen (find out how to do that [here](https://www.howtogeek.com/196087/how-to-add-websites-to-the-home-screen-on-any-smartphone-or-tablet/)).
 
 More details about this plan (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104).
 
