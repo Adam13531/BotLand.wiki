@@ -1,5 +1,20 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.50 (September 20th, 2018)
+In general: bug fixes, tutorial improvements, UI improvements
+
+* Fix major bug around Edge/Firefox where you couldn't create an account or log in properly
+* When in portrait mode, warn that you need to be in landscape mode (Bot Land cannot be played in portrait mode)
+* Almost all buttons should now change colors on hover
+* Tutorial improvements
+    * Show reminder hints when you try doing an action that's not allowed, that way you can get back on track if you forgot what to do. These hints also show in the "?" menu.
+    * Flash "?" button when a tutorial that you haven't done already is relevant. This can be disabled in the "?" menu itself.
+    * Attempting to skip the tutorial asks if you're sure now (since people were accidentally pressing the button).
+    * Change wording/options in some steps
+    * Fix bugs
+* After updating a blueprint, it will now be selected in the Blueprint Selector
+* Improve experience equipping hardware on mobile
+
 # Client version 0.2.49 (September 7th, 2018)
 In general: improve tutorial and fix bugs.
 
