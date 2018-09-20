@@ -4,6 +4,7 @@ This page details what's new in each version of Bot Land.
 In general: bug fixes, tutorial improvements, UI improvements
 
 * Fix major bug around Edge/Firefox where you couldn't create an account or log in properly
+* Hard-reset everyone's ratings/rankings to address a bug that should hopefully never happen again.
 * When in portrait mode, warn that you need to be in landscape mode (Bot Land cannot be played in portrait mode)
 * Almost all buttons should now change colors on hover
 * Tutorial improvements
