@@ -295,6 +295,7 @@ I was using Bitbucket initially because it had free private repositories. That's
 With all of that said, Bitbucket has *amazing* support. We were only actively using its UI/features for about a week, but in that time, I submitted two tickets and got responses within ~2-3 hours (well, *business* hours, but that's still impressive to me). I would still recommend Bitbucket in general. Furthermore, the issues we ran into could have been mitigated by giving HiDeoo write access to the repository (which HiDeoo wasn't comfortable with) and using first-party CI (which would have cost more money).
 
 ## Why did you stop using Sublime?
+(keywords: VSC, VSCode)
 
 First of all, I'm writing this on September 13th, 2018, and I'm still in the process of migrating, so I'll write things down as though I've already finished migrating and update this as I progress. I plan on uploading my migration notes, my configuration, etc. at some point and including a link here.
 
