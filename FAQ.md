@@ -297,16 +297,4 @@ With all of that said, Bitbucket has *amazing* support. We were only actively us
 ## Why did you stop using Sublime?
 (keywords: VSC, VSCode)
 
-First of all, I'm writing this on September 13th, 2018, and I'm still in the process of migrating, so I'll write things down as though I've already finished migrating and update this as I progress. I plan on uploading my migration notes, my configuration, etc. at some point and including a link here.
-
-I'm the kind of person who really customizes the editor that they're using. Because of that, migrating from Sublime to Visual Studio Code took about 8 hours of stream time. My reasons for switching are as follows:
-* VSC is open source. At the very least, this means that if there are any core problems with the program, I could modify it myself instead of having to wait for another person to do it.
-* VSC is more actively maintained than Sublime.
-* VSC is completely free, i.e. not even nagware. I'd already purchased Sublime a long time ago, so the reason this matters to me is not actually due to the price itself, but because I like being able to suggest my toolset to other people, and a free tool is much easier to convince someone to use than a [potentially] paid tool.
-* VSC seems to be more customizable than Sublime.
-
-As a result of being more actively maintained and more customizable, VSC ends up being more powerful than Sublime in practice. I haven't had to struggle as much with extensions, e.g. not being able to type `=>` in Sublime for a while due to a bug in the JavaScript syntax highlighter, or not being able to load the correct ESLint configuration (which resulted in my code always being flagged as an error). These sorts of things really cut into development time.
-
-There are also small improvements over Sublime that I appreciate, e.g.
-* Customizing keyboard shortcuts has a nicer interface
-* Git integration is nicer out of the box
+I wrote a blog post on this [here](https://blog.bot.land/2018/09/visual-studio-code/).
