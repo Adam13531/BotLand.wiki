@@ -1,5 +1,12 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.51 (September 26th, 2018)
+In general: tutorial and UI improvements.
+* Add five more tutorials in the ❓ menu.
+* Hide "current tutorial" section in the ❓ menu when not in tutorial.
+* In the tutorial, the "Got it" button now replaces the "Next" button.
+* Improve BlueprintSelector UI - there is now a dedicated "Chips" tab, and on desktop, the "Create blueprint" button shows at the top.
+
 # Client version 0.2.50 (September 20th, 2018)
 In general: bug fixes, tutorial improvements, UI improvements
 
