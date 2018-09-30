@@ -1,5 +1,21 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.52 (September 29th, 2018)
+In general: tutorial and UI improvements.
+* Improve tutorial experience in some minor ways
+    * "Learn more" at the end of the first three tutorials closes the match-results screen
+    * Dragging hardware during the Create Blueprint tutorial while IntroJS is still showing hides IntroJS
+    * Reminder hints in the ❓ menu no longer show for every single tutorial, and they no longer show when you're not even in the tutorial.
+    * Clarified wording for some steps that told you to press buttons.
+    * Prevent IntroJS from going off the bottom of the screen in the rankings/leagues tutorial.
+* Add Home button to match-results screen.
+* Fix [tutorial bug saying you have unsaved changes](/Adam13531/BotLand/issues/269).
+* Fix [rocket not being centered in attack button](/Adam13531/BotLand/issues/268).
+* Fix ["got it" not being yellow in several tutorials](/Adam13531/BotLand/issues/270).
+* Fix [delete button misalignment](/Adam13531/BotLand/issues/267).
+* Fix other minor UI spacing/scrolling issues (e.g. [this one](/Adam13531/BotLand/issues/260)).
+* Fix [disabled ranking flag colors](/Adam13531/BotLand/issues/242).
+
 # Client version 0.2.51 (September 26th, 2018)
 In general: tutorial and UI improvements.
 * Add five more tutorials in the ❓ menu.
