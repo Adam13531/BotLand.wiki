@@ -68,7 +68,7 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!adamart` | Links to [the vod](https://www.twitch.tv/adam13531/v/62661220) of the creation of AdamArt. |
 | `!learnnode` | Adam's note about Node.js. |
 | `!unity` | Read up on Adam's Unity notes - Because no life is complete without having read these. |
-| `!learn` | Adam's [advice for how to learn programming](http://bot.land/share_with_others/learncoding.pdf) |
+| `!learn` | Adam's [advice for how to learn programming](https://share.bot.land/learncoding.pdf) |
 
 ## Bot Land
 
