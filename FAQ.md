@@ -14,6 +14,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [How is Bot Land different from other automation games like Screeps?](#how-is-bot-land-different-from-other-automation-games-like-screeps)
  - [How is it fair that defenders have so many more bots than attackers?](#how-is-it-fair-that-defenders-have-so-many-more-bots-than-attackers)
  - [Have you thought about targeting the education sector with Bot Land?](#have-you-thought-about-targeting-the-education-sector-with-bot-land)
+ - [How does authentication in Bot Land work?](#how-does-authentication-in-bot-land-work)
 
 # Stream
  - [What are you doing on-stream?](#what-are-you-doing-on-stream)
@@ -134,6 +135,16 @@ I've always wanted Bot Land to be enjoyed as a game first rather than for its po
  * Debugging code
  * The teaching aspect
  * Marketing toward educators/students
+
+## How does authentication in Bot Land work?
+This was written on October 8th, 2018, so if persistent logins are finally a thing, then this will have to be updated!
+
+1. You type your username and password.
+2. This is sent to an Account Server over an encrypted connection.
+3. The Account Server reads the salted/hashed password from the database for the username specified.
+4. If your credentials match, a basic [JWT](https://jwt.io/) is created that looks something like `{userId: 5}`. JWTs are not encrypted, but they *are* signed, so the server can be sure that a client hasn't modified a JWT as long as the signing key is kept private.
+5. The client sends the JWT for every request that requires authentication.
+6. The server verifies the signature of the JWT, then extracts the `userId` specified by the token and performs actions as that user.
 
 # Stream answers
 
