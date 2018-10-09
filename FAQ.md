@@ -46,6 +46,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [Why did you stop using TortoiseGit?](#why-did-you-stop-using-tortoisegit)
  - [Why did you stop using Bitbucket?](#why-did-you-stop-using-bitbucket)
  - [Why did you stop using Sublime?](#why-did-you-stop-using-sublime)
+ - [What are your computer's specs?](#what-are-your-computers-specs)
 
 # Game answers
 
@@ -298,3 +299,7 @@ With all of that said, Bitbucket has *amazing* support. We were only actively us
 (keywords: VSC, VSCode)
 
 I wrote a blog post on this [here](https://blog.bot.land/2018/09/visual-studio-code/).
+
+## What are your computer's specs?
+
+[There's a spreadsheet here](https://docs.google.com/spreadsheets/d/1lzHwgyCWrp_c-VZaXTS5Sl7yTo4MMoc8LYZ2k95I53E/edit#gid=).
