@@ -1,5 +1,19 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.53 (October 10th, 2018)
+In general: gave the game a facelift.
+* Completely revamp opening salvage packs. It's pretty sweet now: it's got smoke particles, sounds, and explosions! 👍 To celebrate, I gave everyone one extra salvage pack.
+* Completely revamp lasers. Say good bye to green squares and say hello to COLORED RECTANGLES! The color is chosen based on which particular laser hardware you're using (Regular, Vampiric, etc.). Check out a preview [here](https://twitter.com/Xtonomous/status/1048043635281805312).
+* Add tooltips for almost every button in the game.
+* Improve BlueprintSelector UI in several ways (colors, buttons, alignments, etc.).
+* Add replay speed controls in Quick Test Mode on mobile.
+* Whiffed lasers can now fire outside of the Arena. Previously, a bot that was, say, on the bottom of the Arena that tried to fire downward would just appear to do nothing. Now, it shoots a laser outside of the whole Arena.
+* Fix [inconsistent ◀ button](/Adam13531/BotLand/issues/273).
+* Fix [bug where music would play even when disabled](/Adam13531/BotLand/issues/262).
+* Show a tooltip for experience points when editing your defense on mobile.
+* Show link to the store when you don't have a particular type of cosmetic items. This may sound like a money-grubbing change, but it's actually to alleviate confusion around an empty UI (in a money-grubbing way).
+* Fix bug where the pre-attack screen was off-screen on mobile.
+
 # Client version 0.2.52 (September 29th, 2018)
 In general: tutorial and UI improvements.
 * Improve tutorial experience in some minor ways
