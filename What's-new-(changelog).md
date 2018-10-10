@@ -1,5 +1,8 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.54 (October 10th, 2018)
+In general: fix bug preventing editing blueprints.
+
 # Client version 0.2.53 (October 10th, 2018)
 In general: gave the game a facelift.
 * Completely revamp opening salvage packs. It's pretty sweet now: it's got smoke particles, sounds, and explosions! 👍 To celebrate, I gave everyone one extra salvage pack.
