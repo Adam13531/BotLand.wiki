@@ -36,6 +36,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [Why do you use Bing?](#why-do-you-use-bing)
  - [Why do you use Windows?](#why-do-you-use-windows)
  - [Where do you live?](#where-do-you-live)
+ - [Why do you have so many TODO lists and note-taking applications?](#why-do-you-have-so-many-todo-lists-and-note-taking-applications)
 
 # Technical
  - [What program are you using for ____? (i.e. "what's that in the taskbar?")](#what-program-are-you-using-for-____-ie-whats-that-in-the-taskbar)
@@ -230,6 +231,13 @@ Sometimes people ask me this question in a leading way, e.g. "why **don't** you 
 
 ## Where do you live?
 I live in the Greater Seattle Area.
+
+## Why do you have so many TODO lists and note-taking applications?
+
+- I use TODO+ inside Visual Studio Code for items that will eventually turn into commits.
+- I use Google Docs for notes that I want chat to have access to in realtime. These typically turn into documents that are only relevant to the stream.
+- I use OneNote for notes that become references for later (i.e. not necessarily commits). I eventually share these with the stream [here](https://share.bot.land/notes/). They're more generic and transferable than the Google Drive notes, e.g. there are notes for Node or React.
+- I use Notepad for ephemeral post-stream notes. For example, someone may say "you should check out this YouTube video", and I'll add it to Notepad for later. The reason I use Notepad is because I want a separate program so that it's off-screen, and Notepad doesn't allow closing it without saving the contents, so I'm forced to handle the notes each day.
 
 # Technical answers
 
