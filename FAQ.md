@@ -42,7 +42,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [How can _I_ get started on programming?](#how-can-i-get-started-on-programming)
  - [How can _I_ get faster at typing or using shortcuts?](#how-can-i-get-faster-at-typing-or-using-shortcuts)
  - [What's the TODO list plug-in for Visual Studio Code?](#whats-the-todo-list-plug-in-for-visual-studio-code)
- - [Why don't you use TypeScript or Docker?](#why-dont-you-use-typescript-or-docker)
+ - [Why don't you use TypeScript?](#why-dont-you-use-typescript)
  - [If you could start making Bot Land again from scratch, what changes would you make to your stack?](#if-you-could-start-making-bot-land-again-from-scratch-what-changes-would-you-make-to-your-stack)
  - [Why did you stop using TortoiseGit?](#why-did-you-stop-using-tortoisegit)
  - [Why did you stop using Bitbucket?](#why-did-you-stop-using-bitbucket)
@@ -268,12 +268,10 @@ The TODO list plug-in is called [Todo+](https://marketplace.visualstudio.com/ite
 
 The plug-in that I used to use for Sublime was called [PlainTasks](https://packagecontrol.io/packages/PlainTasks). I wrote a blog post on Sublime plug-ins [here](https://blog.bot.land/2015/10/my-sublime-environment/).
 
-## Why don't you use TypeScript or Docker?
+## Why don't you use TypeScript?
 (keywords: TS, Flow)
 
-For TypeScript, it's mostly just that I've never used it before and didn't want to add to my build process. I recognize the benefits that I would get from it if I were to start (e.g. not having type-related bugs). I also know that I can do things incrementally and add types just where I feel like it.
-
-For Docker, I think the original reason for not using it was probably not great (something about saving money or needing the images to always be available (this was before AWS had ECS)). Now, the reason I'm not using it is that I don't want to put in the time just yet. Perhaps some day, if Bot Land is successful, it will be powered by Docker, but until then I'm going to stick with Ansible for provisioning.
+It's mostly just that I've never used it before and didn't want to add to my build process. I recognize the benefits that I would get from it if I were to start (e.g. not having type-related bugs). I also know that I can do things incrementally and add types just where I feel like it.
 
 In general, these kinds of questions boil down to prioritization and cost vs. benefit, and I usually just haven't prioritized these things enough.
 
