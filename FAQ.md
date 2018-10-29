@@ -108,7 +108,7 @@ Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 201
 ## Does the game work on mobile/phone/tablet? Is there an app?
 At the time of writing (9/17/18), [the game](https://play.bot.land/) should run on any mobile browser. Keep in mind that the URL bar will show in your browser unless you pin the site to your home screen (find out how to do that [here](https://www.howtogeek.com/196087/how-to-add-websites-to-the-home-screen-on-any-smartphone-or-tablet/)).
 
-More details about this plan (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104).
+More details about this plan (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104). The summary is that native apps are planned that will be thin webview wrappers.
 
 ## What is your marketing plan?
 This may not be a satisfying answer, but I'll try to cover the basics. For some background:
