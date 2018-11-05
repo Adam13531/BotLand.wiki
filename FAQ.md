@@ -267,9 +267,7 @@ I wrote a bunch of notes and put them [here](https://share.bot.land/learncoding.
 
 For _typing_ advice specifically, I wrote my advice [here](https://github.com/Adam13531/StreamResources/wiki/FAQ#how-do-i-learn-how-to-type-faster).
 
-For learning shortcuts/hotkeys, there are two things that I advise:
- * **Discovering** which hotkeys exist: it's difficult to use something if you don't know it even exists! I suggest hunting through menus or keybindings files/settings to figure out which commands are even available to you. I've found some interesting ones from time to time here, e.g. in Sublime, you can select a bunch of lines and prune out duplicate values using Edit → Permute Lines → Unique. I wouldn't have known _that_ I could even use that unless I was searching through menus for it. Something like [CheatSheet](https://cheatsheetapp.com/CheatSheet/) may help for this, although I haven't used it.
- * **Incorporating** them into your workflow: now that you know something like Permute Lines exists, you need to figure out when to use it. There are a couple of ways to help you with this. One is to try to analyze where you're spending most of your time. For example, if you find yourself duplicating lines by copy/pasting them, perhaps you could write in a note somewhere "find a hotkey for duplicating lines". The second technique is to just stop using the mouse completely for a day (or at least drastically reduce usage). This will force you to find a keyboard-based solution for what you're trying to accomplish.
+For learning shortcuts/hotkeys, my advice is in [this blog post that I wrote](https://blog.bot.land/#general).
 
 ## What's the TODO list plug-in for Visual Studio Code?
 The TODO list plug-in is called [Todo+](https://marketplace.visualstudio.com/items?itemName=fabiospampinato.vscode-todo-plus).
