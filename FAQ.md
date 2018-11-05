@@ -267,7 +267,7 @@ I wrote a bunch of notes and put them [here](https://share.bot.land/learncoding.
 
 For _typing_ advice specifically, I wrote my advice [here](https://github.com/Adam13531/StreamResources/wiki/FAQ#how-do-i-learn-how-to-type-faster).
 
-For learning shortcuts/hotkeys, my advice is in [this blog post that I wrote](https://blog.bot.land/#general).
+For learning shortcuts/hotkeys, my advice is in [this blog post that I wrote](https://blog.bot.land/2018/11/os-editor-efficiency/#general).
 
 ## What's the TODO list plug-in for Visual Studio Code?
 The TODO list plug-in is called [Todo+](https://marketplace.visualstudio.com/items?itemName=fabiospampinato.vscode-todo-plus).
