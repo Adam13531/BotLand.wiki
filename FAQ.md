@@ -76,7 +76,7 @@ First, to be clear, Bot Land uses a mix of technologies that I did *not* make, b
 * [PixiJS](http://www.pixijs.com/) for WebGL rendering.
 * [Esprima](http://esprima.org/) for validating user-defined code.
 * [Blockly](https://developers.google.com/blockly/) for visual coding.
-* [MySQL](https://www.mysql.com/) for the database and [Knex.js](http://knexjs.org/) as a query-builder. Not using an ORM.
+* [MySQL](https://www.mysql.com/) for the database and [Knex.js](http://knexjs.org/) as a query-builder and migration handler. Not using an ORM.
 * Minor technologies (like [Lodash](https://lodash.com), a utility library) that aren't really worth listing
 
 As for *why* I'm not using a game engine: originally, I wanted to learn NodeJS, so when I set out to write the prototype for Bot Land, I had to use JavaScript. After 7 months of working on a prototype, I had a decent codebase that I wanted to be able to reuse. I also wanted the client and server to be written in the same language so that I could share classes. Finally, it's important that people are able to play the game without having to download/trust anything (i.e. just by going to https://bot.land/).
