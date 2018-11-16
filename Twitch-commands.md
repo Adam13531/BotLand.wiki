@@ -92,6 +92,7 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 
 | Command | Parameters | Description |
 | ------- | ---------- | ----------- |
+| `!notes` | | Links to Adam's shared notes.|
 | `!boatland` | | Links to Boat Land.|
 | `!thisisfine` | | Links to a cartoon Adam is a bit too fond of.|
 | `!quote` | `[number]` | Random quote without argument. Otherwise, provides that particular quote.|
