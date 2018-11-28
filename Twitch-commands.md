@@ -51,7 +51,7 @@ To use this hypothetical command, you may use something like `!command Adam Hell
 | `!mouse` | Keyboard's equivalent but for the mouse. |
 | `!chair` | Remember that desk? Yeah, we needed a chair to fit it. |
 | `!conemu` | Conemu is what Adam uses sporadically when playing old games on a system too new. |
-| `!font` | Adam uses the hack font in Sublime. |
+| `!font` | Adam uses the hack font in Visual Studio Code. |
 
 ## Adam-related
 
