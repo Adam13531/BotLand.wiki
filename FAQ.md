@@ -260,6 +260,7 @@ I live in the Greater Seattle Area.
 * You probably won't see an icon for this, but I use [AutoHotkey](https://www.autohotkey.com/) to automate Windows. Examples include: popping up the TortoiseGit commit dialog, resizing windows to fit next to the webcam, typing out "hot strings" (e.g. typing "`r" will turn into "→"). I'm happy to share most of these scripts with you!
 
 ## How can _I_ get started on programming?
+(keywords: learn, learncoding)
 
 I wrote a bunch of notes and put them [here](https://share.bot.land/learncoding.pdf). There aren't many specifics in there, but I find that it's good information for any new programmer to read through.
 
