@@ -236,7 +236,7 @@ I live in the Greater Seattle Area.
 
 - I use TODO+ inside Visual Studio Code for items that will eventually turn into commits.
 - I use Google Docs for notes that I want chat to have access to in realtime. These typically turn into documents that are only relevant to the stream.
-- I use OneNote for notes that become references for later (i.e. not necessarily commits). I eventually share these with the stream [here](https://share.bot.land/notes/). They're more generic and transferable than the Google Docs notes, e.g. there are notes for Node or React.
+- I use OneNote for notes that become references for later (i.e. not necessarily commits). These are shared publicly [here](https://goo.gl/YBJj7w). They're more generic and transferable than the Google Docs notes, e.g. there are notes for Node or React.
 - I use Notepad for ephemeral post-stream notes. For example, someone may say "you should check out this YouTube video", and I'll add it to Notepad for later. The reason I use Notepad is because I want a separate program so that it's off-screen, and Notepad doesn't allow closing it without saving the contents, so I'm forced to handle the notes each day.
 
 # Technical answers
