@@ -1,6 +1,6 @@
 This page details what's new in each version of Bot Land.
 
-# Client version 0.2.68 (December 14th, 2018)
+# Client version 0.2.62 (December 14th, 2018)
 In general: fix several bugs.
 * Fix breaking bug around tutorial that would leave people in a state where it couldn't be completed very early on.
 * Fix favicons - they were completely missing.
