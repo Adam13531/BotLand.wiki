@@ -1,5 +1,32 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.60 (December 14th, 2018)
+In general: new infrastructure, improved UX/graphics, and **database deletion**.
+* **The entire database has been wiped out**. This means that you'll have to recreate your account and start from scratch. I didn't completely intend for this to happen, but I think it's okay during Beta for accounts to be deleted.
+* Improve store UI
+    * Added a checkmark to hide unafforable items
+    * Added toggles for showing all or unowned items
+    * Improved mobile experience
+* Speed up time to load the login page
+    * Only ~2.7 MB is needed to load the login page now as opposed to the ~5-6 MB that we needed before.
+    * Any other pages will be downloaded dynamically, so you'll see some brief loading screens the first time you play.
+* Add Blockly search
+    * You can now search for individual blocks. Snippets don't show up (yet).
+* Improve icon usage
+    * Icons are now consistent and are from FontAwesome instead of Material.
+* Improve the experience equipping cosmetics
+    * The randomize buttons now only show if they would actually do anything (e.g. if you only have one head item, the randomize button will be hidden until you have at least two).
+    * When you don't have any items of a particular location (head/torso/foot), the UI will tell you this and direct you to the store.
+* New graphics
+    * Add greatly improved Zapper (and Inferno Zapper) graphics
+    * Add electrical explosions to Zapper attacks
+    * Add new chip graphics
+    * Add league medals
+* New feedback system
+    * Rather than having a public GitHub repo for issues, there is now a "Feedback" button in the game that will let you file a bug or suggestion without needing a GitHub account. This gets filed privately, so there's no way for you to know whether a piece of feedback was already submitted by another user. Note that we haven't fully switched to this system yet, so the old bug tracker may still exist for some time, and the new bug tracker may get silently migrated.
+* New infrastructure
+    * I spent about two months migrating to a new infrastructure. There's a bunch of boring/out-of-date information about this [here](https://goo.gl/9MefML).
+
 # Client version 0.2.54 (October 10th, 2018)
 In general: fix bug preventing editing blueprints.
 
