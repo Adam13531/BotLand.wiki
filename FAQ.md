@@ -246,7 +246,7 @@ I live in the Greater Seattle Area.
 
 * The text editor that I use is [Visual Studio Code](https://code.visualstudio.com/).
 * The orange icon is Postman ([main page](https://www.getpostman.com/)). It's an application used for testing REST services.
-* The console that I use is ConEmu ([main page](http://conemu.github.io/)). I just wanted something that gave me tabbed console windows.
+* The terminal/console that I use is ConEmu ([main page](http://conemu.github.io/)). I just wanted something that gave me tabbed console windows.
   * The MySQL command line that I use is [mycli](https://github.com/dbcli/mycli).
 * The lock icon that you see in the taskbar is KeePass ([main page](http://keepass.info/)). I use it for creating and storing passwords.
 * The blue file cabinets belong to [Hyper-V](https://en.wikipedia.org/wiki/Hyper-V), a hypervisor for running virtual machines. I used to use VirtualBox ([main page](https://www.virtualbox.org/)), but Docker on Windows requires the use of Hyper-V, and enabling Hyper-V prevents the use of VirtualBox.
