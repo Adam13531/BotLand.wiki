@@ -104,7 +104,7 @@ Notes about HiDeoo's involvement specifically (since you'll often see HiDeoo in 
   - This work started in early September, 2018. The codebase was ~72K lines of code (and ~22K lines of comments).
 
 ## When will the game be released?
-Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in late 2018 or very early 2019.
+Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in late 2018 or early 2019.
 
 ## Does the game work on mobile/phone/tablet? Is there an app?
 At the time of writing (9/17/18), [the game](https://play.bot.land/) should run on any mobile browser. Keep in mind that the URL bar will show in your browser unless you pin the site to your home screen (find out how to do that [here](https://www.howtogeek.com/196087/how-to-add-websites-to-the-home-screen-on-any-smartphone-or-tablet/)).
