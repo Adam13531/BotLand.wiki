@@ -1,5 +1,9 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.79 (January 14th, 2018)
+In general: performance improvements.
+* Attempt to improve performance of game simulation. The goal was to cut down on timeouts that happen on individual bot turns when attacking other players.
+
 # Client version 0.2.62 (December 14th, 2018)
 In general: fix several bugs.
 * Fix breaking bug around tutorial that would leave people in a state where it couldn't be completed very early on.
