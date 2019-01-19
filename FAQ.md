@@ -201,7 +201,7 @@ I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/ac
 Yes, it is. I stream for about 32 hours a week.
 
 ## When Bot Land is done, what will you do?
-First of all, Bot Land is going to take until at least January of 2019 before it could even be considered "done". After I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
+First of all, Bot Land is going to take until at least April of 2019 before it could even be considered "done". After I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
 
 After that, if Bot Land is not successful, you'll likely see me fade away into a gray blob somewhere in corporate America. This is obviously not what I'm hoping for! There are several strategies I have in mind to try to rescue it from the brink:
 * Attract more users (e.g. by releasing on the App Store, Google Play, Steam, Itch, etc.)
