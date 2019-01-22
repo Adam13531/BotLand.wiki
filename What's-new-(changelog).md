@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.82 (January 22nd, 2019)
+In general: relax code timeouts.
+* Previously, individual bots were given at most 50 ms to run a single turn. Sometimes, due to causes outside of a user's control, a turn's time would exceed that amount. The user was then punished for this. That timeout is now *minimally* 100 ms, and at most it can go up to `100 ms * the number of starting bots that you had`. Even with the 50-ms limit, there were only 6 timeouts in the last ~2,000 games played.
+* Overall games take slightly longer before they timeout, although this shouldn't impact users.
+
 # Client version 0.2.80 (January 14th, 2019)
 In general: fix crucial bug around running user-defined code.
 * User-defined functions run outside of their own statement (e.g. inside an `if` statement) would throw errors when being run.
