@@ -1,10 +1,10 @@
 This page details what's new in each version of Bot Land.
 
-# Client version 0.2.80 (January 14th, 2018)
+# Client version 0.2.80 (January 14th, 2019)
 In general: fix crucial bug around running user-defined code.
 * User-defined functions run outside of their own statement (e.g. inside an `if` statement) would throw errors when being run.
 
-# Client version 0.2.79 (January 14th, 2018)
+# Client version 0.2.79 (January 14th, 2019)
 In general: performance improvements.
 * Attempt to improve performance of game simulation. The goal was to cut down on timeouts that happen on individual bot turns when attacking other players.
 
