@@ -112,14 +112,7 @@ At the time of writing (9/17/18), [the game](https://play.bot.land/) should run 
 More details about this plan (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104). The summary is that native apps are planned that will be thin webview wrappers.
 
 ## What is your marketing plan?
-This may not be a satisfying answer, but I'll try to cover the basics. For some background:
-
- - I've always treated this as a game first and a business second, so I wouldn't be totally crushed if I released the game and it didn't make any money. With that said, once the game is out and people are having fun, I'll likely shift my focus to the business side of things so that I can continue to work on the game aspect.
- - I have essentially no marketing experience.
-
-Back to the original question: I plan on reaching out to Twitch streamers, YouTubers, gaming journalists, etc. to try to spread the word as much as possible. I also plan on asking my own Twitch viewers to tell their friends about it and post on social media.
-
-I haven't ever shared the budget for the game, but marketing was a very small slice of the budget, to the point where it may as well not exist. That means I won't be running an extensive ad campaign (which is usually at least $30K from what I hear) or getting a commercial in the Super Bowl.
+I made a public document about this [here](https://goo.gl/yi1xf6).
 
 ## How is Bot Land different from other automation games like Screeps?
 I've always tried to make Bot Land as accessible as possible, meaning the game focuses on automation but isn't necessarily targeted at coders. The game has a relatively simple API and uses Blockly to make visual coding possible. Finally, there's no need to even write scripts at first, so new players should be able to dive in quickly and focus on learning the rest of the game and having fun!
