@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.83 (January 28th, 2019)
+In general: new battle music, bug fixes.
+
+* Add new battle music called Crushbot. This can be randomly chosen along with DotExe and Robo Hustle.
+* Fix severe and easy-to-find bug around quick-testing your own defense.
+* Fix bug around tutorial mute button where you'd have to press it twice for it to work when you first made an account.
+* Fix bug where attacker could place *fewer* bots than allowed. This provided no in-game advantage.
+* Show error roll-up on user-defined 'for' loops. Previously, you'd get an error message about how your for loop's body was erroneous without actually seeing the reason why unless you hovered over the body itself. Now, it will be rolled up into the 'for' statement.
+
 # Client version 0.2.82 (January 22nd, 2019)
 In general: relax code timeouts.
 * Previously, individual bots were given at most 50 ms to run a single turn. Sometimes, due to causes outside of a user's control, a turn's time would exceed that amount. The user was then punished for this. That timeout is now *minimally* 100 ms, and at most it can go up to `100 ms * the number of starting bots that you had`. Even with the 50-ms limit, there were only 6 timeouts in the last ~2,000 games played.
