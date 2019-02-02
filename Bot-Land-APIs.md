@@ -40,7 +40,7 @@ Every script **must** include a top-level `update` function. This function will 
 
 ### init()
 
-You may optionally define a top-level `init` function which will only be called once when your bot is deployed.
+You may optionally define a top-level `init` function which will only be called once when the phase starts.
 
 *Note: This function will not run any [terminators](#Terminology).*
 
