@@ -1,5 +1,17 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.84 (February 3rd, 2019)
+In general: bug fixes.
+* Attempt to fix problem where it says the servers are offline when they aren't. I think the connection was just timing out, so I raised the timeout from 3s → 8s.
+* Reset replay speed in certain scenarios, that way you don't accidentally start a match at 8x speed and miss what's happening:
+  * When you're on mobile, you don't have replay-speed controls visible BEFORE commencing a test or real attack, so the replay speed will now get set back to 1x.
+  * On mobile AND desktop, entering Test or Attack modes will also reset the speed.
+  * Entering Replay Mode or starting a replay does not modify anything.
+* Change figureItOut to use Zapper on non-bot enemies, that way your Zapper-only bots don't just dance around the enemy CPU.
+* Show pause/play button while an attack is commencing. This isn't just aesthetic; there actually was no way to pause an attack before this.
+* Resetting your password now automatically verifies your email address.
+* Many other minor bug fixes.
+
 # Client version 0.2.83 (January 28th, 2019)
 In general: new battle music, bug fixes, feedback can now be provided directly in the game.
 
