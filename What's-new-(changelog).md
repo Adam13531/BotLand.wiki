@@ -1,5 +1,14 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.86 (February 11th, 2019)
+In general: guest accounts, no need for verified emails, and updated CPU tileset.
+* Add guest accounts.
+  * You can create a guest account without having to type any information whatsoever.
+  * Guest accounts can be created to full accounts at any time.
+  * Guest accounts are locked-down versions of full accounts (no defenses, no ranked matches, etc.). They do not generate replays for defenders.
+* You can now play Bot Land for as long as you'd like without having a verified email address. It's still helpful to do if you'd like to protect your account, and it will eventually be necessary in order to make real-money purchases. To incentivize verifying your account, you'll get a free salvage pack upon completing the process. All existing users (verified or not) were given a salvage pack.
+* Updated the CPU tileset to look like tile-y.
+
 # Client version 0.2.84 (February 3rd, 2019)
 In general: bug fixes.
 * Attempt to fix problem where it says the servers are offline when they aren't. I think the connection was just timing out, so I raised the timeout from 3s → 8s.
