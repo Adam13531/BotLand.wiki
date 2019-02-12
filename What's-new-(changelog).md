@@ -7,7 +7,7 @@ In general: guest accounts, no need for verified emails, and updated CPU tileset
   * Guest accounts can be created to full accounts at any time.
   * Guest accounts are locked-down versions of full accounts (no defenses, no ranked matches, etc.). They do not generate replays for defenders.
 * You can now play Bot Land for as long as you'd like without having a verified email address. It's still helpful to do if you'd like to protect your account, and it will eventually be necessary in order to make real-money purchases. To incentivize verifying your account, you'll get a free salvage pack upon completing the process. All existing users (verified or not) were given a salvage pack.
-* Updated the CPU tileset to look like tile-y.
+* Updated the CPU tileset to look less tile-y.
 
 # Client version 0.2.84 (February 3rd, 2019)
 In general: bug fixes.
