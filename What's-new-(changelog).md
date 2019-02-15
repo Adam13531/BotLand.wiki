@@ -1,6 +1,6 @@
 This page details what's new in each version of Bot Land.
 
-# Client version 0.2.87 (February 15th, 2019)
+# Client version 0.2.88 (February 15th, 2019)
 In general: bug fixes.
 * Fix Avatar page so that close button is showing.
 * Change Blockly search UI and allow it to find snippets (but not full premade scripts like "figure it out").
