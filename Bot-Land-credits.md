@@ -26,8 +26,9 @@ Ian Smith
 ### Sound design and sound effects
 Logan Hayes, of [Dynamix Audio](https://www.dnmxaudio.com/) (and here's his [SoundCloud](https://soundcloud.com/logan-hayes-1))
 
-### [Game trailer](https://www.youtube.com/watch?v=ZoIeQp79LhY)
-Lemondrop ([YouTube](https://www.youtube.com/channel/UCHyhZuOR_zE4pLjmVJkmhkA), [Twitch](https://www.twitch.tv/lemondropped))
+### Game trailer
+ * [Launch trailer](https://youtu.be/iva-cIDi21I) voice-acted by [Adam Wennick](https://adamwennick.com)
+ * [Beta trailer](https://www.youtube.com/watch?v=ZoIeQp79LhY) done entirely by Lemondrop ([YouTube](https://www.youtube.com/channel/UCHyhZuOR_zE4pLjmVJkmhkA), [Twitch](https://www.twitch.tv/lemondropped))
 
 ### Code
 [HiDeoo](https://github.com/HiDeoo/)
