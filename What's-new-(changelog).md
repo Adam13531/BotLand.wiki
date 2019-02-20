@@ -1,5 +1,28 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.90 (February 20th, 2019)
+In general: improve new-player experience.
+* Deselect the current blueprint when tapping outside of the Arena.
+* Fix bug where guests would sometimes get stuck attacking the same person over and over.
+* Hide "skip" button in tutorial in many cases. This constantly confused people; it was a clickable button, so it would attract their focus when they were told to do something in the game even though skipping was almost never what they wanted to do. It's not that skipping was removed completely, but now you can only skip it by performing an action that the tutorial DOESN'T want you to do or by clicking the ❓ menu and skipping through there.
+* Clicking an enemy entity when you have a blueprint selected will now select the entity rather than doing nothing.
+* Fix crash around entering the tutorial from a screen that didn't know about the tutorial (e.g. the Edit Blueprint page).
+* Lower long-press time from 200ms to 100ms. This should make it feel more natural to relocate bots/chips.
+
+Minor fixes/improvements (click to expand):
+<details>
+
+* Add text in tutorial giving a tip about pan/zoom features.
+* Change tutorial overlay opacity 0.4 → 0.7 so that it's more obvious where your focus should be.
+* Change "hide" to "minimize" for the match results screen. I'd gotten feedback that someone thought it would hide the results from the leaderboard with the old wording.
+* Clicking your Botcoin total now opens the Store.
+* Improved wording on several dialogs.
+* Animate scale of rocket button for attack dialogs to make it stand out more.
+* Fix bugs [213](/Adam13531/BotLand/issues/213), [289](/Adam13531/BotLand/issues/289), and [272](/Adam13531/BotLand/issues/272) - they were all caused by having unsaved changes in your defense, entering Test Mode, and then exiting Test Mode in such a way that you skipped past Edit Defense Mode.
+* Fix minor alignment issues with sprites for jackhammer torso and steamroller foot.
+
+</details>
+
 # Client version 0.2.88 (February 15th, 2019)
 In general: bug fixes.
 * Fix Avatar page so that close button is showing.
