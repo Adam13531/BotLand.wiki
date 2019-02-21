@@ -1,5 +1,10 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.91 (February 20th, 2019)
+In general: fix two bugs.
+* Apparently lowering the long-press time from 200ms to 100ms was a bad idea. 😳 Raised it to 200ms again until I figure out something better.
+* Fix bug where salvage packs could not be opened at all.
+
 # Client version 0.2.90 (February 20th, 2019)
 In general: improve new-player experience.
 * Deselect the current blueprint when tapping outside of the Arena.
