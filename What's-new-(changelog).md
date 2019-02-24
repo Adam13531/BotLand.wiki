@@ -1,5 +1,35 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.92 (February 23rd, 2019)
+In general: new UI, lots o' bug fixes.
+
+* Greatly revamp lots of pieces of the UI: colors, borders, buttons, etc. Bot Land got a facelift!
+* Add Open Graph and Twitter meta tags, that way linking play.bot.land into Discord/Twitter/etc. should show nicely. Try it by linking it (politely) in a Discord server that may appreciate it!
+* Allow editing the avatar by clicking the avatar as opposed to just the 🔧 icon.
+
+Minor fixes/improvements (click to expand):
+<details>
+
+* Address the excessive no-WebGL errors people have been getting. This *could* result in some people *not* getting an error when they should be getting one, meaning they'll try to play Bot Land and it'll either be horribly broken or will play like sludge.
+* When a replay is unavailable, show a ❓ next to it with a tooltip for the full explanation.
+* Fix bug where the "Rename script" button was enabled on mobile even though no script was assigned to a blueprint.
+* Prevent navigation to script editor while in tutorial, that way people don't get lost or make bots that end up doing nothing.
+* Fix bug trying to place a chip outside of the Arena. It was supposed to deselect the chip, but instead it resulted in a  bug with infinite recursion.
+* Fix bug around login-related errors. I was marking all errors as being handled, so most errors wouldn't spawn a dialog.
+* Change tooltip after Full Test Mode on the attack button to say "test again" rather than "battle another player".
+* Change replay-speed-button tooltips based on feedback. They thought "Increase replay speed" wasn't the best word choice because it doesn't seem like a replay from the player's point of view. I agree. Changed to "Increase game speed".
+* Remove debug buttons from Setting menu. They were used to toggle the FPS and turn off shaders. I'd always meant to get rid of them.
+* Fix bug where missions would reorder themselves after you canceled one.
+* The EULA/PP now show directly in-game. There are some bugs around this right now.
+* Hardware info tables now scroll horizontally when they can't fit (as opposed to getting truncated).
+* UIs around creating or converting guest accounts has been improved (e.g. accepting the EULA is done via checkbox).
+* Fix bug where switching from JS → Blockly would produce extra whitespace on the right side of the screen.
+* Switching between Quick and Full Test Modes is done via radio buttons at the bottom left rather than the old, clunky style I had before.
+* Fix various Blockly search issues around when search should be visible.
+* Remove the Missions tab on the News page. They already show before and after attacking.
+
+</details>
+
 # Client version 0.2.91 (February 20th, 2019)
 In general: fix two bugs.
 * Apparently lowering the long-press time from 200ms to 100ms was a bad idea. 😳 Raised it to 200ms again until I figure out something better.
