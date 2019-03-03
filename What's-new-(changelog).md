@@ -1,5 +1,31 @@
 This page details what's new in each version of Bot Land.
 
+# Client version 0.2.93 (March 2nd, 2019)
+In general: persistent logins, Twitch-streamers panel, in-game leaderboards, and bug fixes.
+
+* Enable persistent logins (finally!). You can now choose "Stay logged in" in order to have Bot Land remember you for next time. To accommodate this, there is now a "Log out" button in the Settings menu.
+* Add Twitch streamers panel directly to the home screen. Anyone streaming in [this category](https://www.twitch.tv/directory/game/Bot%20Land) on Twitch will be shown (after a couple of minutes of starting the stream).
+* Leaderboards are now directly in the game! Click any rating flag to see them. [The external site](https://codepen.io/HiDeoo/full/VzgXNa/) is still supported in case you want to see them from outside of Bot Land, but the site will no longer be advertised in the game.
+* When in Replay Mode, the ▶ button will automatically advance to the next phase rather than continuing to replay the current phase.
+* Move battle-log avatars to the right side of the log.
+* Fix WebGL bug that I thought I'd fixed during the last deploy. Hopefully no one sees the "your browser doesn't support WebGL" message now.
+* Fix major bug where a defender who deleted their account would cause certain attackers to get stuck; the attackers would perpetually get an error message on trying to find a match.
+
+Minor fixes/improvements (click to expand):
+<details>
+
+* Improve store UI.
+* On phones with notches (e.g. iPhone X), Bot Land will now take up the full screen.
+* Fix iPhone bug where the login screen would show a white bar at the bottom.
+* When you have an unopened salvage pack, the icon will wiggle at you.
+* Fix layout of mobile replay buttons (they weren't aligned to each other properly).
+* Fix an issue where the EULA and privacy policy would be cut off in the pop-up.
+* Improve guest UI for login/registration
+* Replace the 🔀 icon with the dice icon everywhere
+* Change Edit Blueprint page confirm button to always be a ✔ (instead of a ➕)
+
+</details>
+
 # Client version 0.2.92 (February 23rd, 2019)
 In general: new UI, lots o' bug fixes.
 
