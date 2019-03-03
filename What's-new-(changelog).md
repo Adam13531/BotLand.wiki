@@ -1,4 +1,4 @@
-This page details what's new in each version of Bot Land.
+This page details what's new in each version of [Bot Land](https://bot.land/).
 
 # Client version 0.2.93 (March 2nd, 2019)
 In general: persistent logins, Twitch-streamers panel, in-game leaderboards, and bug fixes.
