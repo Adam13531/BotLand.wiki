@@ -131,9 +131,7 @@ I've always wanted Bot Land to be enjoyed as a game first rather than for its po
  * Marketing toward educators/students
 
 ## How does authentication in Bot Land work?
-This was written on October 8th, 2018, so if persistent logins are finally a thing, then this will have to be updated!
-
-1. You type your username and password.
+1. We check to see if you have a token saved. If so, we just send that to the server. I'm not going to detail how expiration/refreshing tokens works. If you don't have a token saved, then we request your username and password and send that.
 2. This is sent to an Account Server over an encrypted connection.
 3. The Account Server reads the salted/hashed password from the database for the username specified.
 4. If your credentials match, a basic [JWT](https://jwt.io/) is created that looks something like `{userId: 5}`. JWTs are not encrypted, but they *are* signed, so the server can be sure that a client hasn't modified a JWT as long as the signing key is kept private.
