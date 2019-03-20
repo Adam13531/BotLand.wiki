@@ -131,12 +131,20 @@ I've always wanted Bot Land to be enjoyed as a game first rather than for its po
  * Marketing toward educators/students
 
 ## How does authentication in Bot Land work?
-1. We check to see if you have a token saved. If so, we just send that to the server. I'm not going to detail how expiration/refreshing tokens works. If you don't have a token saved, then we request your username and password and send that.
-2. This is sent to an Account Server over an encrypted connection.
-3. The Account Server reads the salted/hashed password from the database for the username specified.
-4. If your credentials match, a basic [JWT](https://jwt.io/) is created that looks something like `{userId: 5}`. JWTs are not encrypted, but they *are* signed, so the server can be sure that a client hasn't modified a JWT as long as the signing key is kept private.
-5. The client sends the JWT for every request that requires authentication.
-6. The server verifies the signature of the JWT, then extracts the `userId` specified by the token and performs actions as that user.
+There are two flows here: one where you've chosen not to save your login session, and one where you have (via "remember me" on the login page).
+
+No session saved:
+1. You have to type your username/password. This is sent to the Account Server over an encrypted connection.
+2. The Account Server reads the salted/hashed password from the database for the username specified. If the credentials match, then Aabasic [JWT](https://jwt.io/) is created that looks something like `{userId: 5}`. JWTs are not encrypted, but they *are* signed, so the server can be sure that a client hasn't modified a JWT as long as the signing key is kept private.
+3. See steps below where the flows converge
+
+Session saved:
+1. Your authentication token is sent directly to the Account Server, thus bypassing the need for a username/password. I'm not going to go into details about expiration/refreshing.
+2. See steps below where the flows converge
+
+Both flows converge here:
+1. The client sends the authentication token for almost every request.
+2. The server verifies the signature of the JWT, then extracts the `userId` specified by the token and performs actions as that user.
 
 # Stream answers
 
