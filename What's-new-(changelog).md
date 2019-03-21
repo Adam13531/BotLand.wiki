@@ -1,13 +1,18 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
 # Client version 0.2.94 (March 20nd, 2019)
-In general: 
+In general: lay foundation for mobile notifications, minor UI improvements.
 
+* The bulk of the work done was on the back-end, and none of it is visible/accessible to users yet. This work was in preparation for having mobile push notifications. I just feel the need to tell people why this changelog is so bare. 😜
 
 Minor fixes/improvements (click to expand):
 <details>
 
-* Improve store UI.
+* Add ▶ indicator for previous phases during a match.
+* Update rename-script UI on mobile to no longer user a `window.prompt`.
+* Fix edit script header ribbon left padding.
+* Replace test custom strategy select by a custom dropdown component rather than a `<select>`.
+* Fix warning around showing the EULA and privacy policy.
 
 </details>
 
