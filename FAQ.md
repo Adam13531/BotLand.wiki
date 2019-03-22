@@ -8,6 +8,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [How long have you been working on Bot Land?](#how-long-have-you-been-working-on-bot-land)
  - [Do you plan on making money with Bot Land? How?](#do-you-plan-on-making-money-with-bot-land-how)
  - [How many people are working on Bot Land?](#how-many-people-are-working-on-bot-land)
+ - [How many people are playing Bot Land?](#how-many-people-are-playing-bot-land)
  - [When will the game be released?](#when-will-the-game-be-released)
  - [Does the game work on mobile/phone/tablet? Is there an app?](#does-the-game-work-on-mobilephonetablet-is-there-an-app)
  - [What is your marketing plan?](#what-is-your-marketing-plan)
@@ -102,6 +103,12 @@ Notes about HiDeoo's involvement specifically (since you'll often see HiDeoo in 
   - HiDeoo will be working on various areas of the codebase. It will likely start with DevOps and front-end. Nothing is really "off-limits" though.
   - We're not sure how long HiDeoo will be working on Bot Land (neither in terms of number of hours nor in total duration).
   - This work started in early September, 2018. The codebase was ~72K lines of code (and ~22K lines of comments).
+
+## How many people are playing Bot Land?
+
+At the time of writing (March 22nd, 2019), there aren't a ton of players, although there's no easy way for me to provide an up-to-date number for this FAQ. Right now, the only real way for people to find the game is through the stream, so that results in something like ~6-10 accounts created per hour. However, many of those accounts are guest accounts that never end up converting to full accounts.
+
+If you're interested in some statistics, I *am* trying to update the "growth" section of [this document](https://docs.google.com/document/d/1TiSmB7IaWpIf_7cUWzk7GAtR8VU5I5Py-leABO7fDT4/edit#heading=h.8hql0u2c4tm3) every once in a while.
 
 ## When will the game be released?
 Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in spring of 2019.
