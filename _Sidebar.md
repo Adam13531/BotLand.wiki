@@ -17,8 +17,6 @@
  * *[Personal](/Adam13531/BotLand/wiki/FAQ#personal-answers)*
  * *[Technical](/Adam13531/BotLand/wiki/FAQ#technical-answers)*
 
-**[Bugs](/Adam13531/BotLand/wiki/Bugs)**
-
 **[Not very frequently asked questions](/Adam13531/BotLand/wiki/Not-very-frequently-asked-questions)**
 
 ---
