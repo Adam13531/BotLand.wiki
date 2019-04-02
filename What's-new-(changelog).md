@@ -1,5 +1,12 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.97 (April 2nd, 2019)
+In general: address graphics blurriness, add hi-res avatars in some places, and add a new music track.
+
+* Turn off shaders on all devices. This was a hack to bypass a graphics fuzziness issue on retina desktop devices. As a result of not having shaders enabled, certain effects will either not exist or will look different, e.g. cloaking a bot or lasers hitting a target.
+* Add a new music track that plays in the Arena. Note that right now, when you enter the Arena for the first time in a session, it'll pick one of the two possible Arena tracks and only ever play that for the whole session. I DO want them to switch back and forth eventually.
+* Use detailed bot sprites for the Avatar page, your avatar on the News screen, and editing your blueprint.
+
 # Client version 0.2.94 (March 20nd, 2019)
 In general: lay foundation for mobile notifications, minor UI improvements.
 
