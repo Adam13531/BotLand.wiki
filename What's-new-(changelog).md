@@ -1,5 +1,10 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.98 (April 3rd, 2019)
+In general: fix crash regarding Landmines.
+
+* An error would occur in a certain case involving Landmines on bots.
+
 # Client version 0.2.97 (April 2nd, 2019)
 In general: address graphics blurriness, add hi-res avatars in some places, and add a new music track.
 
