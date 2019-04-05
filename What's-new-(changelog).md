@@ -1,5 +1,10 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.99 (April 4th, 2019)
+In general: improve crispness of graphics in a specific case.
+
+* Layman terms: if you don't have a hi-res display, the game may look better (and possibly perform worse). Technical terms: when `devicePixelRatio === 1` for your browser, I now draw the canvas at 2x the regular size and use CSS to downscale it. 
+
 # Client version 0.2.98 (April 3rd, 2019)
 In general: fix crash regarding Landmines.
 
