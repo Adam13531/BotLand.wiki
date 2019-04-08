@@ -1,5 +1,10 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.101 (April 8th, 2019)
+In general: fix bug with Camera zooming
+
+* There was a broken calculation that caused the Arena to be too zoomed-out in some cases.
+
 # Client version 0.2.99 (April 4th, 2019)
 In general: improve crispness of graphics in a specific case.
 
