@@ -54,7 +54,9 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
 # Game answers
 
 ## What is Bot Land all about?
-[Here's the official site](https://bot.land/), where you'll find [a video](https://youtu.be/BLk683YK-tM) (2m50s) that sums up overall gameplay in addition to having some *much* shorter videos as you scroll down the page. If you'd prefer a text introduction:
+[Here's the official site](https://bot.land/), where you'll find [the trailer](https://youtu.be/iva-cIDi21I) in addition to having some *much* shorter videos as you scroll down the page. There's also [this video](https://www.youtube.com/watch?v=h7zCkwDGyMs) (4m22s) that sums up overall gameplay.
+
+If you'd prefer a text introduction:
 
 Bot Land is an online, multiplayer strategy game with automation at its core. First, you create bots with hardware like Missiles, Cloaking, Shields, etc. After that, you write scripts for them, which is essentially AI. If you don't want to write scripts, that's fine too—there is a library of premade scripts, and the default AI for a bot is pretty well fleshed-out, so you never have to delve into code. This is _not_ a game just for programmers!
 
