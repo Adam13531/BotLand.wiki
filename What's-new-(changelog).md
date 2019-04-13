@@ -1,5 +1,10 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.103 (April 12th, 2019)
+In general: fix context bar bugs.
+
+* Fix several bugs with the context bar (the panel that shows name/description/hardware when you select an entity in the Arena). Many of the bugs had to do with stale data or having multiple selections.
+
 # Client version 0.2.101 (April 8th, 2019)
 In general: fix bug with Camera zooming
 
