@@ -1,5 +1,10 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.105 (April 16th, 2019)
+In general: add in-game documentation.
+
+* There is a large ❔ button in the Blockly and JavaScript editors that will open in-game documentation. This was hastily written and will be improved in the future with more features and with Blockly examples.
+
 # Client version 0.2.103 (April 12th, 2019)
 In general: fix context bar bugs.
 
