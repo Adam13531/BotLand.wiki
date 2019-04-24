@@ -1,5 +1,11 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.106 (April 23rd, 2019)
+In general: fix Android issues
+
+* See Android changelog on [Google Play](https://play.google.com/store/apps/details?id=com.xtonomousllc.botland)
+* Improve in-game documentation a bit (e.g. better styling, clearer distinction between examples).
+
 # Client version 0.2.105 (April 16th, 2019)
 In general: add in-game documentation.
 
