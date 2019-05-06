@@ -1,5 +1,28 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.107 (May 6th, 2019)
+In general: bug fixes and UI improvements.
+
+<details>
+
+- Fix several UIs that would either under- or over-fill their expected contents.
+- Add spinner animations when attacking or saving your defense that indicate that the client is waiting on the server.
+- Fix Z-index issue with several dialogs so that they're layered correctly.
+- When using another player's public-attack link as a guest, you're now warned that the match won't generate a replay.
+- Scroll spies should be slightly more intuitive (see [this bug](https://github.com/Adam13531/BotLand/issues/87) for more information). For example, clicking an image in a scroll spy will always highlight that image.
+- Fix bug where showing a Blockly script and immediately pressing "undo" would clear the whole script.
+- Validate most input on the client for the account-related modals that you can find through the Settings menu.
+- When your battle log is empty and you have no defense, an entry will now show indicating that you should edit your defense.
+- Fix how the store would filter by item type, e.g. typing "ea" would return every head item since "head" is part of each item's name.
+- Improve salvage UI
+  - Hide the no-pack message when loading
+  - Show a spinner instead of the word "loading..."
+- Increase feedback modal size on desktop
+- Add syntax highlighting to in-game documentation
+- Add a button to in-game documentation that will add the Blockly example to the current workspace. Note that this is not extensively used yet, but the functionality is there.
+
+</details>
+
 # Client version 0.2.106 (April 23rd, 2019)
 In general: fix Android issues
 
