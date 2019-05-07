@@ -1,5 +1,10 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.108 (May 7th, 2019)
+In general: bug fix for iOS.
+
+- Fixed a bug with CSS on iOS that was causing many screens to be laid out poorly.
+
 # Client version 0.2.107 (May 6th, 2019)
 In general: bug fixes and UI improvements.
 
