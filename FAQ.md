@@ -62,7 +62,9 @@ Bot Land is an online, multiplayer strategy game with automation at its core. Fi
 
 ## Where do I play Bot Land?
 
-https://play.bot.land/
+- [Web version](https://play.bot.land/)
+- [iOS](https://itunes.apple.com/us/app/bot-land/id1459432771)
+- [Android](https://play.google.com/store/apps/details?id=com.xtonomousllc.botland)
 
 Please keep in mind that the game is in [Beta](https://docs.google.com/document/d/1ZzE0atmhZeC9XBy-IDFZgJ7JTNAGPnkLO6JhmImNDxw), which means you'll come across bugs, unfinished portions, a lack of content, etc.
 
@@ -116,9 +118,13 @@ If you're interested in some statistics, I *am* trying to update the "growth" se
 Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in summer of 2019.
 
 ## Does the game work on mobile/phone/tablet? Is there an app?
-At the time of writing (9/17/18), [the game](https://play.bot.land/) should run on any mobile browser. Keep in mind that the URL bar will show in your browser unless you pin the site to your home screen (find out how to do that [here](https://www.howtogeek.com/196087/how-to-add-websites-to-the-home-screen-on-any-smartphone-or-tablet/)).
+There are apps!
+- [iOS](https://itunes.apple.com/us/app/bot-land/id1459432771)
+- [Android](https://play.google.com/store/apps/details?id=com.xtonomousllc.botland)
 
-More details about this plan (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104). The summary is that native apps are planned that will be thin webview wrappers.
+[The game](https://play.bot.land/) also runs on any mobile browser. Keep in mind that the URL bar will show in your browser unless you pin the site to your home screen (find out how to do that [here](https://www.howtogeek.com/196087/how-to-add-websites-to-the-home-screen-on-any-smartphone-or-tablet/)). The official way of playing on mobile devices is to use the apps above.
+
+More details about mobile (including questions like "what did you decide about React Native, Cordova, etc.") are described [here](https://docs.google.com/document/d/1eZyaYgqWmCfMS7WLEpaaMPr4FGmY3ylQ0C4M46j_2Mw/edit#heading=h.e474ddu3i104). The summary is that the native apps are thin webview wrappers.
 
 ## What is your marketing plan?
 I made a public document about this [here](https://goo.gl/yi1xf6).
