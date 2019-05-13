@@ -145,6 +145,8 @@ I've always wanted Bot Land to be enjoyed as a game first rather than for its po
  * The teaching aspect
  * Marketing toward educators/students
 
+I think the best summation of my original target audience is "people who like StarCraft but don't have the APM to be able to play competitively". I thought this would end up being strategy gamers from ~15-25. At the time of writing (May, 2019), it's perhaps a bit too early to say, but I have a feeling that the *actual* target audience is going to end up being much more programmer-y than just "strategy gamers".
+
 ## How does authentication in Bot Land work?
 There are two flows here: one where you've chosen not to save your login session, and one where you have (via "remember me" on the login page).
 
