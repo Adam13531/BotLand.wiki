@@ -43,7 +43,7 @@ Here, we see the bot on the left is punching a cloaked bot even though it called
 4. Calling `melee('right');` is blind-firing Melee and will hit whatever is to your right, which in this case is the cloaked bot.
 
 # Have you thought about adding a script market to Bot Land?
-(keywords: auction, buy, sell)
+(keywords: auction, buy, sell, shop, store)
 
 To clarify: this would be an idea where you could buy/sell scripts in the game to other players.
 
