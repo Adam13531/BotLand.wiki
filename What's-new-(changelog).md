@@ -1,5 +1,30 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.109 (May 17th, 2019)
+In general: bug fixes and new-player improvements.
+
+* New Blockly scripts contain helpful comments and a figure-it-out block to help new players get started.
+* Change bot-placement text to help new players. Many players were confused about why the game told them they could place X more bots in the game when they'd already placed the maximum amount in the current phase. I changed the wording slightly to hopefully clarify the confusion.
+* Fix bug where you would still end up deleting Blockly blocks by dragging them to where the toolbox *would be* if it were open.
+* Fix server-crashing bug with validating defenses.
+* The blueprint selector automatically closes when a battle starts. If this happens, then it'll automatically open when the battle is done playing out.
+* In-game documentation now remembers what you were last viewing so that closing it doesn't cause you to lose context.
+* Allow for arrow keys, backspace, and delete on the selected bot in the Arena.
+
+<details>
+
+* Shrink leaderboard width by 30px on mobile.
+* Fix bug where pressing '3' on the News page would show an error in the UI.
+* Fix bug where the salvage UI smoke particles would get stuck.
+* Change wording on "servers offline" message to make it more user-friendly.
+* The convert-to-full-account dialog now properly shows above the salvage UI.
+* Fix bug where the avatar cosmetics inventory wasn't taking up the allotted space on Chrome.
+* Adjust rename script animation on mobile so that the resting position of the ✔ lines up with the position of the ✏ that you clicked to start renaming.
+* When on a browser on iOS, you'll now get a banner advertising the app. We *attempted* to do this on Android, but I don't think it's working.
+* Fix bug where pressing number keys would be completely consumed by certain parts of Bot Land, thus preventing things like ctrl+1 to change browser tabs.
+
+</details>
+
 # Client version 0.2.108 (May 7th, 2019)
 In general: bug fix for iOS.
 
