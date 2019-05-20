@@ -20,7 +20,7 @@ In general: bug fixes and new-player improvements.
 * The convert-to-full-account dialog now properly shows above the salvage UI.
 * Fix bug where the avatar cosmetics inventory wasn't taking up the allotted space on Chrome.
 * Adjust rename script animation on mobile so that the resting position of the ✔ lines up with the position of the ✏ that you clicked to start renaming.
-* When on a browser on iOS, you'll now get a banner advertising the app. We *attempted* to do this on Android, but I don't think it's working.
+* When on a browser on iOS or Android, you'll now get a banner advertising the app.
 * Fix bug where pressing number keys would be completely consumed by certain parts of Bot Land, thus preventing things like ctrl+1 to change browser tabs.
 
 </details>
