@@ -1,5 +1,11 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.110 (May 21st, 2019)
+In general: guest-account feedback and bug fix.
+
+* After being logged into a guest account for 3 minutes, you'll be prompted for feedback. Answering 👍 will suggest that you convert to a full account. Answering 👎 will ask what you don't like about the game and send the feedback to us.
+* Fix bug where choosing "stay logged in" as a guest account and then reloading Bot Land would incorrectly treat you as a full account, leading to lots of bugs (e.g. not being able to convert to a full account, getting into parts of the UI you shouldn't be able to get to, etc.).
+
 # Client version 0.2.109 (May 17th, 2019)
 In general: bug fixes and new-player improvements.
 
