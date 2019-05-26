@@ -1,4 +1,4 @@
-This page details what's new in each version of [Bot Land](https://bot.land/).
+This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
 # Client version 0.2.111 (May 25th, 2019)
 In general: revamp tutorial (still a WIP), fix several bugs.
