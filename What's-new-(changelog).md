@@ -1,5 +1,17 @@
 This page details what's new in each version of [Bot Land](https://bot.land/).
 
+# Client version 0.2.111 (May 25th, 2019)
+In general: revamp tutorial (still a WIP), fix several bugs.
+
+* Revamp entire introductory set of tutorials. There's [an excessively long write-up on this here](http://bit.ly/2VEsEHC) outlining the problems and the proposed solutions. This still requires some work to be considered complete (they don't grant Botcoin yet, the wording could probably be improved, and there's some polish needed), but I wanted to get feedback on the new tutorials as soon as possible.
+* Fix bug where the attack button would get stuck in the loading state. This occurred every time you didn't place enough bots to be able to actually commence a match but you pressed the "Attack" button anyway..
+* Add hardware icons in Blueprint Editor and Store ([image here](https://imgur.com/aRQ4ZEk)). This should make it easier to use X-ray Mode and just generally inspect bots at a glance since it'll reinforce what the icons represent.
+* Fix bug where dragging hardware on iOS would not make the icon follow your finger. This made it very difficult to equip some hardware.
+* Fix bug where dragging hardware on iOS would scroll the hardware inventory.
+* When asking guests for feedback, there is now an "ask me later" button for those who feel like 5 minutes is too soon.
+* Increase time before asking guests for feedback from 3 minutes to 5 minutes.
+* When the servers are offline for whatever reason, the client now shows a "try connecting again" button so that you don't have to close the app/site.
+
 # Client version 0.2.110 (May 21st, 2019)
 In general: guest-account feedback and bug fix.
 
