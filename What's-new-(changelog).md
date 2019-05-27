@@ -1,5 +1,19 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.112 (May 27th, 2019)
+In general: improve tutorial, fix tutorial bugs (note: this is still a WIP).
+* Make tutorial more succinct (and hopefully a tiiiiny bit clearer too).
+* Fix bug in final introductory tutorial where you would be left with "phantom blueprints", i.e. blueprints from the tutorial that you weren't allowed to use. I think the only solution was to refresh.
+
+Minor fixes/improvements (click to expand):
+<details>
+
+* Disable ability to watch previous phases in the high-level strategy tutorial.
+* Hide chip sockets in intro tutorials. This was done so as not to confuse new players with a mechanic that we never talk about in the tutorial.
+* Add a margin to the CPU image in the very first tutorial.
+
+</details>
+
 # Client version 0.2.111 (May 25th, 2019)
 In general: revamp tutorial (still a WIP), fix several bugs.
 
