@@ -16,6 +16,7 @@ Minor fixes/improvements (click to expand):
 * Add cursor:pointer to all slots to make it obvious that you can click them.
 * Improve tutorial text wording and some styling.
 * Clarify Stunning Lasers and stunlock in the extended item description.
+* Fix bug with Blockly search where combinations of blocks would sometimes be missing certain constituent blocks.
 
 </details>
 
