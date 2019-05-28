@@ -1,5 +1,24 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.113 (May 28th, 2019)
+In general: improve tutorial (still a WIP).
+* New players are now forced to attack a real player at the end of the tutorial. The old options were "Explore on my own" and "Open the ❓ menu", but in witnessing people play the game, those options almost always led to them being confused for longer.
+
+Minor fixes/improvements (click to expand):
+<details>
+
+* Improve first tutorial. If a user drags a bot into the Arena instead of just selecting it, the tutorial will branch into a good experience instead of just preventing the user from placing the bot that way.
+* Fix bug in fifth tutorial where you couldn't edit/create blueprints.
+* Allow canceling out of the blueprint editor in fifth tutorial rather than popping up an error dialog.
+* Change the words "No script assigned" to "Default script". This would show underneath a bot that had the default script (i.e. none assigned) and in the script-selection dropdown.
+* Add tooltips to empty hardware slots in the Blueprint Editor. This may help brand new users figure out what the slots are for.
+* Remove the error on having the maximum number of attack blueprints when trying to re-run the new tutorial (this wouldn't have affected new players).
+* Add cursor:pointer to all slots to make it obvious that you can click them.
+* Improve tutorial text wording and some styling.
+* Clarify Stunning Lasers and stunlock in the extended item description.
+
+</details>
+
 # Client version 0.2.112 (May 27th, 2019)
 In general: improve tutorial, fix tutorial bugs (note: this is still a WIP).
 * Make tutorial more succinct (and hopefully a tiiiiny bit clearer too).
