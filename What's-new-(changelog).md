@@ -1,5 +1,16 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.114 (May 28th, 2019)
+In general: fix bugs, improve UI.
+
+* Fix bug where sometimes you couldn't start a match that you should have been able to.
+* Fix bug where the tutorial would sometimes show steps on the loading screen.
+* After completing a match, your total attack rating and Botcoin will now show (instead of just showing the deltas). Note that on mobile, there's only space to show the Botcoin total, not the attack-rating total as well.
+* Fix bugs in the ❓ menu for tutorials
+  * It couldn't be scrolled on any platform.
+  * You couldn't close it by clicking to the *sides* of the dialog.
+* When submitting feedback as a guest, you are given the option to choose "Other" and type in a reason. Previously, this had no minimum length requirement, so people would check "Other" without specifying what the feedback was. :(
+
 # Client version 0.2.113 (May 28th, 2019)
 In general: improve tutorial (still a WIP).
 * New players are now forced to attack a real player at the end of the tutorial. The old options were "Explore on my own" and "Open the ❓ menu", but in witnessing people play the game, those options almost always led to them being confused for longer.
