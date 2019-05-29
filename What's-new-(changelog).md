@@ -1,5 +1,25 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.115 (May 29th, 2019)
+In general: tutorial and new-player improvements.
+
+* Force new players to do the tutorial. After a lot of deliberating, I think it's best NOT to give new players a choice on whether they want to do the new tutorial.
+* Grant Botcoin on completing the introductory tutorials.
+    * Nothing tells the user that this is the case yet.
+    * I changed the starting Botcoin from 75 to 50 since users are granted the extra 25 Botcoin through the tutorials now (5 Botcoin each).
+* When a battle lasts for longer than five seconds, a tooltip will appear on the increase-replay-speed button telling you that you can speed up the battle. After doing so with this tooltip open, you won't see the message again on the same device.
+
+Minor fixes/improvements (click to expand):
+<details>
+
+* Remove dialogs at the end of intro tutorials. The dialogs had an IOU message saying that you'd get Botcoin. You DO get Botcoin now, but you aren't told about it and likely won't be until we have toast notifications in the game.
+* Reset replay speed to 1x for introductory tutorials.
+* On desktop, your script name is now a link to the script editor.
+* Fix issue where the mission log on the pre-attack screen can show only two missions instead of three.
+* Rename store hardware categories. They were "Attack hardware" and "Defense hardware", which led users to believe that the hardware could only be used by attackers or defenders. That distinction isn't in the game (yet), so I renamed them to "Weaponry" and "Support hardware".
+
+</details>
+
 # Client version 0.2.114 (May 28th, 2019)
 In general: fix bugs, improve UI.
 
