@@ -1,5 +1,13 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.116 (June 3rd, 2019)
+In general: tutorial and new-player improvements.
+
+* Change fifth tutorial to grant permanent blueprints. Previously, you were given blueprints in the fifth tutorial that would cease to exist when the tutorial was over. Now, whatever you end up with at the end of the battle will be saved to your account. This should make it easier for new players to attack another player when they're done with the tutorial.
+* Make "figure it out" its own entire Blockly section alongside Snippets, Premade Scripts, and Advanced.
+* Improve tutorial in various minor ways (bolded more words, fixed a rare bug, and one other thing not worth mentioning).
+* Change empty-cosmetics-category text. Instead of "You have no Heads", for example, it now says "You have no head items".
+
 # Client version 0.2.115 (May 29th, 2019)
 In general: tutorial and new-player improvements.
 
