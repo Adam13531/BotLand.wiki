@@ -1,5 +1,20 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.117 (June 5th, 2019)
+In general: premade blueprints and tutorial improvements.
+* Add premade blueprints. This should greatly help new users to the game since the blueprints don't have to be made from scratch, but they can be customized just like regular blueprints after being selected. This feature still requires some polish, but the bulk of the work is done.
+* Users can no longer skip the introductory tutorials (you used to be able to by clicking something that the tutorial *didn't* tell you to do, then you'd be presented with the "skip" option).
+
+Minor fixes/improvements (click to expand):
+<details>
+
+* Add goofy reminderHint embellishments around increasing font sizes and the 😡 emoji. This is mostly a joke just to keep people engaged during the tutorial.
+* Highlight enemy bots during the third tutorial. This should make it more obvious that the user has to tap them.
+* Clarify public-attack link-hiding UI. Previously, part of your attack link would show even when hidden, so it was less obvious to new players how you should use the UI.
+* Normalize capital letters in tutorial display names.
+
+</details>
+
 # Client version 0.2.116 (June 3rd, 2019)
 In general: tutorial and new-player improvements.
 
