@@ -1,5 +1,12 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.118 (June 5th, 2019)
+In general: fix major bugs, clarify points of confusion.
+* [Hopefully] fix mobile notifications. They've apparently been broken since they launched 2-3 months ago... 😳
+* Fix bug on iOS that prevented players from making it past the third tutorial.
+* During the introductory tutorial, you'll now get toast notifications indicating that you get 5 Botcoin each time you complete a tutorial section (for a total of 25 Botcoin). Note that before this, you would get the Botcoin, but nothing would tell you that you got it, so this change is purely informational.
+* Add tooltips to circular button groups on desktops. The ✖ button previously had no tooltip and tended to confuse new players.
+
 # Client version 0.2.117 (June 5th, 2019)
 In general: premade blueprints and tutorial improvements.
 * Added premade blueprints. This should greatly help new users to the game since the blueprints don't have to be made from scratch, but they can be customized just like regular blueprints after being selected. This feature still requires some polish, but the bulk of the work is done.
