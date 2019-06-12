@@ -1,3 +1,9 @@
+# UPDATE (READ THIS)
+Almost all of this information is directly in the game as of about May, 2019, and it should be improving as time goes on.
+
+To get to this page, click the ❔ from the script editor: https://imgur.com/VQO6NYR.png
+
+
 # Coding
 
 ## Table of Contents
