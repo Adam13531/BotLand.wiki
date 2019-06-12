@@ -4,6 +4,10 @@ Almost all of this information is directly in the game as of about May, 2019, an
 To get to this page, click the ❔ from the script editor: https://imgur.com/VQO6NYR.png
 
 
+To see the original documentation, expand this:
+
+<details>
+
 # Coding
 
 ## Table of Contents
@@ -497,3 +501,5 @@ Returns the largest between multiple numbers.
 | `EMP()` | `emp()` |
 | `canEmp()` | `canEMP()` |
 | `count()` | `size()` |
+
+</details>
