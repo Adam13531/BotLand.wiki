@@ -1,6 +1,6 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
-# Client version 0.2.118 (June 11th, 2019)
+# Client version 0.2.120 (June 11th, 2019)
 In general: add unranked battles.
 * You can now challenge other players without anxiety! A separate, hidden, unranked-specific rating will be used for unranked battles, so you will still play against different defenders, but no one (including you) will see the ratings/rankings. Note that this is still a prototype-level feature, so there may be bugs and future UI fixes.
 
