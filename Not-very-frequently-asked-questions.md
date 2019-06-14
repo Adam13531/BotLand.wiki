@@ -56,7 +56,7 @@ I will almost certainly not be adding this for a number of reasons:
 6. If a new version of the game invalidates a script, then it means that it would have to be removed/updated on the market.
 
 # Will you ever add fog of war to Bot Land?
-The reason I don't want fog of war in Bot Land is because it hides information from attackers, meaning phase 1 of every game would end up being exactly the same for all players. I don't want to cut through the strategy of having to inspect enemy bots first.
+The reason I don't want fog of war in Bot Land is because it hides information from attackers, meaning round 1 of every game would end up being exactly the same for all players. I don't want to cut through the strategy of having to inspect enemy bots first.
 
 The one thing I would consider as a sort of compromise is a chip that may do something similar to fog of war, that way the defender has to use one of their limited chip slots for that specific advantage.
 
@@ -82,11 +82,11 @@ Also, for a while, I had planned on having pits and walls in the game (FYI: pits
 
 One compromise here is to have different *appearances* without having different *functionality* (i.e. skins/tilesets). This is a planned feature.
 
-# Why don't artillery shells land/explode at the end of a phase?
+# Why don't artillery shells land/explode at the end of a round?
 Artillery shells are the only projectile in the game that take time to reach their targets. When you see them hanging in the air at the end of a match, it's because the match ended before they got a chance to land. You may wonder, "Why don't you delay the match's end until the shells land?" The reason is because if we waited for shells to land, then we should give bots a chance to run their code as well. However, by doing that, bots would get a chance to dodge, heal, shield themselves, etc., which would lead to this scenario:
 
 1. Attacker has one bot left and fires an artillery shell at a defender bot. The shell hasn't landed yet.
-2. While the shell is in the air, the attacker's single bot dies (which would trigger the end of a phase).
+2. While the shell is in the air, the attacker's single bot dies (which would trigger the end of a round).
 3. The defender bots end up getting an extra turn. Maybe they all use Repair on themselves since they can no longer detect enemy bots. The resulting healing could be worth more life than the artillery shell would deal if it landed.
 
 Note: it may __seem__ like Lasers and Missiles also take time to reach their targets, but they are actually instantaneous projectiles; damage is dealt as soon as you call fireLasers() or fireMissiles(). The projectiles/animation only exist on the client so that players aren't confused about damage sources. 
