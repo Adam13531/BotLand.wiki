@@ -1,12 +1,25 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.121 (June 14th, 2019)
+In general: add login rewards, fix bugs, more newcomer friendliness.
+
+* Add pseudo-random login rewards. You get your first by logging in >=8 hours after the time you made your account. After that, you'll get them at an average rate of once every 7½ days (but there's a lot of variance!).
+* Fix bug where battle log only showed unranked battles. This was only visual; most matches against you were likely ranked and *did* result in ratings/Botcoin changes.
+* Attempt number 5 at fixing mobile notifications. I swear I'll get them working one day! ✊
+* Modify premade Blockly scripts.
+  * I got rid of "Teleport and Melee" since it was really just two snippets.
+  * I added "Friendly support" and "Weapons master".
+* Show scripting-video pop-up when entering the script editor. It'll only open once on its own, then you can find it in the ❓ menu if you want to see if again. This should help alleviate some confusion around how to use Blockly.
+* Limit height of premade blueprint list.
+* Change the word "phase" to "round" everywhere. People were confused about phases, so I hope this helps new users a bit.
+
 # Client version 0.2.120 (June 11th, 2019)
 In general: add unranked battles.
 * You can now challenge other players without anxiety! A separate, hidden, unranked-specific rating will be used for unranked battles, so you will still play against different defenders, but no one (including you) will see the ratings/rankings. Note that this is still a prototype-level feature, so there may be bugs and future UI fixes.
 
 # Client version 0.2.118 (June 10th, 2019)
 In general: fix major bugs, clarify points of confusion.
-* [Hopefully] fix mobile notifications. They've apparently been broken since they launched 2-3 months ago... 😳
+* [Hopefully] fix mobile notifications. They've apparently been broken since they launched 2-3 months ago... 😳 (UPDATE FROM 6/14/19 - I certainly did not fix them in this patch)
 * Fix bug on iOS that prevented players from making it past the third tutorial.
 * During the introductory tutorial, you'll now get toast notifications indicating that you get 5 Botcoin each time you complete a tutorial section (for a total of 25 Botcoin). Note that before this, you would get the Botcoin, but nothing would tell you that you got it, so this change is purely informational.
 * Add tooltips to circular button groups on desktops. The ✖ button previously had no tooltip and tended to confuse new players.
