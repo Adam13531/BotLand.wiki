@@ -98,13 +98,9 @@ Bot Land is set up such that attackers can get an overview of a defender's strat
 Because of this, hardware that requires you to react should not be given to attackers. The hardware that best exemplifies this is Infinite Shield, which is something I tried adding to the game a while ago. Infinite Shield absorbs very little damage for as long as the bot is alive and has no cooldown. For comparison, "Regular" Shield absorbs a good deal of damage, but *only for a certain number of turns*. You were meant to spam Infinite Shield in your "downtime" to build up an increasingly powerful shield, but it would take tens of turns to get the point where it surpasses Regular Shield. This worked fine for defenders because attackers could see that this strategy was being employed and kill the shielding bots. However, there was no downside to this as an attacker; you could sit in the corner for 200 turns and build up a super shield. Defenders can't "respond" to this without crippling their defense to all other strategies.
 
 # What are unranked matches? Why am I only being entered into unranked matches?
-Note: this was written on February 22nd, 2017 and may have changed since then.
+In Bot Land, if you've beaten a player's defense, then you'll likely be able to beat it with the exact same strategy the second time you play against it. In order to prevent people from abusing that property of Bot Land, we give defenders 24 hours after losing a match to change their defense before they're able to be matched with the same attacker. Stated differently: this means that you can't attack the same person twice in 24 hours and have them both count as ranked matches.
 
-In Bot Land, if you've beaten a player's defense, then you'll likely be able to beat it again the second time you play against it with exactly the same strategy. In order to prevent people from abusing that property of Bot Land, we give defenders 24 hours after losing a match to change their defense before they're able to be matched with the same attacker. Stated differently: this means that you can't attack the same person twice in 24 hours and have them both count as ranked matches.
-
-However, while Bot Land is still growing, we don't want players to try attacking and get an error like "you have played against all possible players; please come back later", so I've provided the ability for you to play unranked matches. The only way you should get unranked matches for now is if you've played ranked matches against all possible defenders in the last 24 hours.
-
-Eventually, this shouldn't be a problem because Bot Land should have more than ~500 valid defenders at any given time, so you should always have plenty of people to choose from.
+At the time of writing (June 17th, 2019), if you attempt to play a ranked match after having played against *all* possible defenders already, the match type will be "downgraded" to unranked. As the game grows, this should be less of a problem because Bot Land should have more than ~500 valid defenders at any given time, so you should always have plenty of people to choose from.
 
 # How do sensors work in Bot Land? What does "activating them" mean?
 
