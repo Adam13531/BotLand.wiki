@@ -16,6 +16,12 @@ There are several caveats to using this function:
 
 * This only works in Test Mode. That means that you need to go through **Edit Defense** for any of this to work in the first place. It also means that you do not have to remove `debugLog` calls from your script before saving it; the information can’t be seen by other players just like how your overall script can’t be seen by other players.
 
+* The argument type is closely checked, so something like `debugLog(x > 0 && y > 0)` will not work, but this will: `debugLog('' + (x > 0 && y > 0))`. In general, define the argument to `debugLog` on its own line, e.g.
+```js
+message = x > 0 && y > 0;
+debugLog(message);
+```
+
 * The output from `debugLog` prints all at once, and it prints before anything has started animating in the Arena. The flow of actions is this:
   * You press the *Test* button to see what will happen with your bots/scripts.
   * Your device simulates the entire match ahead of time and produces a step-by-step replay that won’t actually play back yet.
