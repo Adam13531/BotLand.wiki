@@ -1,5 +1,20 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.122 (June 18th, 2019)
+In general: a potpourri of improvements.
+
+* Attempt number 6 at fixing mobile notifications. I *must* be close! 😭
+* Reenable Google Analytics. IP anonymization is enabled and ad personalization is turned off. The [privacy policy](https://share.bot.land/privacy) has been updated as a result.
+* Only deselect blueprint when clicking >1 tile out of bounds. Previously, clicking the closest boundary tiles in the Arena when a blueprint was selected would deselect the blueprint. Now, that perimeter will retain your selection, but the tiles just outside of those will still deselect your blueprint.
+* Show error dialog when a ranked match cannot be found. Previously, when a user wanted to join a ranked match and couldn't, we would silently convert the game to an unranked match. This would lead to some problems now that unranked games can be started voluntarily, so I think it's better to expose an error and give the user the choice of starting an unranked game.
+* Properly loop Arena music tracks. Previously, we would always play the same track over and over. Now, it'll play one track twice, then the other track twice, then keep repeating this cycle of four plays in this fashion.
+* Animate the blueprint selector opening/closing.
+* Center match result information.
+* Add tooltip to the icons denoting rounds at the bottom. They explain what rounds are and that you can watch replays using them if one exists in the round you hovered over.
+* Clarify text in first tutorial about where to place your bots. Some users were confused when they tried to place bots too close to the CPU.
+* Change login page slightly. Instead of ever showing "Follow me on Twitch", it now only shows when I'm live. Also, I removed the "Feedback" link from the mobile login page. These two changes mean that when I'm not live on Twitch, the mobile login page will have no extra text.
+* Correct typo in in-game documentation ("Zap hardware" → "Zapper hardware").
+
 # Client version 0.2.121 (June 14th, 2019)
 In general: add login rewards, fix bugs, more newcomer friendliness.
 
