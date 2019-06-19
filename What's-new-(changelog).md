@@ -1,5 +1,12 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.123 (June 19th, 2019)
+In general: fix mobile notifications and some bugs.
+* Try to fix mobile notifications (*again*). There were so many bugs. 🐛
+* Fix Arena music loop during a battle.
+* Fix small memory leak on cosmetic items in the inventory.
+* Fix client-side bug around enabling many mobile notifications in rapid succession on a device unrecognized by the server (i.e. it's your first time enabling notifications).
+
 # Client version 0.2.122 (June 18th, 2019)
 In general: a potpourri of improvements.
 
