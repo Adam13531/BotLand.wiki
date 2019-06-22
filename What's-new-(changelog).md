@@ -1,5 +1,11 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.125 (June 21st, 2019)
+In general: add round-skipping and fix bugs.
+* Add round-skipping to battles. To use this, long-press the pause button while a match is playing out (it takes 1½ seconds to activate).
+* Fix bug where the button to start an unranked attack didn't show on iOS.
+* Fix content of mobile notifications. The notifications were going out correctly before this, but the numbers in the notifications were wrong.
+
 # Client version 0.2.123 (June 19th, 2019)
 In general: fix mobile notifications and some bugs.
 * Try to fix mobile notifications (*again*). There were so many bugs. 🐛
