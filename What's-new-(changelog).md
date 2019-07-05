@@ -1,5 +1,31 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.126 (July 5th, 2019)
+In general: 🎉 fix crashes 🎉, add revenge battles, add new login/registration flow, add attack replays, fix bugs.
+
+* Cut down on GPU memory usage. This should fix crashes in lower-end devices (especially iOS devices). It's hard to give exact numbers because there are so many factors, but I'd say there's roughly 40% lower memory usage.
+* Add revenge battles. You will now see a red icon next to most replays in your battle log indicating that you can get revenge on that player! Revenge battles:
+  * Are unranked
+  * Are only able to be done once per match to prevent spamming
+  * Can be bounced back and forth between two players (i.e. Player X can get revenge on Player Y, which then allows Player Y to get revenge on X if they want, and so on back and forth)
+  * Can be started regardless of whether you won/lost the original match
+  * Do not give any rewards
+* You can now view your last three **attack** replays in your battle log!
+* Add new sign-in and sign-up flow. It is now tabbed rather than all trying to take place in one area. It also should be slightly clearer for guests that they can log in as their existing guest account.
+* Pause music when minimizing Bot Land on mobile. This should fix the bug where the music would play infinitely (even after closing Bot Land 😳).
+* You can skip to the end of the round by clicking the ⏩ icon in the round's progress bar directly (you can still skip to the end by long-pressing the ⏸ button if you prefer).
+
+Minor fixes/improvements (click to expand):
+<details>
+
+* Swap order of "resume match" and "cancel" for when you attack via someone's public-attack link. This matches the order that revenge battles use.
+* Fix bug around deleting an account with "stay logged in" enabled. You would get stuck in an infinite loop of errors on the client because we kept trying to log you in as an account that no longer existed.
+* Fix bug with skipping to end of replays that would rarely occur when an entity was on fire and died due to the damage-over-time effect.
+* Fix bug with rate-limited matchmaking where a user wouldn't be told why they couldn't join a new match.
+* Decrease time before rate-limiting matchmaking in an effort to make "downgrading" to an unranked match smoother. I.e. you would try to join a ranked match, but the server wouldn't find any, so you'd see a dialog saying "play unranked match instead". Clicking this second dialog would usually result in a message saying that you've been rate-limited.
+
+</details>
+
 # Client version 0.2.125 (June 21st, 2019)
 In general: add round-skipping and fix bugs.
 * Add round-skipping to battles. To use this, long-press the pause button while a match is playing out (it takes 1½ seconds to activate).
