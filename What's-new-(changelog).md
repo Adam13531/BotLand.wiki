@@ -1,5 +1,11 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.127 (July 8th, 2019)
+In general: fixed broken guest sign-up.
+
+* Signing up as a guest is no longer broken.
+* Revenge matches that you played as an attacker are labeled "REVENGE MATCH", not "UNRANKED MATCH".
+
 # Client version 0.2.126 (July 5th, 2019)
 In general: 🎉 fix crashes 🎉, add revenge battles, add new login/registration flow, add attack replays, fix bugs.
 
