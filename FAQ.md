@@ -115,7 +115,7 @@ At the time of writing (March 22nd, 2019), there aren't a ton of players, althou
 If you're interested in some statistics, I *am* trying to update the "growth" section of [this document](https://docs.google.com/document/d/1TiSmB7IaWpIf_7cUWzk7GAtR8VU5I5Py-leABO7fDT4/edit#heading=h.8hql0u2c4tm3) every once in a while.
 
 ## When will the game be released?
-Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The release will hopefully be in summer of 2019.
+Alpha was launched on January 30th, 2017. Beta was launched on November 7th, 2017. The tentative release date is September 24th, 2019.
 
 ## Does the game work on mobile/phone/tablet? Is there an app?
 There are apps!
