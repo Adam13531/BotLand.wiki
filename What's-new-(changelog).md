@@ -1,5 +1,15 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.128 (July 16th, 2019)
+In general: improve performance and fix bugs.
+
+* Cut down on memory usage of small images in the UI by 40-90% (depending on the size of the bot in the UI and your screen's pixel density). This is a *drastic* savings: some images were 100 KB and will now be 12-37 KB.
+* Fix guest conversion bug. Previously, rather than converting your account, it would make a brand new account with the name/email that you wanted. This caused several unintended side effects, e.g. being put back into the tutorial no matter what.
+* Fix bugs with notification times:
+  * Notifications would be sent 30 minutes later each day. They will now always be sent around noon UTC.
+  * Daily and weekly notifications were not guaranteed to be synchronized. This meant that you would not get combined roll-ups at the end of the week and would instead get two separate notifications.
+* Animate rating and Botcoin amounts changing in the match results screen.
+
 # Client version 0.2.127 (July 8th, 2019)
 In general: fixed broken guest sign-up.
 
