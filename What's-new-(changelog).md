@@ -1,5 +1,9 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.129 (July 17th, 2019)
+In general: improve performance.
+* Memory usage should be reduced by something like 24%. This is the result of *downgrading* an internal library ([PixiJS](https://www.pixijs.com/)).
+
 # Client version 0.2.128 (July 16th, 2019)
 In general: improve performance and fix bugs.
 
