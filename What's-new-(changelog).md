@@ -1,5 +1,14 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.130 (July 19th, 2019)
+In general: improve tutorial experience.
+* Improve tutorial experience
+    * Remove first tutorial entirely. In it, you were tasked with destroying a defenseless CPU. Now, the first tutorial is destroy a CPU that has weak bots accompanying it.
+    * Remove create-blueprint buttons when they aren't usable
+    * Change wording on first tutorial to add a reference to ΩMEGACORP ⚡
+    * Increase opacity of tutorial background overlay to make it easier to spot what's being highlighted
+* Fix bug where the open-salvage dialog would show on top of the convert-account dialog.
+
 # Client version 0.2.129 (July 17th, 2019)
 In general: improve performance.
 * Memory usage should be reduced by something like 24%. This is the result of *downgrading* an internal library ([PixiJS](https://www.pixijs.com/)).
