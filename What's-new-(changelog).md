@@ -1,5 +1,12 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.2.131 (August 2nd, 2019)
+In general: Challenge Mode and bug fixes.
+* Challenge Mode is now in the game! Every day, there will be three unique challenges: easy, medium, and hard. This feature is still a prototype, so please bear with us as we test this out! Note that the stars you earn are currently just for bragging rights (and in the distant future, all accumulated stars will likely be shown on a single page to amplify your Brag Radius™).
+* Fix a clipping issue with bot graphics in the avatar and blueprint editors.
+* Fix bug with notched phones where the UI wouldn't extend all the way to the right of the phone.
+* Lay support for monetization and a [Steam](https://store.steampowered.com/app/1119870/Bot_Land/) version of the game. This doesn't actually impact you, the player, just yet, but I wanted to talk about it somewhere! 😄
+
 # Client version 0.2.130 (July 19th, 2019)
 In general: improve tutorial experience.
 * Improve tutorial experience
