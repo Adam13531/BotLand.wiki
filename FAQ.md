@@ -94,6 +94,8 @@ I started both the stream and the development of the game on the same day: Septe
 ## Do you plan on making money with Bot Land? How?
 Yes. Bot Land will be a free-to-play (but not pay-to-win) game. You can find out more about this [here](https://share.bot.land/monetization.html).
 
+There are actually four platforms that Bot Land is available on ([Steam](https://store.steampowered.com/app/1119870/Bot_Land/), [itch.io](https://xtonomous.itch.io/bot-land), [iOS](https://itunes.apple.com/us/app/bot-land/id1459432771), and [Android](https://play.google.com/store/apps/details?id=com.xtonomousllc.botland)), and all of them have their own payment processors
+
 ## How many people are working on Bot Land?
 (keywords: "who did the artwork/music/UX/UI?", "are you working on this alone?")
 
@@ -220,7 +222,7 @@ Yes, it is. I stream for about 32 hours a week.
 First of all, Bot Land is going to take until at least April of 2019 before it could even be considered "done". After I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
 
 After that, if Bot Land is not successful, you'll likely see me fade away into a gray blob somewhere in corporate America. This is obviously not what I'm hoping for! There are several strategies I have in mind to try to rescue it from the brink:
-* Attract more users (e.g. by releasing on the App Store, Google Play, Steam, Itch, etc.)
+* Attract more users
 * Try to get more money from existing users (most likely by adding advertisements)
 * Try to get more money via other avenues (e.g. crowd-funding or a part-time job)
 
