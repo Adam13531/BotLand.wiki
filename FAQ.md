@@ -12,6 +12,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [When will the game be released?](#when-will-the-game-be-released)
  - [Does the game work on mobile/phone/tablet? Is there an app?](#does-the-game-work-on-mobilephonetablet-is-there-an-app)
  - [What is your marketing plan?](#what-is-your-marketing-plan)
+ - [Where can I get a cool Bot Land shirt or merchandise?](#where-can-i-get-a-cool-bot-land-shirt-or-merchandise)
  - [How is Bot Land different from other automation games like Screeps?](#how-is-bot-land-different-from-other-automation-games-like-screeps)
  - [How is it fair that defenders have so many more bots than attackers?](#how-is-it-fair-that-defenders-have-so-many-more-bots-than-attackers)
  - [Have you thought about targeting the education sector with Bot Land?](#have-you-thought-about-targeting-the-education-sector-with-bot-land)
@@ -133,6 +134,10 @@ More details about mobile (including questions like "what did you decide about R
 
 ## What is your marketing plan?
 I made a public document about this [here](https://goo.gl/yi1xf6).
+
+## Where can I get a cool Bot Land shirt or merchandise?
+
+[There are Bot Land shirts and PopSockets for sale](https://goo.gl/7MCfsL).
 
 ## How is Bot Land different from other automation games like Screeps?
 I've always tried to make Bot Land as accessible as possible, meaning the game focuses on automation but isn't necessarily targeted at coders. The game has a relatively simple API and uses Blockly to make visual coding possible. Finally, there's no need to even write scripts at first, so new players should be able to dive in quickly and focus on learning the rest of the game and having fun!
