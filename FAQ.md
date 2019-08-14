@@ -62,9 +62,12 @@ Bot Land is an online, multiplayer strategy game with automation at its core. Fi
 
 ## Where do I play Bot Land?
 
-- [Web version](https://play.bot.land/)
-- [iOS](https://itunes.apple.com/us/app/bot-land/id1459432771)
-- [Android](https://play.google.com/store/apps/details?id=com.xtonomousllc.botland)
+- All playable versions of Bot Land are listed on [the official site](https://bot.land):
+  - [Web version](https://play.bot.land/)
+  - [itch.io version](https://xtonomous.itch.io/bot-land)
+  - [iOS](https://itunes.apple.com/us/app/bot-land/id1459432771)
+  - [Android](https://play.google.com/store/apps/details?id=com.xtonomousllc.botland)
+  - [Steam](https://store.steampowered.com/app/1119870/Bot_Land/) (note: at the time of writing, this is listed as "Coming Soon", so if you're able to download the game, please tell me to update the FAQ 😜)
 
 Please keep in mind that the game is in [Beta](https://docs.google.com/document/d/1ZzE0atmhZeC9XBy-IDFZgJ7JTNAGPnkLO6JhmImNDxw), which means you'll come across bugs, unfinished portions, a lack of content, etc.
 
