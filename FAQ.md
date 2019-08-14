@@ -178,6 +178,8 @@ Both flows converge here:
 
 Bot Land requires hardware acceleration in Chrome for it to work. To enable it, go to Settings → Advanced (scroll toward the bottom) → Use hardware acceleration when available.
 
+(note: [there are similar instructions](https://support.mozilla.org/en-US/kb/performance-settings) for Firefox)
+
 # Stream answers
 
 ## What are you doing on-stream?
