@@ -17,6 +17,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [How is it fair that defenders have so many more bots than attackers?](#how-is-it-fair-that-defenders-have-so-many-more-bots-than-attackers)
  - [Have you thought about targeting the education sector with Bot Land?](#have-you-thought-about-targeting-the-education-sector-with-bot-land)
  - [How does authentication in Bot Land work?](#how-does-authentication-in-bot-land-work)
+ - [Why is the game lagging in Chrome?](#why-is-the-game-lagging-in-chrome)
 
 # Stream
  - [What are you doing on-stream?](#what-are-you-doing-on-stream)
@@ -172,6 +173,10 @@ Session saved:
 Both flows converge here:
 1. The client sends the authentication token for almost every request.
 2. The server verifies the signature of the JWT, then extracts the `userId` specified by the token and performs actions as that user.
+
+## Why is the game lagging in Chrome?
+
+Bot Land requires hardware acceleration in Chrome for it to work. To enable it, go to Settings → Advanced (scroll toward the bottom) → Use hardware acceleration when available.
 
 # Stream answers
 
