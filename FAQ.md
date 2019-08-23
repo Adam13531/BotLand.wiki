@@ -234,16 +234,13 @@ I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/ac
 Yes, it is. I stream for about 32 hours a week.
 
 ## When Bot Land is done, what will you do?
-First of all, Bot Land is going to take until at least April of 2019 before it could even be considered "done". After I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it.
-
-After that, if Bot Land is not successful, you'll likely see me fade away into a gray blob somewhere in corporate America. This is obviously not what I'm hoping for! There are several strategies I have in mind to try to rescue it from the brink:
-* Attract more users
-* Try to get more money from existing users (most likely by adding advertisements)
-* Try to get more money via other avenues (e.g. crowd-funding or a part-time job)
+First of all, Bot Land is launching on September 24th, 2019, so it won't be considered "done" before then. After I release the game, I'm going to spend time improving it and trying to attract as many players as possible to it (see [the roadmap's "2019" section](https://docs.google.com/document/d/1aCE4s5UvVLH7dHuO1OA2m5SwgSj7znUy67K1Xh9kBcw/edit#heading=h.lxvjax1mnb0s) for more information).
 
 If Bot Land _is_ successful, then I plan on supporting it for up to five years. Depending on the level of success, this may mean things like hiring more developers, buying office space, etc., or it could just mean building new features for the game.
 
-Either way, I'd _like_ to still stream, but I can't promise anything. If Bot Land isn't successful, then I should really spend more time on other aspects in my life. If it's successful, then I may be too busy to stream or I may not even be a developer anymore for all I know. ¯\\\_(ツ)\_/¯
+After that, if Bot Land is not successful, I have one back-up career plan that also probably won't succeed: an edutainment show called Adam Learns (tentative name). What I'd like to do on it is set out to learn various topics, document and live-stream most of the process, and share notes with people on what I've learned.
+
+Barring that, you'll likely see me fade away into a gray blob somewhere in corporate America.
 
 ## How are you affording to work on Bot Land?
 I had some savings from past professional jobs going into this, so that's paying for Bot Land. My wife has a paying job and that pays for our day-to-day expenses.
