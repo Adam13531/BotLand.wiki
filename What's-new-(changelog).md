@@ -1,5 +1,43 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.3.0 (August 30th, 2019)
+In general: launch prep (add Multi Missiles, rebalance progression, lay foundation for monetization).
+
+* Added Multi Missiles! They target all enemies within range and need to be purchased with Botcoin.
+* Change how mission progress is gained.
+  * Mission progress is now granted regardless of whether you win or lose (and note: mission progress was always granted in ANY PvP match (unranked, ranked, public attack)).
+  * You get a 50% bonus to mission progress when you win.
+* Reintroduce cosmetic-item rarities. These are not clearly visible in the UI yet, but the buy/sell amounts reflect the rarity.
+  * Salvage packs generate at least one item of at least Uncommon quality.
+* Revamped progress in preparation for launch.
+    * Only allow experience as an attacker
+    * Grant experience even on losses
+    * Scale values to match new balancing (e.g. hardware cost went from 50 → 5000)
+* Random bot names are now 400% more flavorful! Instead of using Greek letters, you'll now get combinations like "ZeroHeap", "SlickRobo", and "SuperCrash".
+* Fix bug where key presses would be absorbed by the tutorial. This would prevent guest users from typing feedback.
+* Add monetization support to all platforms (even though monetization features will not be enabled until launch).
+
+Minor fixes/improvements (click to expand):
+<details>
+
+* Improve the tooltip that shows when hovering over experience points, and made it show when on desktop.
+* Confirm that a player really wants to repaint bots (it costs Botcoin to do so).
+* Update EULA and privacy policy in-game. These have always been up-to-date at https://share.bot.land/privacy, but the in-game versions lagged behind.
+* When guests indicate that they are not enjoying Bot Land, they are now forced to type feedback rather than it being optional. While this may turn away some users who don't feel like typing, the previous method (prefilled complaints offered as checkboxes to the user) was not helpful for us as designers/developers.
+* Change the word "starter" to "default" in the default Blockly script.
+* Zoom Arena to fit when entering.
+* Allow tall modal dialogs to be scrolled. This caused a bug in the scripting-video tutorial where you couldn't close the dialog on small mobile devices.
+* Improve wording in tutorials.
+* Include link to Discord when servers are being upgraded.
+* Replace adam@bot.land with support@bot.land in almost all locations (hey, in some cases, I *do* want you to email me directly!).
+* Show ban reason and end time for banned users.
+* Attempt to address client-out-of-date issues where the dialog saying that the client is out-of-date would show multiple times in a row. This may not actually be fixed yet.
+* Give option of directly entering Challenge Mode after tutorial.
+* Fix open-graph properties. The image wasn't displaying correctly on Twitter at the very least.
+* Increase buy button hitbox in the salvage-pack UI.
+
+</details>
+
 # Client version 0.2.131 (August 2nd, 2019)
 In general: Challenge Mode and bug fixes.
 * Challenge Mode is now in the game! Every day, there will be three unique challenges: easy, medium, and hard. This feature is still a prototype, so please bear with us as we test this out! Note that the stars you earn are currently just for bragging rights (and in the distant future, all accumulated stars will likely be shown on a single page to amplify your Brag Radius™).
