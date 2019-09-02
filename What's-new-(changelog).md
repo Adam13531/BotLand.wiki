@@ -1,5 +1,20 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# Client version 0.3.1 (September 2nd, 2019)
+In general: add replay-speed option, improve Challenge Mode UI and Blockly, fix bug when attacking.
+* Fixed critical bug when winning a ranked match as an attacker.
+* Added option for "reset replay speed on new match". This defaults to being unchecked.
+  * Your replay speed is also persisted across sessions if this option remains unchecked.
+* Challenge Mode UI
+  * Removed pre-attack screen altogether
+  * Added difficulty options in post-match screen
+  * Changed the "attack" button in the post-match screen from "attack another player" to "do another challenge"
+* Scripting changes
+  * Renamed JavaScript to BotLandScript.
+  * Added modulo and absolute value Blockly blocks.
+  * Show error messages on attempting to save a script. For Blockly, this will show all of the annotations' messages that would have shown had you converted the script to code first.
+* Removed beta banner from the login page on desktop
+
 # Client version 0.3.0 (August 30th, 2019)
 In general: launch prep (add Multi Missiles, rebalance progression, lay foundation for monetization).
 
