@@ -99,7 +99,7 @@ I started both the stream and the development of the game on the same day: Septe
 ## Do you plan on making money with Bot Land? How?
 Yes. Bot Land will be a free-to-play (but not pay-to-win) game. You can find out more about this [here](https://share.bot.land/monetization.html).
 
-There are actually four platforms that Bot Land is available on ([Steam](https://store.steampowered.com/app/1119870/Bot_Land/), [itch.io](https://xtonomous.itch.io/bot-land), [iOS](https://itunes.apple.com/us/app/bot-land/id1459432771), and [Android](https://play.google.com/store/apps/details?id=com.xtonomousllc.botland)), and all of them have their own payment processors
+There are actually four platforms that Bot Land is available on ([Steam](https://store.steampowered.com/app/1119870/Bot_Land/), [itch.io](https://xtonomous.itch.io/bot-land), [iOS](https://itunes.apple.com/us/app/bot-land/id1459432771), and [Android](https://play.google.com/store/apps/details?id=com.xtonomousllc.botland)), and all of them have their own payment processors.
 
 ## How many people are working on Bot Land?
 (keywords: "who did the artwork/music/UX/UI?", "are you working on this alone?")
