@@ -1,5 +1,10 @@
 This page details what's new in each version of [Bot Land](https://bot.land/). You can play the game for free [here](https://bot.land/)!
 
+# UPDATE - ARCHIVAL
+This entire page on GitHub is an archive of the version history; the changelog now appears directly in the game (it's currently in the Settings menu in the "Game" section):
+
+![image](https://user-images.githubusercontent.com/7192897/64727071-e55b8100-d48c-11e9-99b4-8729b1f4960a.png)
+
 # Client version 0.3.1 (September 2nd, 2019)
 In general: add replay-speed option, improve Challenge Mode UI and Blockly, fix bug when attacking.
 * Fixed critical bug when winning a ranked match as an attacker.
