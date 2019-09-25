@@ -40,6 +40,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [Why do you use Windows?](#why-do-you-use-windows)
  - [Where do you live?](#where-do-you-live)
  - [Why do you have so many TODO lists and note-taking applications?](#why-do-you-have-so-many-todo-lists-and-note-taking-applications)
+ - [What was the most difficult part of working on Bot Land?](#what-was-the-most-difficult-part-of-working-on-bot-land)
 
 # Technical
  - [What program are you using for ____? (i.e. "what's that in the taskbar?")](#what-program-are-you-using-for-____-ie-whats-that-in-the-taskbar)
@@ -274,6 +275,12 @@ I live in the Greater Seattle Area.
 - I use Google Docs for notes that I want chat to have access to in realtime. These typically turn into documents that are only relevant to the stream.
 - I use OneNote for notes that become references for later (i.e. not necessarily commits). These are shared publicly [here](https://goo.gl/YBJj7w). They're more generic and transferable than the Google Docs notes, e.g. there are notes for Node or React.
 - I use Notepad for ephemeral post-stream notes. For example, someone may say "you should check out this YouTube video", and I'll add it to Notepad for later. The reason I use Notepad is because I want a separate program so that it's off-screen, and Notepad doesn't allow closing it without saving the contents, so I'm forced to handle the notes each day.
+
+## What was the most difficult part of working on Bot Land?
+
+I think the most difficult part was having full responsibility for everything at the end of the day, e.g. managing tasks, setting prices, coming up with a marketing plan, prioritizing bugs, coding, figuring out the direction for the game, etc. All of these are their own entire areas, and I don't necessarily have expertise in them all, but a decision needs to be made for each at the end of the day, and I was usually the one to do it. That led to a lot of stress over the years.
+
+I always thought that if my job were any single area of those (e.g. *just* coding) that it wouldn't be so bad. This is what you tend to get out of a traditional job, which is why I always say there are pros and cons to almost every option in any major decision in life.
 
 # Technical answers
 
