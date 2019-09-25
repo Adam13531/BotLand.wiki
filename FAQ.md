@@ -97,7 +97,7 @@ I do think that developing the client in a game engine would have made a lot of 
 I started both the stream and the development of the game on the same day: September 8th, 2015. The first stream I conducted as a Twitch partner was on September 28th, 2016.
 
 ## Do you plan on making money with Bot Land? How?
-Yes. Bot Land will be a free-to-play (but not pay-to-win) game. You can find out more about this [here](https://share.bot.land/monetization.html).
+Yes. Bot Land is a free-to-play (but not pay-to-win) game. You can find out more about this [here](https://share.bot.land/monetization.html).
 
 There are actually four platforms that Bot Land is available on ([Steam](https://store.steampowered.com/app/1119870/Bot_Land/), [itch.io](https://xtonomous.itch.io/bot-land), [iOS](https://itunes.apple.com/us/app/bot-land/id1459432771), and [Android](https://play.google.com/store/apps/details?id=com.xtonomousllc.botland)), and all of them have their own payment processors.
 
