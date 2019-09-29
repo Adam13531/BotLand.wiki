@@ -234,7 +234,7 @@ I started out as a hobbyist probably around the age of 13. After coding as a hob
 I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/accessories/en-us/products/keyboards/natural-ergonomic-keyboard-4000/b2m-00012). It's curved like that so that your wrists are positioned more naturally which should cause less strain.
 
 ## Is Bot Land your full-time job?
-Yes, it is. I stream for about 32 hours a week.
+Yes, it is. I streamed for about 32 hours per week for the first ~3 years, then 16 hours per week for the final year (since there were so many off-stream tasks to perform like marketing, monetization support, etc.).
 
 ## Now that Bot Land has launched, what are you doing?
 Since Bot Land launched on September 24th, 2019, the goals are generally:
