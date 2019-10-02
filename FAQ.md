@@ -118,9 +118,9 @@ Notes about HiDeoo's involvement specifically (since you'll often see HiDeoo in 
 
 ## How many people are playing Bot Land?
 
-At the time of writing (March 22nd, 2019), there aren't a ton of players, although there's no easy way for me to provide an up-to-date number for this FAQ. Right now, the only real way for people to find the game is through the stream, so that results in something like ~6-10 accounts created per hour. However, many of those accounts are guest accounts that never end up converting to full accounts.
+At the time of writing (October 2nd, 2019), the game has only recently launched, and I don't want to share post-launch stats until they've stabilized a bit (otherwise it's going to seem very bursty).
 
-If you're interested in some statistics, I *am* trying to update [this document](https://docs.google.com/document/d/1rRe_8AGYe-6IO7lyRRAlOE90gBny_uZctdTSy4UCPwI/edit?usp=sharing) every once in a while.
+If you're interested in some historical statistics, I used to keep [this document](https://docs.google.com/document/d/1rRe_8AGYe-6IO7lyRRAlOE90gBny_uZctdTSy4UCPwI/edit?usp=sharing) up-to-date until launch.
 
 ## When will the game be released?
 * Alpha: January 30th, 2017
