@@ -72,8 +72,6 @@ Bot Land is an online, multiplayer strategy game with automation at its core. Fi
   - [Android](https://play.google.com/store/apps/details?id=com.xtonomousllc.botland)
   - [itch.io version](https://xtonomous.itch.io/bot-land)
 
-Please keep in mind that the game is in [Beta](https://docs.google.com/document/d/1ZzE0atmhZeC9XBy-IDFZgJ7JTNAGPnkLO6JhmImNDxw), which means you'll come across bugs, unfinished portions, a lack of content, etc.
-
 ## What language are you coding in?
 
 I'm coding all of Bot Land in JavaScript more specifically [ES6](http://es6-features.org/). This includes the clients, the servers, and the automated tests.
