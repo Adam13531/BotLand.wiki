@@ -15,6 +15,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [Where can I get a cool Bot Land shirt or merchandise?](#where-can-i-get-a-cool-bot-land-shirt-or-merchandise)
  - [How is Bot Land different from other automation games like Screeps?](#how-is-bot-land-different-from-other-automation-games-like-screeps)
  - [How is it fair that defenders have so many more bots than attackers?](#how-is-it-fair-that-defenders-have-so-many-more-bots-than-attackers)
+ - [Why can't I share scripts between attack/defense?](#why-cant-i-share-scripts-between-attackdefense)
  - [Have you thought about targeting the education sector with Bot Land?](#have-you-thought-about-targeting-the-education-sector-with-bot-land)
  - [How does authentication in Bot Land work?](#how-does-authentication-in-bot-land-work)
  - [Why is the game lagging in Chrome?](#why-is-the-game-lagging-in-chrome)
@@ -150,6 +151,15 @@ Comparing it directly to Screeps: Bot Land is free-to-play and is in the strateg
 There are a few things to consider here:
  * Defenders generally have an advantage in numbers, but attackers have the advantage of *knowledge* since they can inspect enemy bots by clicking them. By doing that, they can react to what a defender has done since the attacker is the only active player in the game. This means that it's much easier to exploit defense AI than it is to exploit attack AI.
  * Attackers get a total of three rounds to try to win, and damage persists between rounds, so the *total* number of bots that an attacker gets isn't usually *too far* away from the number that defenders get.
+
+## Why can't I share scripts between attack/defense?
+
+There are several reasons:
+
+* The absolute biggest reason is that if your bots shared scripts, then you may modify a script as an attacker and have it absolutely break your defense, but you wouldn't even realize that it happened until you started seeing losses in your battle log.
+* The plan is to eventually have attack- or defense-only items and APIs, meaning certain code would either have to be a no-op or raise a warning.
+* Scripts will rarely work as both attack *and* defense strategies.
+* There are other mechanisms planned for sharing snippets of scripts, e.g. being able to copy/paste Blockly or to create your own snippets in the toolbox.
 
 ## Have you thought about targeting the education sector with Bot Land?
 I've always wanted Bot Land to be enjoyed as a game first rather than for its potentially educational content. I see this in the same way that I see Minecraft; it was a game first that later had applications in education. For Bot Land to be primarily an educational product, I would need to spend a lot more time focusing on:
