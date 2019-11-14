@@ -245,10 +245,7 @@ I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/ac
 Yes, it is. I streamed for about 32 hours per week for the first ~3 years, then 16 hours per week for the final year (since there were so many off-stream tasks to perform like marketing, monetization support, etc.).
 
 ## Now that Bot Land has launched, what are you doing?
-Since Bot Land launched on September 24th, 2019, the goals are generally:
-
-* Bring more players to the game
-* Try to make the game profitable (see [the roadmap's "2019" section](https://docs.google.com/document/d/1aCE4s5UvVLH7dHuO1OA2m5SwgSj7znUy67K1Xh9kBcw/edit#heading=h.lxvjax1mnb0s) for more information).
+Check out [the roadmap](https://docs.google.com/document/d/1aCE4s5UvVLH7dHuO1OA2m5SwgSj7znUy67K1Xh9kBcw/edit#heading=h.lxvjax1mnb0s) to see what we're working on.
 
 If Bot Land _does_ become profitable, then I plan on supporting it for up to five years. Depending on the level of success, this may mean things like hiring more developers, buying office space, etc., or it could just mean building new features for the game.
 
