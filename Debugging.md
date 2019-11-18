@@ -14,7 +14,7 @@ The function simply logs text to your browser’s console (in the exact same way
 
 There are several caveats to using this function:
 
-* This does not work in the Steam version of the game.
+* This does not work in the mobile versions of the game, only in the browser or Steam versions.
 * This only works in Test Mode. That means that you need to go through **Edit Defense** for any of this to work in the first place. It also means that you do not have to remove `debugLog` calls from your script before saving it; the information can’t be seen by other players just like how your overall script can’t be seen by other players.
 
 * The argument type is closely checked, so something like `debugLog(x > 0 && y > 0)` will not work, but this will: `debugLog('' + (x > 0 && y > 0))`. In general, define the argument to `debugLog` on its own line, e.g.
@@ -32,13 +32,13 @@ debugLog(message);
 * The only way to see the output of the function is to go to your browser’s console. This means that it’s likely very difficult to see the output on a mobile device. For help on how to open your specific browser’s console, look at [this link](https://webmasters.stackexchange.com/questions/8525/how-do-i-open-the-javascript-console-in-different-browsers/77337#77337).
   * Each message contains the text `[debugLog]`, so if using something like Chrome, you can [filter messages](https://developers.google.com/web/tools/chrome-devtools/console/#filtering_the_console_output) so that you’re only seeing your own debugLog messages.
 
-* When concatenating strings, each string is capped to a maximum length of 50 characters. After 50 characters, you’ll see some kind of truncation message in the string itself if you log it. Example code below:
+* When concatenating strings, each string is capped to a maximum length of 250 characters. After 250 characters, you’ll see some kind of truncation message in the string itself if you log it. Example code below:
 
 ```js
 stringA = 'This is a 35-character-long string.';
 stringB = 'This is a 35-character-long string.';
 stringC = stringA + stringB;
-debugLog(stringC); // [debugLog] This is a 35-character-long string.This is a 35-ch(truncated: max length is 50 chars)
+debugLog(stringC); // [debugLog] This is a 35-character-long string.This is a 35-ch(truncated: max length is 250 chars)
 ```
 
 * All bots that have a script with `debugLog` will print in exactly the same way. For example, if *Bot A* and *Bot B* both have a script with `debugLog` in them that log their coordinates, it will be very tough to tell them apart when you get the resulting logs. To work around this, you could do something like this:
