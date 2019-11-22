@@ -239,7 +239,7 @@ You're not going to like [this answer](http://share.bot.land/age/)!
 I started out as a hobbyist probably around the age of 13. After coding as a hobby for a while, I started taking classes, went to college (got a bachelor's degree), got some professional jobs, then quit to work full-time on Bot Land.
 
 ## What is that keyboard? Why are you using it?
-I use a [Microsoft Natural Ergonomic Keyboard 4000](https://www.microsoft.com/accessories/en-us/products/keyboards/natural-ergonomic-keyboard-4000/b2m-00012). It's curved like that so that your wrists are positioned more naturally which should cause less strain.
+I use a [Microsoft Ergonomic Keyboard](https://www.microsoft.com/en-us/p/microsoft-ergonomic-keyboard/93841NGDWR1H). It's curved like that so that your wrists are positioned more naturally which should cause less strain.
 
 ## Is Bot Land your full-time job?
 Yes, it is. I streamed for about 32 hours per week for the first ~3 years, then 16 hours per week for the final year (since there were so many off-stream tasks to perform like marketing, monetization support, etc.).
