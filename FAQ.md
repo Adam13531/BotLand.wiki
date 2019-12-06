@@ -150,7 +150,7 @@ Comparing it directly to Screeps: Bot Land is free-to-play and is in the strateg
 ## How is it fair that defenders have so many more bots than attackers?
 There are a few things to consider here:
  * Defenders generally have an advantage in numbers, but attackers have the advantage of *knowledge* since they can inspect enemy bots by clicking them. By doing that, they can react to what a defender has done since the attacker is the only active player in the game. This means that it's much easier to exploit defense AI than it is to exploit attack AI.
- * Attackers get a total of three rounds to try to win, and damage persists between rounds, so the *total* number of bots that an attacker gets isn't usually *too far* away from the number that defenders get.
+ * Attackers have the ability to retry a match if they lose. This lets attackers get some insight into how the defender's scripts work.
 
 ## Why can't I share scripts between attack/defense?
 
