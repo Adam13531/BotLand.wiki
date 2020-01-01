@@ -81,7 +81,7 @@ I'm coding all of Bot Land in JavaScript more specifically [ES6](http://es6-feat
 
 First, to be clear, Bot Land uses a mix of technologies that I did *not* make, but I wouldn't call any of them a game engine:
 
-* [NodeJS](https://nodejs.org/) for the server (with many associated libraries: Express, Babel, and so on)
+* [NodeJS](https://nodejs.org/) for the server (with many associated libraries: Restify, Babel, and so on)
 * [Redux](http://redux.js.org/)/[React](http://facebook.github.io/react/) for the DOM UI.
 * [PixiJS](http://www.pixijs.com/) for WebGL rendering.
 * [Esprima](http://esprima.org/) for validating user-defined code.
