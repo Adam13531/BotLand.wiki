@@ -27,8 +27,6 @@
 
 **[Debugging](/Adam13531/BotLand/wiki/Debugging)**
 
-**[Computer levels](/Adam13531/BotLand/wiki/Computer-levels)**
-
 # Miscellaneous
 
 **[Adam13531's stream](https://www.twitch.tv/adam13531)**
