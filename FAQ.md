@@ -9,7 +9,7 @@ This FAQ has four sections: [Game](#game), [Stream](#stream), [Personal](#person
  - [Do you plan on making money with Bot Land? How?](#do-you-plan-on-making-money-with-bot-land-how)
  - [How many people are working on Bot Land?](#how-many-people-are-working-on-bot-land)
  - [How many people are playing Bot Land?](#how-many-people-are-playing-bot-land)
- - [When was the game be released?](#when-was-the-game-be-released)
+ - [When was the game released?](#when-was-the-game-released)
  - [Does the game work on mobile/phone/tablet? Is there an app?](#does-the-game-work-on-mobilephonetablet-is-there-an-app)
  - [What is your marketing plan?](#what-is-your-marketing-plan)
  - [Where can I get a cool Bot Land shirt or merchandise?](#where-can-i-get-a-cool-bot-land-shirt-or-merchandise)
@@ -121,7 +121,7 @@ At the time of writing (October 2nd, 2019), the game has only recently launched,
 
 If you're interested in some historical statistics, I used to keep [this document](https://docs.google.com/document/d/1rRe_8AGYe-6IO7lyRRAlOE90gBny_uZctdTSy4UCPwI/edit?usp=sharing) up-to-date until launch.
 
-## When will the game be released?
+## When was the game released?
 * Alpha: January 30th, 2017
 * Beta: November 7th, 2017
 * Official v1 launch: September 24th, 2019
