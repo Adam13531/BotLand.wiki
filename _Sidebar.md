@@ -29,6 +29,6 @@
 
 # Miscellaneous
 
-**[Adam13531's stream](https://www.twitch.tv/adam13531)**
+**[Adam13531's stream](https://www.twitch.tv/AdamLearnsLive)**
 
 **[Twitch commands](/Adam13531/BotLand/wiki/Twitch-commands)**
