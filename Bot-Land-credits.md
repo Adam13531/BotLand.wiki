@@ -32,3 +32,6 @@ Logan Hayes, of [Dynamix Audio](https://www.dnmxaudio.com/) (and here's his [Sou
 
 ### Code
 [HiDeoo](https://github.com/HiDeoo/)
+
+### Open-sourcing
+[eltmon](https://twitch.tv/eltmon)
